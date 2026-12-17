@@ -2,7 +2,7 @@
 
 Lead session: Sonnet. Helpers are routed by job complexity (see "Routing" below).
 Repo: https://github.com/MegaMediaX/Final-FYP (private)
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ## Status
 - Teammates' files received 2026-12-16 (3 zips + 5 .md) and unzipped. Research helpers running (see 05-research-findings/).
@@ -24,7 +24,18 @@ Last updated: 2026-12-16
 | `04-remaining-work/` | What is left, prioritised. |
 | `05-research-findings/` | Raw helper-agent reports, one file per source or topic. |
 | `06-deliverables/` | Report, code, slides, poster drafts. |
+| `07-mold-detection/` | Mold detection: design v1/v2, code, synthetic tests, real-photo labels, reports. Has its own INDEX.md. |
+| `08-control-sim/` | Python model of Ameer's control sketch; reproduces 4 review risks (85 tests, 99.8%). Opus fidelity check in docs/. |
+| `09-firmware-review/` | 12 fix proposals for Ameer as uncompiled .diff files, patched model with 198 tests, doc corrections, forwardable README. Nothing applied to his files. |
+| `10-data-logging/` | Serial ALL/CTRL log parser, CSV, plots, 21 pass/fail checks for plan steps 2-6, 8 (102 tests, 98%). Never opens a serial port. |
+| `11-wifi-design/` | Recommended read-only Wi-Fi status design for Ameer, JSON schema, localhost mock server (99 tests, 99%). |
 | `99-archive/` | Superseded material. |
+
+## Autonomous run (started 2026-12-17 19:06 UTC, deadline 2026-12-18 19:06 UTC)
+Marven's words: let it run autonomously for 24 hours; the lead decides, and spawns an expert when unsure. Budget read as 10 Opus, 30 Sonnet, 200 Haiku helpers (the Haiku/Sonnet wording was garbled; confirm if read otherwise). Limits unchanged: no board or serial port, nothing pushed, nothing sent to anyone.
+Scope decision (by an Opus helper, see `04-remaining-work/software-scope-decision.md`): mold-detection redesign and rebuild plus five hardware-free packages WP1-WP5 (folders 08-11 and 07-mold-detection/06-integration). Skipped: firmware, thermal/battery modelling, cloud/phone apps, design-conflict decisions.
+Status: WP1-WP5 built. molddet2 built; frozen-config evaluation and Opus code review running. Remaining: final integration check, report drafts in 07-mold-detection/05-reports, final summary to Marven.
+Recommendations for Ameer (not decisions): 09-firmware-review/README.md, 11-wifi-design/open-questions.md, 07-mold-detection/02-design/design-v2.md (lock white balance and exposure, black/white card, log casing and watering, hourly capture).
 
 ## Related material outside this folder
 - `/home/marven/Documents/final year project /` is an older folder (dated Jul to Sep). It holds a Smart Mushroom Farm project: thesis, roadmaps for 4 engineers, MQTT API, ESP32 wiring diagram. It may be the same project. Not yet confirmed and not touched.

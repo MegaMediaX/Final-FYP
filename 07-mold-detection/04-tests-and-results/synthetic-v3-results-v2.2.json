@@ -1,0 +1,6150 @@
+{
+ "config_sha256": "bd4647bb71204afdbd8131e875151a5ab9cef037b26cc97f4a1bff6e1f5d2a0d",
+ "cameras": {
+  "CAM3": {
+   "cobweb_bare_sharp_20mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_sharp_20mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "contrast",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "sharp",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "20",
+     "position": "centre",
+     "event_type": "cobweb_sharp_free",
+     "event_start_frame": "333",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_sharp_free",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "centre",
+       "start": 333,
+       "onset_frame": 342,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 210,
+      "PAUSED_WATERING": 145,
+      "DEGRADED": 1,
+      "WATCH": 23
+     },
+     "frame_status": {
+      "OK": 247,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 114,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 145,
+     "suppressed_frames": 114,
+     "watch_frames": 23,
+     "watch_episodes": 2,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4166666666666667,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 333,
+       "watch_first": 367,
+       "watch_msg_first": 369,
+       "watch_attr_first": 367,
+       "attr_delay_from_600_h": 25.0,
+       "delay_from_start_h": 34.0,
+       "delay_from_300_h": 30.0,
+       "delay_from_600_h": 25.0,
+       "delay_from_1200_h": 19.0,
+       "onset": {
+        "300": 337,
+        "600": 342,
+        "1200": 348
+       },
+       "watch_frames_after_start": 23,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.6060606060606061
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_sharp_5mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_sharp_5mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "contrast",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "sharp",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "5",
+     "position": "centre",
+     "event_type": "cobweb_sharp_free",
+     "event_start_frame": "357",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_sharp_free",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "centre",
+       "start": 357,
+       "onset_frame": 390,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 232,
+      "PAUSED_WATERING": 146,
+      "DEGRADED": 1
+     },
+     "frame_status": {
+      "OK": 246,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 115,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 146,
+     "suppressed_frames": 115,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41421568627450983,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 357,
+       "watch_first": null,
+       "watch_msg_first": null,
+       "watch_attr_first": null,
+       "attr_delay_from_600_h": null,
+       "delay_from_start_h": null,
+       "delay_from_300_h": null,
+       "delay_from_600_h": null,
+       "delay_from_1200_h": null,
+       "onset": {
+        "300": 371,
+        "600": 390,
+        "1200": null
+       },
+       "watch_frames_after_start": 0,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.6111111111111112
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_10mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_10mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "10.9",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "358",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 358,
+       "onset_frame": 370,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 232,
+      "PAUSED_WATERING": 146,
+      "DEGRADED": 1
+     },
+     "frame_status": {
+      "OK": 246,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 115,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 146,
+     "suppressed_frames": 115,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41421568627450983,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 358,
+       "watch_first": null,
+       "watch_msg_first": null,
+       "watch_attr_first": null,
+       "attr_delay_from_600_h": null,
+       "delay_from_start_h": null,
+       "delay_from_300_h": null,
+       "delay_from_600_h": null,
+       "delay_from_1200_h": null,
+       "onset": {
+        "300": 360,
+        "600": 370,
+        "1200": 384
+       },
+       "watch_frames_after_start": 0,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.2894736842105263
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_10mm_centre_capcover": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_10mm_centre_capcover",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "7.4",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "244",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 244,
+       "onset_frame": 256,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 155,
+      "PAUSED_WATERING": 146,
+      "DEGRADED": 1,
+      "WATCH": 77
+     },
+     "frame_status": {
+      "OK": 246,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 115,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 146,
+     "suppressed_frames": 115,
+     "watch_frames": 77,
+     "watch_episodes": 3,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41421568627450983,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 244,
+       "watch_first": 297,
+       "watch_msg_first": 299,
+       "watch_attr_first": 297,
+       "attr_delay_from_600_h": 41.0,
+       "delay_from_start_h": 53.0,
+       "delay_from_300_h": 51.0,
+       "delay_from_600_h": 41.0,
+       "delay_from_1200_h": 27.0,
+       "onset": {
+        "300": 246,
+        "600": 256,
+        "1200": 270
+       },
+       "watch_frames_after_start": 77,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.506578947368421
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_10mm_centre_wB": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_10mm_centre_wB",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "13.0",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "251",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 251,
+       "onset_frame": 263,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 11,
+      "PAUSED_WATERING": 176,
+      "DEGRADED": 3,
+      "OK": 155,
+      "WATCH": 63
+     },
+     "frame_status": {
+      "OK": 218,
+      "SUPPRESSED_WATERING": 153,
+      "REJECT_FOG": 32,
+      "REJECT_TINT": 5
+     },
+     "degraded_frames": 3,
+     "paused_sys_frames": 176,
+     "suppressed_frames": 153,
+     "watch_frames": 63,
+     "watch_episodes": 5,
+     "n_waterings": 17,
+     "physical_dark_frames": 156,
+     "pause_budget_frames": 190,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4803921568627451,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 251,
+       "watch_first": 308,
+       "watch_msg_first": 310,
+       "watch_attr_first": 308,
+       "attr_delay_from_600_h": 45.0,
+       "delay_from_start_h": 57.0,
+       "delay_from_300_h": 55.0,
+       "delay_from_600_h": 45.0,
+       "delay_from_1200_h": 31.0,
+       "onset": {
+        "300": 253,
+        "600": 263,
+        "1200": 277
+       },
+       "watch_frames_after_start": 63,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.5862068965517241
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_10mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_10mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "5.2",
+     "speed_mm_day": "10",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "323",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "corner",
+       "start": 323,
+       "onset_frame": 335,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 196,
+      "PAUSED_WATERING": 146,
+      "DEGRADED": 1,
+      "WATCH": 36
+     },
+     "frame_status": {
+      "OK": 246,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 115,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 146,
+     "suppressed_frames": 115,
+     "watch_frames": 36,
+     "watch_episodes": 2,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41421568627450983,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 323,
+       "watch_first": 353,
+       "watch_msg_first": 355,
+       "watch_attr_first": 353,
+       "attr_delay_from_600_h": 18.0,
+       "delay_from_start_h": 30.0,
+       "delay_from_300_h": 28.0,
+       "delay_from_600_h": 18.0,
+       "delay_from_1200_h": 5.0,
+       "onset": {
+        "300": 325,
+        "600": 335,
+        "1200": 348
+       },
+       "watch_frames_after_start": 36,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.6301369863013698
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_10mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_10mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "9.1",
+     "speed_mm_day": "10",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "267",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 267,
+       "onset_frame": 277,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 150,
+      "PAUSED_WATERING": 142,
+      "DEGRADED": 1,
+      "WATCH": 86
+     },
+     "frame_status": {
+      "OK": 248,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 112,
+      "REJECT_LIGHTING": 16
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 142,
+     "suppressed_frames": 112,
+     "watch_frames": 86,
+     "watch_episodes": 4,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4387254901960784,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 267,
+       "watch_first": 290,
+       "watch_msg_first": 301,
+       "watch_attr_first": 290,
+       "attr_delay_from_600_h": 13.0,
+       "delay_from_start_h": 23.0,
+       "delay_from_300_h": 22.0,
+       "delay_from_600_h": 13.0,
+       "delay_from_1200_h": 0.0,
+       "onset": {
+        "300": 268,
+        "600": 277,
+        "1200": 290
+       },
+       "watch_frames_after_start": 86,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.5343511450381679
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_20mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_20mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "12.2",
+     "speed_mm_day": "20",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "279",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "centre",
+       "start": 279,
+       "onset_frame": 285,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 171,
+      "PAUSED_WATERING": 144,
+      "DEGRADED": 1,
+      "WATCH": 63
+     },
+     "frame_status": {
+      "OK": 248,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 113,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 144,
+     "suppressed_frames": 113,
+     "watch_frames": 63,
+     "watch_episodes": 3,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41911764705882354,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 279,
+       "watch_first": 313,
+       "watch_msg_first": 315,
+       "watch_attr_first": 313,
+       "attr_delay_from_600_h": 28.0,
+       "delay_from_start_h": 34.0,
+       "delay_from_300_h": 33.0,
+       "delay_from_600_h": 28.0,
+       "delay_from_1200_h": 21.0,
+       "onset": {
+        "300": 280,
+        "600": 285,
+        "1200": 292
+       },
+       "watch_frames_after_start": 63,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.5447154471544715
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_20mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_20mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "11.6",
+     "speed_mm_day": "20",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "273",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "corner",
+       "start": 273,
+       "onset_frame": 279,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 152,
+      "PAUSED_WATERING": 144,
+      "DEGRADED": 1,
+      "WATCH": 82
+     },
+     "frame_status": {
+      "OK": 248,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 113,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 144,
+     "suppressed_frames": 113,
+     "watch_frames": 82,
+     "watch_episodes": 4,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41911764705882354,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 273,
+       "watch_first": 292,
+       "watch_msg_first": 307,
+       "watch_attr_first": 292,
+       "attr_delay_from_600_h": 13.0,
+       "delay_from_start_h": 19.0,
+       "delay_from_300_h": 18.0,
+       "delay_from_600_h": 13.0,
+       "delay_from_1200_h": 6.0,
+       "onset": {
+        "300": 274,
+        "600": 279,
+        "1200": 286
+       },
+       "watch_frames_after_start": 82,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.5193798449612403
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_20mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_20mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "10.8",
+     "speed_mm_day": "20",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "351",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "edge",
+       "start": 351,
+       "onset_frame": 356,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 204,
+      "PAUSED_WATERING": 144,
+      "DEGRADED": 1,
+      "WATCH": 30
+     },
+     "frame_status": {
+      "OK": 246,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 114,
+      "REJECT_LIGHTING": 16
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 144,
+     "suppressed_frames": 114,
+     "watch_frames": 30,
+     "watch_episodes": 2,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4338235294117647,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 351,
+       "watch_first": 359,
+       "watch_msg_first": 369,
+       "watch_attr_first": 359,
+       "attr_delay_from_600_h": 3.0,
+       "delay_from_start_h": 8.0,
+       "delay_from_300_h": 7.0,
+       "delay_from_600_h": 3.0,
+       "delay_from_1200_h": -4.0,
+       "onset": {
+        "300": 352,
+        "600": 356,
+        "1200": 363
+       },
+       "watch_frames_after_start": 30,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.4807692307692308
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_40mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_40mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "6.0",
+     "speed_mm_day": "40",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "252",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 40,
+       "position": "centre",
+       "start": 252,
+       "onset_frame": 255,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 149,
+      "PAUSED_WATERING": 140,
+      "DEGRADED": 1,
+      "WATCH": 89
+     },
+     "frame_status": {
+      "OK": 252,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 109,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 140,
+     "suppressed_frames": 109,
+     "watch_frames": 89,
+     "watch_episodes": 5,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.42892156862745096,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 252,
+       "watch_first": 268,
+       "watch_msg_first": 290,
+       "watch_attr_first": 268,
+       "attr_delay_from_600_h": 13.0,
+       "delay_from_start_h": 16.0,
+       "delay_from_300_h": 15.0,
+       "delay_from_600_h": 13.0,
+       "delay_from_1200_h": 9.0,
+       "onset": {
+        "300": 253,
+        "600": 255,
+        "1200": 259
+       },
+       "watch_frames_after_start": 89,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.5424836601307189
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_40mm_centre_wB": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_40mm_centre_wB",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "9.1",
+     "speed_mm_day": "40",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "302",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 40,
+       "position": "centre",
+       "start": 302,
+       "onset_frame": 305,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 11,
+      "PAUSED_WATERING": 166,
+      "DEGRADED": 3,
+      "OK": 164,
+      "WATCH": 64
+     },
+     "frame_status": {
+      "OK": 228,
+      "SUPPRESSED_WATERING": 143,
+      "REJECT_FOG": 32,
+      "REJECT_TINT": 5
+     },
+     "degraded_frames": 3,
+     "paused_sys_frames": 166,
+     "suppressed_frames": 143,
+     "watch_frames": 64,
+     "watch_episodes": 5,
+     "n_waterings": 17,
+     "physical_dark_frames": 156,
+     "pause_budget_frames": 190,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.5049019607843137,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 302,
+       "watch_first": 318,
+       "watch_msg_first": 333,
+       "watch_attr_first": 318,
+       "attr_delay_from_600_h": 13.0,
+       "delay_from_start_h": 16.0,
+       "delay_from_300_h": 15.0,
+       "delay_from_600_h": 13.0,
+       "delay_from_1200_h": 9.0,
+       "onset": {
+        "300": 303,
+        "600": 305,
+        "1200": 309
+       },
+       "watch_frames_after_start": 64,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.7184466019417476
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_40mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_40mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "8.9",
+     "speed_mm_day": "40",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "328",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 40,
+       "position": "corner",
+       "start": 328,
+       "onset_frame": 331,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 180,
+      "PAUSED_WATERING": 142,
+      "DEGRADED": 1,
+      "WATCH": 56
+     },
+     "frame_status": {
+      "OK": 250,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 111,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 142,
+     "suppressed_frames": 111,
+     "watch_frames": 56,
+     "watch_episodes": 2,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.44362745098039214,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 9,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 328,
+       "watch_first": 337,
+       "watch_msg_first": 351,
+       "watch_attr_first": 337,
+       "attr_delay_from_600_h": 6.0,
+       "delay_from_start_h": 9.0,
+       "delay_from_300_h": 8.0,
+       "delay_from_600_h": 6.0,
+       "delay_from_1200_h": 2.0,
+       "onset": {
+        "300": 329,
+        "600": 331,
+        "1200": 335
+       },
+       "watch_frames_after_start": 56,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.7662337662337663
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_40mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_40mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "5.5",
+     "speed_mm_day": "40",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "342",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 40,
+       "position": "edge",
+       "start": 342,
+       "onset_frame": 345,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 191,
+      "PAUSED_WATERING": 137,
+      "DEGRADED": 1,
+      "WATCH": 50
+     },
+     "frame_status": {
+      "OK": 253,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 107,
+      "REJECT_LIGHTING": 16
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 137,
+     "suppressed_frames": 107,
+     "watch_frames": 50,
+     "watch_episodes": 2,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.47058823529411764,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 342,
+       "watch_first": 346,
+       "watch_msg_first": 360,
+       "watch_attr_first": 346,
+       "attr_delay_from_600_h": 1.0,
+       "delay_from_start_h": 4.0,
+       "delay_from_300_h": 3.0,
+       "delay_from_600_h": 1.0,
+       "delay_from_1200_h": -2.0,
+       "onset": {
+        "300": 343,
+        "600": 345,
+        "1200": 348
+       },
+       "watch_frames_after_start": 50,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.8095238095238095
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_5mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_5mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "5.2",
+     "speed_mm_day": "5",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "352",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "centre",
+       "start": 352,
+       "onset_frame": 375,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 232,
+      "PAUSED_WATERING": 146,
+      "DEGRADED": 1
+     },
+     "frame_status": {
+      "OK": 246,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 115,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 146,
+     "suppressed_frames": 115,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41421568627450983,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 352,
+       "watch_first": null,
+       "watch_msg_first": null,
+       "watch_attr_first": null,
+       "attr_delay_from_600_h": null,
+       "delay_from_start_h": null,
+       "delay_from_300_h": null,
+       "delay_from_600_h": null,
+       "delay_from_1200_h": null,
+       "onset": {
+        "300": 355,
+        "600": 375,
+        "1200": 404
+       },
+       "watch_frames_after_start": 0,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.3333333333333333
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_5mm_centre_wB": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_5mm_centre_wB",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "8.3",
+     "speed_mm_day": "5",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "341",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "centre",
+       "start": 341,
+       "onset_frame": 364,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 11,
+      "PAUSED_WATERING": 178,
+      "DEGRADED": 3,
+      "OK": 216
+     },
+     "frame_status": {
+      "OK": 216,
+      "SUPPRESSED_WATERING": 155,
+      "REJECT_FOG": 32,
+      "REJECT_TINT": 5
+     },
+     "degraded_frames": 3,
+     "paused_sys_frames": 178,
+     "suppressed_frames": 155,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 17,
+     "physical_dark_frames": 156,
+     "pause_budget_frames": 190,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.47549019607843135,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 341,
+       "watch_first": null,
+       "watch_msg_first": null,
+       "watch_attr_first": null,
+       "attr_delay_from_600_h": null,
+       "delay_from_start_h": null,
+       "delay_from_300_h": null,
+       "delay_from_600_h": null,
+       "delay_from_1200_h": null,
+       "onset": {
+        "300": 344,
+        "600": 364,
+        "1200": 393
+       },
+       "watch_frames_after_start": 0,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.6363636363636364
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_5mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_5mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "7.6",
+     "speed_mm_day": "5",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "243",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "corner",
+       "start": 243,
+       "onset_frame": 266,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 184,
+      "PAUSED_WATERING": 147,
+      "DEGRADED": 1,
+      "WATCH": 47
+     },
+     "frame_status": {
+      "OK": 245,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 116,
+      "REJECT_LIGHTING": 11,
+      "REJECT_TINT": 4
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 147,
+     "suppressed_frames": 116,
+     "watch_frames": 47,
+     "watch_episodes": 4,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4117647058823529,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 1,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 243,
+       "watch_first": 313,
+       "watch_msg_first": 361,
+       "watch_attr_first": 313,
+       "attr_delay_from_600_h": 47.0,
+       "delay_from_start_h": 70.0,
+       "delay_from_300_h": 66.0,
+       "delay_from_600_h": 47.0,
+       "delay_from_1200_h": 20.0,
+       "onset": {
+        "300": 247,
+        "600": 266,
+        "1200": 293
+       },
+       "watch_frames_after_start": 47,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.4788732394366197
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_bare_soft_5mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_bare_soft_5mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "bare",
+     "rim_mm": "13.5",
+     "speed_mm_day": "5",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "355",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "edge",
+       "start": 355,
+       "onset_frame": 375,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 215,
+      "PAUSED_WATERING": 144,
+      "DEGRADED": 1,
+      "WATCH": 19
+     },
+     "frame_status": {
+      "OK": 246,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 114,
+      "REJECT_LIGHTING": 16
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 144,
+     "suppressed_frames": 114,
+     "watch_frames": 19,
+     "watch_episodes": 1,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4338235294117647,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 355,
+       "watch_first": 389,
+       "watch_msg_first": 392,
+       "watch_attr_first": 389,
+       "attr_delay_from_600_h": 14.0,
+       "delay_from_start_h": 34.0,
+       "delay_from_300_h": 33.0,
+       "delay_from_600_h": 14.0,
+       "delay_from_1200_h": -11.0,
+       "onset": {
+        "300": 356,
+        "600": 375,
+        "1200": 400
+       },
+       "watch_frames_after_start": 19,
+       "watch_frames_before_start": 0,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.3333333333333333
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_sharp_20mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_sharp_20mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "contrast",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "sharp",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "20",
+     "position": "centre",
+     "event_type": "cobweb",
+     "event_start_frame": "291",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "centre",
+       "start": 291,
+       "onset_frame": 299,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 146,
+      "PAUSED_WATERING": 148,
+      "WATCH": 85
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 85,
+     "watch_episodes": 8,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 4,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 291,
+       "watch_first": 294,
+       "watch_msg_first": 336,
+       "watch_attr_first": 294,
+       "attr_delay_from_600_h": -5.0,
+       "delay_from_start_h": 3.0,
+       "delay_from_300_h": 0.0,
+       "delay_from_600_h": -5.0,
+       "delay_from_1200_h": -12.0,
+       "onset": {
+        "300": 294,
+        "600": 299,
+        "1200": 306
+       },
+       "watch_frames_after_start": 81,
+       "watch_frames_before_start": 4,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.7522935779816514
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_sharp_5mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_sharp_5mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "contrast",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "sharp",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "5",
+     "position": "centre",
+     "event_type": "cobweb",
+     "event_start_frame": "288",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "centre",
+       "start": 288,
+       "onset_frame": 319,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 181,
+      "PAUSED_WATERING": 148,
+      "WATCH": 50
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 50,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 18,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 288,
+       "watch_first": 294,
+       "watch_msg_first": null,
+       "watch_attr_first": 294,
+       "attr_delay_from_600_h": -25.0,
+       "delay_from_start_h": 6.0,
+       "delay_from_300_h": -6.0,
+       "delay_from_600_h": -25.0,
+       "delay_from_1200_h": -51.0,
+       "onset": {
+        "300": 300,
+        "600": 319,
+        "1200": 345
+       },
+       "watch_frames_after_start": 46,
+       "watch_frames_before_start": 4,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.6966292134831461
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_10mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_10mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "10.0",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "327",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 327,
+       "onset_frame": 339,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 175,
+      "PAUSED_WATERING": 148,
+      "WATCH": 56
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 56,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 327,
+       "watch_first": 345,
+       "watch_msg_first": 351,
+       "watch_attr_first": 345,
+       "attr_delay_from_600_h": 6.0,
+       "delay_from_start_h": 18.0,
+       "delay_from_300_h": 15.0,
+       "delay_from_600_h": 6.0,
+       "delay_from_1200_h": -7.0,
+       "onset": {
+        "300": 330,
+        "600": 339,
+        "1200": 352
+       },
+       "watch_frames_after_start": 50,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.8115942028985508
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_10mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_10mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "12.0",
+     "speed_mm_day": "10",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "241",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "corner",
+       "start": 241,
+       "onset_frame": 256,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 133,
+      "PAUSED_WATERING": 150,
+      "WATCH": 96
+     },
+     "frame_status": {
+      "OK": 253,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 120,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 150,
+     "suppressed_frames": 120,
+     "watch_frames": 96,
+     "watch_episodes": 8,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.43137254901960786,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 2,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 241,
+       "watch_first": 260,
+       "watch_msg_first": 312,
+       "watch_attr_first": 260,
+       "attr_delay_from_600_h": 4.0,
+       "delay_from_start_h": 19.0,
+       "delay_from_300_h": 14.0,
+       "delay_from_600_h": 4.0,
+       "delay_from_1200_h": -10.0,
+       "onset": {
+        "300": 246,
+        "600": 256,
+        "1200": 270
+       },
+       "watch_frames_after_start": 94,
+       "watch_frames_before_start": 2,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.5526315789473685
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_10mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_10mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "7.1",
+     "speed_mm_day": "10",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "332",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 332,
+       "onset_frame": 345,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 178,
+      "PAUSED_WATERING": 148,
+      "WATCH": 53
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 53,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 332,
+       "watch_first": 348,
+       "watch_msg_first": 352,
+       "watch_attr_first": 348,
+       "attr_delay_from_600_h": 3.0,
+       "delay_from_start_h": 16.0,
+       "delay_from_300_h": 14.0,
+       "delay_from_600_h": 3.0,
+       "delay_from_1200_h": -11.0,
+       "onset": {
+        "300": 334,
+        "600": 345,
+        "1200": 359
+       },
+       "watch_frames_after_start": 47,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.7936507936507936
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_20mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_20mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "5.8",
+     "speed_mm_day": "20",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "332",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "centre",
+       "start": 332,
+       "onset_frame": 338,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 173,
+      "PAUSED_WATERING": 148,
+      "WATCH": 58
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 58,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 332,
+       "watch_first": 343,
+       "watch_msg_first": 354,
+       "watch_attr_first": 343,
+       "attr_delay_from_600_h": 5.0,
+       "delay_from_start_h": 11.0,
+       "delay_from_300_h": 9.0,
+       "delay_from_600_h": 5.0,
+       "delay_from_1200_h": -2.0,
+       "onset": {
+        "300": 334,
+        "600": 338,
+        "1200": 345
+       },
+       "watch_frames_after_start": 52,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.8142857142857143
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_20mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_20mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "6.5",
+     "speed_mm_day": "20",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "294",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "corner",
+       "start": 294,
+       "onset_frame": 302,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 151,
+      "PAUSED_WATERING": 150,
+      "WATCH": 78
+     },
+     "frame_status": {
+      "OK": 253,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 120,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 150,
+     "suppressed_frames": 120,
+     "watch_frames": 78,
+     "watch_episodes": 8,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.43137254901960786,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 2,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 294,
+       "watch_first": 294,
+       "watch_msg_first": 314,
+       "watch_attr_first": 294,
+       "attr_delay_from_600_h": -8.0,
+       "delay_from_start_h": 0.0,
+       "delay_from_300_h": -3.0,
+       "delay_from_600_h": -8.0,
+       "delay_from_1200_h": -15.0,
+       "onset": {
+        "300": 297,
+        "600": 302,
+        "1200": 309
+       },
+       "watch_frames_after_start": 74,
+       "watch_frames_before_start": 4,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.6226415094339622
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_20mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_20mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "12.1",
+     "speed_mm_day": "20",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "309",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 20,
+       "position": "edge",
+       "start": 309,
+       "onset_frame": 316,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 162,
+      "PAUSED_WATERING": 148,
+      "WATCH": 69
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 69,
+     "watch_episodes": 8,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 309,
+       "watch_first": 318,
+       "watch_msg_first": 338,
+       "watch_attr_first": 318,
+       "attr_delay_from_600_h": 2.0,
+       "delay_from_start_h": 9.0,
+       "delay_from_300_h": 8.0,
+       "delay_from_600_h": 2.0,
+       "delay_from_1200_h": -5.0,
+       "onset": {
+        "300": 310,
+        "600": 316,
+        "1200": 323
+       },
+       "watch_frames_after_start": 63,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.7065217391304348
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_40mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_40mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "9.4",
+     "speed_mm_day": "40",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "345",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 40,
+       "position": "centre",
+       "start": 345,
+       "onset_frame": 348,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 180,
+      "PAUSED_WATERING": 148,
+      "WATCH": 51
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 51,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 345,
+       "watch_first": 350,
+       "watch_msg_first": 362,
+       "watch_attr_first": 350,
+       "attr_delay_from_600_h": 2.0,
+       "delay_from_start_h": 5.0,
+       "delay_from_300_h": 4.0,
+       "delay_from_600_h": 2.0,
+       "delay_from_1200_h": -2.0,
+       "onset": {
+        "300": 346,
+        "600": 348,
+        "1200": 352
+       },
+       "watch_frames_after_start": 45,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.7833333333333333
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_40mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_40mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "5.9",
+     "speed_mm_day": "40",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "343",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 40,
+       "position": "corner",
+       "start": 343,
+       "onset_frame": 347,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 180,
+      "PAUSED_WATERING": 150,
+      "WATCH": 49
+     },
+     "frame_status": {
+      "OK": 253,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 120,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 150,
+     "suppressed_frames": 120,
+     "watch_frames": 49,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.43137254901960786,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 343,
+       "watch_first": 348,
+       "watch_msg_first": 361,
+       "watch_attr_first": 348,
+       "attr_delay_from_600_h": 1.0,
+       "delay_from_start_h": 5.0,
+       "delay_from_300_h": 3.0,
+       "delay_from_600_h": 1.0,
+       "delay_from_1200_h": -3.0,
+       "onset": {
+        "300": 345,
+        "600": 347,
+        "1200": 351
+       },
+       "watch_frames_after_start": 43,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.5901639344262295
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_40mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_40mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "8.7",
+     "speed_mm_day": "40",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "352",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 40,
+       "position": "edge",
+       "start": 352,
+       "onset_frame": 356,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 189,
+      "PAUSED_WATERING": 148,
+      "WATCH": 42
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 42,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 352,
+       "watch_first": 359,
+       "watch_msg_first": 385,
+       "watch_attr_first": 359,
+       "attr_delay_from_600_h": 3.0,
+       "delay_from_start_h": 7.0,
+       "delay_from_300_h": 6.0,
+       "delay_from_600_h": 3.0,
+       "delay_from_1200_h": 0.0,
+       "onset": {
+        "300": 353,
+        "600": 356,
+        "1200": 359
+       },
+       "watch_frames_after_start": 36,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.75
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_5mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_5mm_centre",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "13.9",
+     "speed_mm_day": "5",
+     "position": "centre",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "264",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "centre",
+       "start": 264,
+       "onset_frame": 288,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 162,
+      "PAUSED_WATERING": 148,
+      "WATCH": 69
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 69,
+     "watch_episodes": 9,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 264,
+       "watch_first": 270,
+       "watch_msg_first": null,
+       "watch_attr_first": 270,
+       "attr_delay_from_600_h": -18.0,
+       "delay_from_start_h": 6.0,
+       "delay_from_300_h": 1.0,
+       "delay_from_600_h": -18.0,
+       "delay_from_1200_h": -44.0,
+       "onset": {
+        "300": 269,
+        "600": 288,
+        "1200": 314
+       },
+       "watch_frames_after_start": 67,
+       "watch_frames_before_start": 2,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.6833333333333333
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_5mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_5mm_corner",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "5.0",
+     "speed_mm_day": "5",
+     "position": "corner",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "347",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "corner",
+       "start": 347,
+       "onset_frame": 376,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 223,
+      "PAUSED_WATERING": 150,
+      "WATCH": 6
+     },
+     "frame_status": {
+      "OK": 253,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 120,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 150,
+     "suppressed_frames": 120,
+     "watch_frames": 6,
+     "watch_episodes": 5,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.43137254901960786,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 347,
+       "watch_first": null,
+       "watch_msg_first": null,
+       "watch_attr_first": null,
+       "attr_delay_from_600_h": null,
+       "delay_from_start_h": null,
+       "delay_from_300_h": null,
+       "delay_from_600_h": null,
+       "delay_from_1200_h": null,
+       "onset": {
+        "300": 356,
+        "600": 376,
+        "1200": 404
+       },
+       "watch_frames_after_start": 0,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.40625
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "cobweb_myc_soft_5mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "cobweb_myc_soft_5mm_edge",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "soft",
+     "ground": "mycelium",
+     "rim_mm": "8.5",
+     "speed_mm_day": "5",
+     "position": "edge",
+     "event_type": "cobweb_soft",
+     "event_start_frame": "313",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "cobweb_soft",
+       "substrate": "cobweb",
+       "speed_mm_day": 5,
+       "position": "edge",
+       "start": 313,
+       "onset_frame": 339,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 174,
+      "PAUSED_WATERING": 148,
+      "WATCH": 57
+     },
+     "frame_status": {
+      "OK": 255,
+      "REJECT_FOG": 18,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 16,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 148,
+     "suppressed_frames": 118,
+     "watch_frames": 57,
+     "watch_episodes": 7,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 18,
+     "reject_fog_total": 18,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.45588235294117646,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 3,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [
+      {
+       "start": 313,
+       "watch_first": 344,
+       "watch_msg_first": 365,
+       "watch_attr_first": 344,
+       "attr_delay_from_600_h": 5.0,
+       "delay_from_start_h": 31.0,
+       "delay_from_300_h": 27.0,
+       "delay_from_600_h": 5.0,
+       "delay_from_1200_h": -22.0,
+       "onset": {
+        "300": 317,
+        "600": 339,
+        "1200": 366
+       },
+       "watch_frames_after_start": 51,
+       "watch_frames_before_start": 6,
+       "alarm_after_start": [],
+       "white_evaluable_after_onset600": 0.8115942028985508
+      }
+     ],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "green_mycelium_10mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_mycelium_10mm_centre",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 88,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 20.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 33,
+      "PAUSED_WATERING": 44,
+      "WATCH": 2,
+      "ALARM_GREEN": 108
+     },
+     "frame_status": {
+      "OK": 120,
+      "REJECT_FOG": 23,
+      "SUPPRESSED_WATERING": 65,
+      "REJECT_LIGHTING": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 44,
+     "suppressed_frames": 65,
+     "watch_frames": 2,
+     "watch_episodes": 2,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3101851851851852,
+     "alarm_episodes": [
+      {
+       "gt_index": 108,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_mycelium_10mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_mycelium_10mm_corner",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "corner",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 10,
+       "position": "corner",
+       "start": 72,
+       "onset_frame": 89,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 19.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 35,
+      "PAUSED_WATERING": 42,
+      "WATCH": 2,
+      "ALARM_GREEN": 108
+     },
+     "frame_status": {
+      "OK": 122,
+      "REJECT_FOG": 23,
+      "SUPPRESSED_WATERING": 63,
+      "REJECT_LIGHTING": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 42,
+     "suppressed_frames": 63,
+     "watch_frames": 2,
+     "watch_episodes": 2,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3194444444444444,
+     "alarm_episodes": [
+      {
+       "gt_index": 108,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_mycelium_10mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_mycelium_10mm_edge",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "edge",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 72,
+       "onset_frame": 86,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 21.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 31,
+      "PAUSED_WATERING": 45,
+      "WATCH": 2,
+      "ALARM_GREEN": 109
+     },
+     "frame_status": {
+      "OK": 120,
+      "REJECT_FOG": 23,
+      "SUPPRESSED_WATERING": 65,
+      "REJECT_LIGHTING": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 45,
+     "suppressed_frames": 65,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3101851851851852,
+     "alarm_episodes": [
+      {
+       "gt_index": 107,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_mycelium_3mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_mycelium_3mm_centre",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "centre",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 3,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 123,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 8.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 53,
+      "PAUSED_WATERING": 46,
+      "WATCH": 3,
+      "ALARM_GREEN": 181
+     },
+     "frame_status": {
+      "OK": 165,
+      "REJECT_FOG": 30,
+      "SUPPRESSED_WATERING": 105,
+      "REJECT_LIGHTING": 12
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 46,
+     "suppressed_frames": 105,
+     "watch_frames": 3,
+     "watch_episodes": 2,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3076923076923077,
+     "alarm_episodes": [
+      {
+       "gt_index": 131,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_mycelium_3mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_mycelium_3mm_corner",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "corner",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 3,
+       "position": "corner",
+       "start": 72,
+       "onset_frame": 126,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 5.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 55,
+      "PAUSED_WATERING": 44,
+      "WATCH": 3,
+      "ALARM_GREEN": 181
+     },
+     "frame_status": {
+      "OK": 167,
+      "REJECT_FOG": 30,
+      "SUPPRESSED_WATERING": 103,
+      "REJECT_LIGHTING": 12
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 44,
+     "suppressed_frames": 103,
+     "watch_frames": 3,
+     "watch_episodes": 2,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3141025641025641,
+     "alarm_episodes": [
+      {
+       "gt_index": 131,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_mycelium_3mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_mycelium_3mm_edge",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "mycelium",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "edge",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 3,
+       "position": "edge",
+       "start": 72,
+       "onset_frame": 118,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 5.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 47,
+      "PAUSED_WATERING": 45,
+      "WATCH": 2,
+      "ALARM_GREEN": 189
+     },
+     "frame_status": {
+      "OK": 164,
+      "REJECT_FOG": 30,
+      "SUPPRESSED_WATERING": 106,
+      "REJECT_LIGHTING": 12
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 45,
+     "suppressed_frames": 106,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.30448717948717946,
+     "alarm_episodes": [
+      {
+       "gt_index": 123,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_peat_10mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_10mm_centre",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 87,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 20.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 34,
+      "PAUSED_WATERING": 42,
+      "WATCH": 2,
+      "ALARM_GREEN": 109
+     },
+     "frame_status": {
+      "OK": 123,
+      "REJECT_FOG": 23,
+      "SUPPRESSED_WATERING": 62,
+      "REJECT_LIGHTING": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 42,
+     "suppressed_frames": 62,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.32407407407407407,
+     "alarm_episodes": [
+      {
+       "gt_index": 107,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_peat_10mm_centre_wB": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_10mm_centre_wB",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 87,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 20.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 20,
+      "PAUSED_WATERING": 83,
+      "WATCH": 2,
+      "OK": 2,
+      "ALARM_GREEN": 109
+     },
+     "frame_status": {
+      "OK": 61,
+      "SUPPRESSED_WATERING": 131,
+      "REJECT_FOG": 23,
+      "REJECT_NOCARD": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 83,
+     "suppressed_frames": 131,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 9,
+     "physical_dark_frames": 91,
+     "pause_budget_frames": 109,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.18055555555555555,
+     "alarm_episodes": [
+      {
+       "gt_index": 107,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_peat_10mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_10mm_corner",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "corner",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 10,
+       "position": "corner",
+       "start": 72,
+       "onset_frame": 89,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 13.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 29,
+      "PAUSED_WATERING": 42,
+      "WATCH": 2,
+      "ALARM_GREEN": 114
+     },
+     "frame_status": {
+      "OK": 123,
+      "REJECT_FOG": 23,
+      "SUPPRESSED_WATERING": 62,
+      "REJECT_LIGHTING": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 42,
+     "suppressed_frames": 62,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.32407407407407407,
+     "alarm_episodes": [
+      {
+       "gt_index": 102,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_peat_10mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_10mm_edge",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "edge",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 72,
+       "onset_frame": 93,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 14.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 34,
+      "PAUSED_WATERING": 41,
+      "WATCH": 3,
+      "ALARM_GREEN": 109
+     },
+     "frame_status": {
+      "OK": 128,
+      "REJECT_FOG": 17,
+      "SUPPRESSED_WATERING": 66,
+      "REJECT_LIGHTING": 5
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 41,
+     "suppressed_frames": 66,
+     "watch_frames": 3,
+     "watch_episodes": 2,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 17,
+     "reject_fog_total": 17,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3472222222222222,
+     "alarm_episodes": [
+      {
+       "gt_index": 107,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_peat_3mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_3mm_centre",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "centre",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 3,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 122,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 3.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 52,
+      "PAUSED_WATERING": 42,
+      "WATCH": 2,
+      "ALARM_GREEN": 187
+     },
+     "frame_status": {
+      "OK": 167,
+      "REJECT_FOG": 30,
+      "SUPPRESSED_WATERING": 103,
+      "REJECT_LIGHTING": 12
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 42,
+     "suppressed_frames": 103,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3141025641025641,
+     "alarm_episodes": [
+      {
+       "gt_index": 125,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_peat_3mm_centre_wB": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_3mm_centre_wB",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "centre",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 3,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 122,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 4.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 26,
+      "PAUSED_WATERING": 93,
+      "OK": 5,
+      "WATCH": 2,
+      "ALARM_GREEN": 186
+     },
+     "frame_status": {
+      "OK": 96,
+      "SUPPRESSED_WATERING": 184,
+      "REJECT_FOG": 30,
+      "REJECT_NOCARD": 1,
+      "REJECT_TINT": 1
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 93,
+     "suppressed_frames": 184,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 13,
+     "physical_dark_frames": 126,
+     "pause_budget_frames": 152,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.20833333333333334,
+     "alarm_episodes": [
+      {
+       "gt_index": 126,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_peat_3mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_3mm_corner",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "corner",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 3,
+       "position": "corner",
+       "start": 72,
+       "onset_frame": 128,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 4.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 55,
+      "PAUSED_WATERING": 46,
+      "WATCH": 2,
+      "ALARM_GREEN": 180
+     },
+     "frame_status": {
+      "OK": 167,
+      "REJECT_FOG": 30,
+      "SUPPRESSED_WATERING": 103,
+      "REJECT_LIGHTING": 12
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 46,
+     "suppressed_frames": 103,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3141025641025641,
+     "alarm_episodes": [
+      {
+       "gt_index": 132,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_peat_3mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_peat_3mm_edge",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "edge",
+     "event_type": "green",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 3,
+       "position": "edge",
+       "start": 72,
+       "onset_frame": 140,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 3.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 61,
+      "PAUSED_WATERING": 47,
+      "WATCH": 6,
+      "ALARM_GREEN": 169
+     },
+     "frame_status": {
+      "OK": 174,
+      "REJECT_FOG": 24,
+      "SUPPRESSED_WATERING": 105,
+      "REJECT_LIGHTING": 9
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 47,
+     "suppressed_frames": 105,
+     "watch_frames": 6,
+     "watch_episodes": 2,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 24,
+     "reject_fog_total": 24,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.33653846153846156,
+     "alarm_episodes": [
+      {
+       "gt_index": 143,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_teal_10mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_teal_10mm_centre",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "centre",
+     "event_type": "teal",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "teal",
+       "substrate": "teal_peat",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 87,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 0.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 27,
+      "PAUSED_WATERING": 29,
+      "WATCH": 2,
+      "ALARM_GREEN": 129
+     },
+     "frame_status": {
+      "OK": 122,
+      "REJECT_FOG": 23,
+      "SUPPRESSED_WATERING": 63,
+      "REJECT_LIGHTING": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 29,
+     "suppressed_frames": 63,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3194444444444444,
+     "alarm_episodes": [
+      {
+       "gt_index": 87,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_teal_10mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_teal_10mm_corner",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "corner",
+     "event_type": "teal",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "teal",
+       "substrate": "teal_peat",
+       "speed_mm_day": 10,
+       "position": "corner",
+       "start": 72,
+       "onset_frame": 89,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 1.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 27,
+      "PAUSED_WATERING": 32,
+      "WATCH": 2,
+      "ALARM_GREEN": 126
+     },
+     "frame_status": {
+      "OK": 122,
+      "REJECT_FOG": 23,
+      "SUPPRESSED_WATERING": 63,
+      "REJECT_LIGHTING": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 32,
+     "suppressed_frames": 63,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 23,
+     "reject_fog_total": 23,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3194444444444444,
+     "alarm_episodes": [
+      {
+       "gt_index": 90,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_teal_10mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_teal_10mm_edge",
+     "seed": "303",
+     "n_frames": "216",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "10",
+     "position": "edge",
+     "event_type": "teal",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "teal",
+       "substrate": "teal_peat",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 72,
+       "onset_frame": 93,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": -1.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.2857142857142858,
+     "frames": 216
+    },
+    "v3": {
+     "n": 216,
+     "weeks": 1.2857142857142858,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 27,
+      "PAUSED_WATERING": 34,
+      "WATCH": 2,
+      "ALARM_GREEN": 124
+     },
+     "frame_status": {
+      "OK": 128,
+      "REJECT_FOG": 17,
+      "SUPPRESSED_WATERING": 66,
+      "REJECT_LIGHTING": 5
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 34,
+     "suppressed_frames": 66,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 4,
+     "physical_dark_frames": 58,
+     "pause_budget_frames": 66,
+     "fog_frames": 37,
+     "reject_fog_on_fog_frames": 17,
+     "reject_fog_total": 17,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3472222222222222,
+     "alarm_episodes": [
+      {
+       "gt_index": 92,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 216
+    }
+   },
+   "green_teal_3mm_centre": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_teal_3mm_centre",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "centre",
+     "event_type": "teal",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "teal",
+       "substrate": "teal_peat",
+       "speed_mm_day": 3,
+       "position": "centre",
+       "start": 72,
+       "onset_frame": 122,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": -5.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 44,
+      "PAUSED_WATERING": 42,
+      "WATCH": 2,
+      "ALARM_GREEN": 195
+     },
+     "frame_status": {
+      "OK": 167,
+      "REJECT_FOG": 30,
+      "SUPPRESSED_WATERING": 103,
+      "REJECT_LIGHTING": 12
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 42,
+     "suppressed_frames": 103,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3141025641025641,
+     "alarm_episodes": [
+      {
+       "gt_index": 117,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_teal_3mm_corner": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_teal_3mm_corner",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "corner",
+     "event_type": "teal",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "teal",
+       "substrate": "teal_peat",
+       "speed_mm_day": 3,
+       "position": "corner",
+       "start": 72,
+       "onset_frame": 128,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": -3.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 52,
+      "PAUSED_WATERING": 42,
+      "WATCH": 2,
+      "ALARM_GREEN": 187
+     },
+     "frame_status": {
+      "OK": 167,
+      "REJECT_FOG": 30,
+      "SUPPRESSED_WATERING": 103,
+      "REJECT_LIGHTING": 12
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 42,
+     "suppressed_frames": 103,
+     "watch_frames": 2,
+     "watch_episodes": 1,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 30,
+     "reject_fog_total": 30,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3141025641025641,
+     "alarm_episodes": [
+      {
+       "gt_index": 125,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "green_teal_3mm_edge": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "green_teal_3mm_edge",
+     "seed": "303",
+     "n_frames": "312",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "bare",
+     "rim_mm": "",
+     "speed_mm_day": "3",
+     "position": "edge",
+     "event_type": "teal",
+     "event_start_frame": "72",
+     "card_faults": ""
+    },
+    "no_mold": false,
+    "score": {
+     "events": [
+      {
+       "type": "teal",
+       "substrate": "teal_peat",
+       "speed_mm_day": 3,
+       "position": "edge",
+       "start": 72,
+       "onset_frame": 140,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 3.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.8571428571428572,
+     "frames": 312
+    },
+    "v3": {
+     "n": 312,
+     "weeks": 1.8571428571428572,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 61,
+      "PAUSED_WATERING": 45,
+      "WATCH": 8,
+      "ALARM_GREEN": 169
+     },
+     "frame_status": {
+      "OK": 174,
+      "REJECT_FOG": 24,
+      "SUPPRESSED_WATERING": 105,
+      "REJECT_LIGHTING": 9
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 45,
+     "suppressed_frames": 105,
+     "watch_frames": 8,
+     "watch_episodes": 2,
+     "n_waterings": 6,
+     "physical_dark_frames": 86,
+     "pause_budget_frames": 98,
+     "fog_frames": 52,
+     "reject_fog_on_fog_frames": 24,
+     "reject_fog_total": 24,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.33653846153846156,
+     "alarm_episodes": [
+      {
+       "gt_index": 143,
+       "status": "ALARM_GREEN"
+      }
+     ],
+     "caps": 10,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 312
+    }
+   },
+   "nomold_A_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_A_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 235,
+      "PAUSED_WATERING": 144
+     },
+     "frame_status": {
+      "OK": 244,
+      "REJECT_FOG": 22,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 15,
+      "GLOBAL_EVENT": 1,
+      "REJECT_TINT": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 144,
+     "suppressed_frames": 118,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 22,
+     "reject_fog_total": 22,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.42892156862745096,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_B_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_B_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 13,
+      "PAUSED_WATERING": 163,
+      "OK": 232
+     },
+     "frame_status": {
+      "OK": 235,
+      "SUPPRESSED_WATERING": 145,
+      "REJECT_FOG": 21,
+      "GLOBAL_EVENT": 1,
+      "REJECT_TINT": 6
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 163,
+     "suppressed_frames": 145,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 17,
+     "physical_dark_frames": 156,
+     "pause_budget_frames": 190,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 21,
+     "reject_fog_total": 21,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.5367647058823529,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_C_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_C_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "contrast",
+     "watering_model": "B",
+     "light_variant": "moderate",
+     "light_swing_x": "1.41",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 17,
+      "PAUSED_WATERING": 217,
+      "OK": 174
+     },
+     "frame_status": {
+      "OK": 161,
+      "SUPPRESSED_WATERING": 68,
+      "REJECT_LIGHTING": 151,
+      "REJECT_TINT": 6,
+      "REJECT_FOG": 22
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 217,
+     "suppressed_frames": 68,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 17,
+     "physical_dark_frames": 156,
+     "pause_budget_frames": 190,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 22,
+     "reject_fog_total": 22,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.3235294117647059,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_D_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_D_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "contrast",
+     "watering_model": "B",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 13,
+      "PAUSED_WATERING": 173,
+      "OK": 219,
+      "WATCH": 3
+     },
+     "frame_status": {
+      "OK": 215,
+      "SUPPRESSED_WATERING": 148,
+      "REJECT_FOG": 22,
+      "REJECT_LIGHTING": 16,
+      "GLOBAL_EVENT": 1,
+      "REJECT_TINT": 6
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 173,
+     "suppressed_frames": 148,
+     "watch_frames": 3,
+     "watch_episodes": 1,
+     "n_waterings": 17,
+     "physical_dark_frames": 156,
+     "pause_budget_frames": 190,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 22,
+     "reject_fog_total": 22,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4681372549019608,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_E_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_E_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "sensitivity",
+     "watering_model": "A",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 243,
+      "PAUSED_WATERING": 135,
+      "WATCH": 1
+     },
+     "frame_status": {
+      "OK": 262,
+      "REJECT_FOG": 21,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_TINT": 7
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 135,
+     "suppressed_frames": 118,
+     "watch_frames": 1,
+     "watch_episodes": 1,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 21,
+     "reject_fog_total": 21,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.5122549019607843,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 1,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_card_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_card_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 235,
+      "PAUSED_WATERING": 144
+     },
+     "frame_status": {
+      "OK": 244,
+      "REJECT_FOG": 22,
+      "SUPPRESSED_WATERING": 118,
+      "REJECT_LIGHTING": 15,
+      "GLOBAL_EVENT": 1,
+      "REJECT_TINT": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 144,
+     "suppressed_frames": 118,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 22,
+     "reject_fog_total": 22,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.42892156862745096,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_card_dirty_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_card_dirty_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": "dirty"
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 81,
+      "PAUSED_WATERING": 76,
+      "WATCH": 6,
+      "DEGRADED": 216
+     },
+     "frame_status": {
+      "OK": 142,
+      "REJECT_FOG": 13,
+      "SUPPRESSED_WATERING": 75,
+      "REJECT_LIGHTING": 3,
+      "GLOBAL_EVENT": 1,
+      "REJECT_NOCARD": 174
+     },
+     "degraded_frames": 216,
+     "paused_sys_frames": 76,
+     "suppressed_frames": 75,
+     "watch_frames": 6,
+     "watch_episodes": 3,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 13,
+     "reject_fog_total": 13,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.2181372549019608,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 1,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_card_removed_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_card_removed_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": "removed"
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 51,
+      "OK": 203,
+      "PAUSED_WATERING": 130,
+      "DEGRADED": 24
+     },
+     "frame_status": {
+      "OK": 236,
+      "REJECT_FOG": 22,
+      "SUPPRESSED_WATERING": 106,
+      "REJECT_LIGHTING": 15,
+      "GLOBAL_EVENT": 1,
+      "REJECT_DARK": 28
+     },
+     "degraded_frames": 24,
+     "paused_sys_frames": 130,
+     "suppressed_frames": 106,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 22,
+     "reject_fog_total": 22,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.375,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_card_shadow_17d": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "nomold_card_shadow_17d",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": "shadow;shadow"
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 40,
+      "OK": 213,
+      "PAUSED_WATERING": 131,
+      "WATCH": 1,
+      "DEGRADED": 23
+     },
+     "frame_status": {
+      "OK": 256,
+      "REJECT_FOG": 20,
+      "SUPPRESSED_WATERING": 110,
+      "REJECT_LIGHTING": 13,
+      "GLOBAL_EVENT": 1,
+      "REJECT_TINT": 8
+     },
+     "degraded_frames": 23,
+     "paused_sys_frames": 131,
+     "suppressed_frames": 110,
+     "watch_frames": 1,
+     "watch_episodes": 1,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 20,
+     "reject_fog_total": 20,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4411764705882353,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "white_breakthrough": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "white_breakthrough",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "white_control",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 234,
+      "PAUSED_WATERING": 145
+     },
+     "frame_status": {
+      "OK": 245,
+      "REJECT_FOG": 24,
+      "SUPPRESSED_WATERING": 119,
+      "REJECT_LIGHTING": 20
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 145,
+     "suppressed_frames": 119,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 24,
+     "reject_fog_total": 24,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.43137254901960786,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "white_fruiting": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "white_fruiting",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "white_control",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 178,
+      "PAUSED_WATERING": 127,
+      "WATCH": 74
+     },
+     "frame_status": {
+      "OK": 258,
+      "REJECT_FOG": 22,
+      "SUPPRESSED_WATERING": 105,
+      "REJECT_LIGHTING": 15,
+      "REJECT_TINT": 8
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 127,
+     "suppressed_frames": 105,
+     "watch_frames": 74,
+     "watch_episodes": 5,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 22,
+     "reject_fog_total": 22,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.5024509803921569,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 4,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "white_harvest": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "white_harvest",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "white_control",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 242,
+      "PAUSED_WATERING": 137
+     },
+     "frame_status": {
+      "OK": 247,
+      "REJECT_FOG": 32,
+      "SUPPRESSED_WATERING": 112,
+      "REJECT_LIGHTING": 12,
+      "REJECT_TINT": 5
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 137,
+     "suppressed_frames": 112,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 32,
+     "reject_fog_total": 32,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4362745098039216,
+     "alarm_episodes": [],
+     "caps": 14,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "white_pinclumps": {
+    "manifest": {
+     "camera": "CAM3",
+     "scenario": "white_pinclumps",
+     "seed": "303",
+     "n_frames": "408",
+     "set": "white_control",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 233,
+      "PAUSED_WATERING": 146
+     },
+     "frame_status": {
+      "OK": 240,
+      "REJECT_FOG": 26,
+      "SUPPRESSED_WATERING": 129,
+      "REJECT_LIGHTING": 13
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 146,
+     "suppressed_frames": 129,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 110,
+     "pause_budget_frames": 126,
+     "fog_frames": 60,
+     "reject_fog_on_fog_frames": 26,
+     "reject_fog_total": 26,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.36519607843137253,
+     "alarm_episodes": [],
+     "caps": 15,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   }
+  },
+  "CAM4": {
+   "nomold_A_17d": {
+    "manifest": {
+     "camera": "CAM4",
+     "scenario": "nomold_A_17d",
+     "seed": "404",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 23,
+      "OK": 246,
+      "PAUSED_WATERING": 137,
+      "DEGRADED": 2
+     },
+     "frame_status": {
+      "OK": 232,
+      "REJECT_LIGHTING": 24,
+      "REJECT_FOG": 38,
+      "SUPPRESSED_WATERING": 114
+     },
+     "degraded_frames": 2,
+     "paused_sys_frames": 137,
+     "suppressed_frames": 114,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 8,
+     "physical_dark_frames": 114,
+     "pause_budget_frames": 130,
+     "fog_frames": 73,
+     "reject_fog_on_fog_frames": 38,
+     "reject_fog_total": 38,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.40441176470588236,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_B_17d": {
+    "manifest": {
+     "camera": "CAM4",
+     "scenario": "nomold_B_17d",
+     "seed": "404",
+     "n_frames": "408",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 11,
+      "PAUSED_WATERING": 183,
+      "OK": 214
+     },
+     "frame_status": {
+      "OK": 214,
+      "SUPPRESSED_WATERING": 155,
+      "REJECT_FOG": 39
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 183,
+     "suppressed_frames": 155,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 17,
+     "physical_dark_frames": 181,
+     "pause_budget_frames": 215,
+     "fog_frames": 73,
+     "reject_fog_on_fog_frames": 39,
+     "reject_fog_total": 39,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.44607843137254904,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   }
+  },
+  "CAM5": {
+   "nomold_A_17d": {
+    "manifest": {
+     "camera": "CAM5",
+     "scenario": "nomold_A_17d",
+     "seed": "505",
+     "n_frames": "408",
+     "set": "primary",
+     "watering_model": "A",
+     "light_variant": "v2",
+     "light_swing_x": "1.174",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 29,
+      "OK": 244,
+      "PAUSED_WATERING": 134,
+      "WATCH": 1
+     },
+     "frame_status": {
+      "OK": 239,
+      "REJECT_FOG": 40,
+      "SUPPRESSED_WATERING": 124,
+      "REJECT_LIGHTING": 5
+     },
+     "degraded_frames": 0,
+     "paused_sys_frames": 134,
+     "suppressed_frames": 124,
+     "watch_frames": 1,
+     "watch_episodes": 1,
+     "n_waterings": 8,
+     "physical_dark_frames": 118,
+     "pause_budget_frames": 134,
+     "fog_frames": 77,
+     "reject_fog_on_fog_frames": 40,
+     "reject_fog_total": 40,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.41421568627450983,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   },
+   "nomold_B_17d": {
+    "manifest": {
+     "camera": "CAM5",
+     "scenario": "nomold_B_17d",
+     "seed": "505",
+     "n_frames": "408",
+     "set": "sensitivity",
+     "watering_model": "B",
+     "light_variant": "gentle",
+     "light_swing_x": "1.105",
+     "edge": "",
+     "ground": "",
+     "rim_mm": "",
+     "speed_mm_day": "",
+     "position": "",
+     "event_type": "",
+     "event_start_frame": "",
+     "card_faults": ""
+    },
+    "no_mold": true,
+    "score": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "v3": {
+     "n": 408,
+     "weeks": 2.4285714285714284,
+     "system_status": {
+      "BASELINE_BUILDING": 23,
+      "PAUSED_WATERING": 193,
+      "OK": 191,
+      "DEGRADED": 1
+     },
+     "frame_status": {
+      "OK": 198,
+      "SUPPRESSED_WATERING": 171,
+      "REJECT_FOG": 39
+     },
+     "degraded_frames": 1,
+     "paused_sys_frames": 193,
+     "suppressed_frames": 171,
+     "watch_frames": 0,
+     "watch_episodes": 0,
+     "n_waterings": 17,
+     "physical_dark_frames": 197,
+     "pause_budget_frames": 231,
+     "fog_frames": 77,
+     "reject_fog_on_fog_frames": 39,
+     "reject_fog_total": 39,
+     "reanchors": 0,
+     "reanchors_fog_attrib": 0,
+     "white_evaluable_share": 0.4166666666666667,
+     "alarm_episodes": [],
+     "caps": 12,
+     "caps_wrongly_alarmed": 0,
+     "caps_in_watch_cells_no_mold": 0,
+     "probable_mushroom_cellframes": 0,
+     "probable_mushroom_on_mold_no_cap_cellframes": 0,
+     "cobweb": [],
+     "crash": null,
+     "frames_logged": 408
+    }
+   }
+  }
+ }
+}

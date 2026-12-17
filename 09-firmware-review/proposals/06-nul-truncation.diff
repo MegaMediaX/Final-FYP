@@ -1,0 +1,23 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -440,11 +440,17 @@
+ // Manual test commands from the Serial Monitor (see header)
+ void ctrlSerialCommands() {
+   static char buf[8]; static uint8_t len = 0;
++  static bool bad = false;
+   while (Serial.available()) {
+     char c = Serial.read();
+-    if (c != '\n' && c != '\r') { if (len < sizeof(buf) - 1) buf[len++] = toupper(c); continue; }
++    if (c != '\n' && c != '\r') {
++      if ((uint8_t)c < 0x20 || (uint8_t)c > 0x7E) bad = true;   // NUL / control / non-ASCII byte
++      if (len < sizeof(buf) - 1) buf[len++] = toupper(c);
++      continue;
++    }
+     if (len == 0) continue;
+     buf[len] = 0; len = 0;
++    if (bad) { bad = false; Serial.println("CMD,rejected"); continue; }
+     uint32_t now = millis();
+     if      (!strcmp(buf, "A"))  { manualMode = false; Serial.println("MODE,AUTO"); continue; }
+     manualMode = true;

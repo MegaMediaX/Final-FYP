@@ -1,0 +1,26 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -437,12 +437,20 @@
+     startPump(now);
+ }
+ 
++const uint32_t CMD_LINE_TIMEOUT_MS  = 1000;   // a half-received line older than this is dropped
+ // Manual test commands from the Serial Monitor (see header)
+ void ctrlSerialCommands() {
+   static char buf[8]; static uint8_t len = 0;
++  static uint32_t lastRx = 0;
+   while (Serial.available()) {
+     char c = Serial.read();
+-    if (c != '\n' && c != '\r') { if (len < sizeof(buf) - 1) buf[len++] = toupper(c); continue; }
++    uint32_t rx = millis();
++    if (len > 0 && rx - lastRx > CMD_LINE_TIMEOUT_MS) { len = 0; }   // drop stale noise
++    lastRx = rx;
++    if (c != '\n' && c != '\r') {
++      if (len < sizeof(buf) - 1) buf[len++] = toupper(c);
++      continue;
++    }
+     if (len == 0) continue;
+     buf[len] = 0; len = 0;
+     uint32_t now = millis();

@@ -1,0 +1,459 @@
+{
+ "config_sha256": "bd4647bb71204afdbd8131e875151a5ab9cef037b26cc97f4a1bff6e1f5d2a0d",
+ "engine": "molddet2",
+ "cameras": {
+  "CAM1": {
+   "nomold": [
+    {
+     "scenario": "nomold_card_17d",
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    {
+     "scenario": "nomold_card_dirty_17d",
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    {
+     "scenario": "nomold_card_removed_17d",
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    {
+     "scenario": "nomold_card_shadow_17d",
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    }
+   ],
+   "events": [
+    {
+     "type": "cobweb",
+     "substrate": "cobweb",
+     "speed_mm_day": 10,
+     "position": "centre",
+     "start": 24,
+     "onset_frame": 38,
+     "evaluable": true,
+     "detected": false,
+     "type_match": null,
+     "delay_h": null
+    },
+    {
+     "type": "cobweb",
+     "substrate": "cobweb",
+     "speed_mm_day": 10,
+     "position": "edge",
+     "start": 24,
+     "onset_frame": 42,
+     "evaluable": true,
+     "detected": false,
+     "type_match": null,
+     "delay_h": null
+    },
+    {
+     "type": "cobweb",
+     "substrate": "cobweb",
+     "speed_mm_day": 3,
+     "position": "centre",
+     "start": 24,
+     "onset_frame": 70,
+     "evaluable": true,
+     "detected": false,
+     "type_match": null,
+     "delay_h": null
+    },
+    {
+     "type": "cobweb",
+     "substrate": "cobweb",
+     "speed_mm_day": 3,
+     "position": "edge",
+     "start": 24,
+     "onset_frame": 82,
+     "evaluable": true,
+     "detected": false,
+     "type_match": null,
+     "delay_h": null
+    },
+    {
+     "type": "green",
+     "substrate": "green_mycelium",
+     "speed_mm_day": 10,
+     "position": "centre",
+     "start": 24,
+     "onset_frame": 38,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": 23.0
+    },
+    {
+     "type": "green",
+     "substrate": "green_mycelium",
+     "speed_mm_day": 10,
+     "position": "edge",
+     "start": 24,
+     "onset_frame": 42,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": 19.0
+    },
+    {
+     "type": "green",
+     "substrate": "green_mycelium",
+     "speed_mm_day": 3,
+     "position": "centre",
+     "start": 24,
+     "onset_frame": 70,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": -1.0
+    },
+    {
+     "type": "green",
+     "substrate": "green_mycelium",
+     "speed_mm_day": 3,
+     "position": "edge",
+     "start": 24,
+     "onset_frame": 82,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": 25.0
+    },
+    {
+     "type": "green",
+     "substrate": "green_peat",
+     "speed_mm_day": 10,
+     "position": "centre",
+     "start": 24,
+     "onset_frame": 40,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": 19.0
+    },
+    {
+     "type": "green",
+     "substrate": "green_peat",
+     "speed_mm_day": 10,
+     "position": "edge",
+     "start": 24,
+     "onset_frame": 42,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": 19.0
+    },
+    {
+     "type": "green",
+     "substrate": "green_peat",
+     "speed_mm_day": 3,
+     "position": "centre",
+     "start": 24,
+     "onset_frame": 76,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": 4.0
+    },
+    {
+     "type": "green",
+     "substrate": "green_peat",
+     "speed_mm_day": 3,
+     "position": "edge",
+     "start": 24,
+     "onset_frame": 82,
+     "evaluable": true,
+     "detected": true,
+     "type_match": true,
+     "delay_h": 25.0
+    }
+   ],
+   "scenarios": {
+    "moldmush_cobweb_10mm_centre": {
+     "events": [
+      {
+       "type": "cobweb",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 24,
+       "onset_frame": 38,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 0.5714285714285714,
+     "frames": 96
+    },
+    "moldmush_cobweb_10mm_edge": {
+     "events": [
+      {
+       "type": "cobweb",
+       "substrate": "cobweb",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 24,
+       "onset_frame": 42,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 0.5714285714285714,
+     "frames": 96
+    },
+    "moldmush_cobweb_3mm_centre": {
+     "events": [
+      {
+       "type": "cobweb",
+       "substrate": "cobweb",
+       "speed_mm_day": 3,
+       "position": "centre",
+       "start": 24,
+       "onset_frame": 70,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 1.0,
+     "frames": 168
+    },
+    "moldmush_cobweb_3mm_edge": {
+     "events": [
+      {
+       "type": "cobweb",
+       "substrate": "cobweb",
+       "speed_mm_day": 3,
+       "position": "edge",
+       "start": 24,
+       "onset_frame": 82,
+       "evaluable": true,
+       "detected": false,
+       "type_match": null,
+       "delay_h": null
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 1.0,
+     "frames": 168
+    },
+    "moldmush_green_mycelium_10mm_centre": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 24,
+       "onset_frame": 38,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 23.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 0.5714285714285714,
+     "frames": 96
+    },
+    "moldmush_green_mycelium_10mm_edge": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 24,
+       "onset_frame": 42,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 19.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 0.5714285714285714,
+     "frames": 96
+    },
+    "moldmush_green_mycelium_3mm_centre": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 3,
+       "position": "centre",
+       "start": 24,
+       "onset_frame": 70,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": -1.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.0,
+     "frames": 168
+    },
+    "moldmush_green_mycelium_3mm_edge": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_mycelium",
+       "speed_mm_day": 3,
+       "position": "edge",
+       "start": 24,
+       "onset_frame": 82,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 25.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.0,
+     "frames": 168
+    },
+    "moldmush_green_peat_10mm_centre": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 10,
+       "position": "centre",
+       "start": 24,
+       "onset_frame": 40,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 19.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 0.5714285714285714,
+     "frames": 96
+    },
+    "moldmush_green_peat_10mm_edge": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 10,
+       "position": "edge",
+       "start": 24,
+       "onset_frame": 42,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 19.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 0.5714285714285714,
+     "frames": 96
+    },
+    "moldmush_green_peat_3mm_centre": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 3,
+       "position": "centre",
+       "start": 24,
+       "onset_frame": 76,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 4.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.0,
+     "frames": 168
+    },
+    "moldmush_green_peat_3mm_edge": {
+     "events": [
+      {
+       "type": "green",
+       "substrate": "green_peat",
+       "speed_mm_day": 3,
+       "position": "edge",
+       "start": 24,
+       "onset_frame": 82,
+       "evaluable": true,
+       "detected": true,
+       "type_match": true,
+       "delay_h": 25.0
+      }
+     ],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 1,
+     "camera_weeks": 1.0,
+     "frames": 168
+    },
+    "nomold_card_17d": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "nomold_card_dirty_17d": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "nomold_card_removed_17d": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    },
+    "nomold_card_shadow_17d": {
+     "events": [],
+     "false_alarm_episodes": 0,
+     "alarm_episodes": 0,
+     "camera_weeks": 2.4285714285714284,
+     "frames": 408
+    }
+   }
+  }
+ },
+ "v1_vs_v2": null
+}

@@ -1,0 +1,97 @@
+# molddet default configuration (design.md section 2). Edit values; keep keys.
+input:
+  photos_dir: photos
+  cameras:
+  - CAM1
+  filename_regex: ^(CAM\d)_(\d{8}_\d{6})\.jpg$
+  ignore_regex: ^latest_
+  events_file: events.csv
+  poll_seconds: 30
+  expected_size:
+  - 640
+  - 480
+  index_regex: ^frame_(\d+)\.jpg$
+  index_camera: CAM1
+  index_interval_hours: 1.0
+  index_epoch: '2026-01-01 00:00:00'
+grid:
+  roi:
+  - 0
+  - 0
+  - 640
+  - 480
+  subcell_px: 16
+  subcells_per_cell: 5
+  exclude_cells: []
+  mask_rects: []
+pixel:
+  gamma: 2.2
+  clip_level: 250
+  dark_level: 8
+  max_clip_frac: 0.05
+  max_dark_frac: 0.5
+  eps: 0.01
+reference:
+  mode: global
+  white_rect: null
+  black_rect: null
+  trim: 0.1
+  gain_max_ratio: 2.0
+quality:
+  tint_max: 0.3
+  fog_veil_delta: 0.06
+  fog_contrast_drop: 0.35
+  min_valid_frac: 0.7
+  global_jump: 0.15
+  global_frac: 0.5
+  max_consecutive_global: 6
+  dark_frame_level: 0.02
+  dark_white_patch: 0.05
+  duplicate_eps: 0.0001
+baseline:
+  n_frames: 6
+  max_hours: 12
+rate:
+  window_hours: 12
+  min_points: 5
+green:
+  gs_on: 0.2
+  gs_off: 0.12
+  abs_margin: 0.05
+  cell_area_on: 0.08
+  cell_area_off: 0.04
+  n_on: 3
+  n_off: 6
+white:
+  e_on: 0.25
+  e_off: 0.15
+  rate_on: 0.15
+  noise_k: 4
+  abs_min: 0.35
+  cell_area_on: 0.2
+  cell_growth_on: 0.2
+  cell_area_off: 0.1
+  n_on: 4
+  n_off: 6
+persistence:
+  min_on_hours: 2
+cell:
+  min_valid_frac: 0.6
+stage:
+  case_run_days: 7
+  case_run_factor: 1.5
+  pinning_day: 7
+mushroom:
+  blob_max_subcells: 9
+  dT_min: 0.34
+watering:
+  suppress_hours: 3
+alarm:
+  min_cells: 1
+  latch: true
+  stale_hours: 3
+output:
+  dir: mold_out
+  annotate_every: 1
+  keep_annotated_days: 30
+  debug_subcells: false

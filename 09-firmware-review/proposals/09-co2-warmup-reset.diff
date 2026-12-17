@@ -1,0 +1,16 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -413,8 +413,10 @@
+ 
+   // ---- fans: CO2 too high OR humidity too high ----
+   bool co2Valid = co2SensorOk && !co2WarmingUp;
++  bool co2Warm  = co2SensorOk && co2WarmingUp;   // preheat reading: may start the fans, never keeps them on
+   bool rhValid  = dhtSensorOk;
+-  bool co2High  = co2Valid && (fanOn ? co2Ppm >= CO2_FAN_OFF_PPM : co2Ppm > CO2_FAN_ON_PPM);
++  bool co2High  = (co2Valid && (fanOn ? co2Ppm >= CO2_FAN_OFF_PPM : co2Ppm > CO2_FAN_ON_PPM)) ||
++                  (co2Warm && co2Ppm > CO2_FAN_ON_PPM);
+   bool rhHigh   = rhValid  && (fanOn ? airHumidityPct >= RH_FAN_OFF_PCT : airHumidityPct > RH_FAN_ON_PCT);
+   bool wantFan  = co2High || rhHigh;
+   fanReason = co2High ? (rhHigh ? "CO2+RH" : "CO2") : (rhHigh ? "RH" : "-");

@@ -1,0 +1,27 @@
+# Site configuration for molddet2 (python -m molddet2.run --config configs/v2.yaml --frames DIR --out DIR).
+# Only what differs from molddet2/defaults.yaml is listed. Every default, its tier ([TUNED] [FORMAT] [JUDGE] [GUESS]
+# [SITE]) and its justification are in defaults.yaml. Unknown keys are refused, so a typo cannot pass silently.
+#
+# Only five values may be tuned (design v2 6.1): green.s_min, green.f_G, white.k_w, region.A_min, white.g_on.
+# Tune them on CAM1 only, then freeze them for the other cameras. Do not edit [JUDGE] values to fit a result.
+
+input:
+  cameras: [CAM1]                 # [SITE] list every camera whose frames are in the folder
+  utc_offset_hours: 0.0           # [SITE] set to the local offset of the filename stamps (frames carry local time)
+
+card:
+  # Card mode is the design operating mode (design 2.1-2.2): fog, tint and lighting gates, absolute-level and
+  # health checks, and alarms all need the card. `global` is only an explicit fallback: no card, WATCH only,
+  # and every frame/status message says "no card (global mode)".
+  mode: card                      # [SITE] design mode. `global` = loud WATCH-only fallback
+  white_rect: [8, 8, 40, 40]      # [SITE] PLACEHOLDER pixel rectangle of the light-grey patch: replace from the calibration photo
+  black_rect: [48, 8, 80, 40]     # [SITE] PLACEHOLDER pixel rectangle of the black patch: replace from the calibration photo
+  # ae_locked: true               # [SITE] only if the camera firmware AE/AWB is verified locked (enables the absolute level and chroma checks)
+
+geometry:
+  bed_width_mm: 680.0             # [GUESS] replace with the calibration photo measurement; areas and rates scale with it
+
+grid:
+  # exclude_cells: [r0c0]         # [SITE] cells holding the card or the frame edge
+  # mask_rects: [[0, 0, 112, 64]] # [SITE] pixel rectangles never judged (card holder, ruler, cable)
+  roi: [0, 0, 640, 480]

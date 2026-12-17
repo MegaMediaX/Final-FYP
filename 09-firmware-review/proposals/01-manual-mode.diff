@@ -1,0 +1,67 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -36,8 +36,10 @@
+     F1 / F0  fans on/off      H1 / H0  humidifier on/off
+     C1 / C0  cooler on/off    P        one 5 s pump pulse
+     P<n>     pump pulse of n seconds (1-30), e.g. P10     P0  pump off now
+-    A        back to automatic control
+-  Any manual command switches the board to MANUAL mode until A is sent.
++    M        enter MANUAL mode (all commands above are ignored in AUTO mode)
++    A        back to automatic control (also automatic after 15 min without a command)
++  Unknown or damaged lines never change the mode. In MANUAL the cooler is still
++  switched off when no air temperature is available.
+   ============================================================================
+ */
+ #include <OneWire.h>
+@@ -353,6 +355,7 @@
+ const uint32_t COOLER_MIN_OFF_MS    = 180000;
+ const uint32_t FAN_HUM_MIN_SWITCH_MS = 30000; // fans / humidifier: at least 30 s between changes
+ const uint32_t CONTROL_INTERVAL_MS  = 1000;   // control decision once per second
++const uint32_t MANUAL_TIMEOUT_MS    = 900000; // 15 min without a command: back to AUTO
+ 
+ // ---- results / state ----
+ bool fanOn = false, humOn = false, coolOn = false, pumpOn = false;
+@@ -364,6 +367,7 @@
+ static uint32_t ctrlLast = 0, fanChanged = 0, humChanged = 0, coolChanged = 0;
+ static uint32_t pumpStart = 0, pumpLastPulse = 0, pumpPulseMs = 5000;
+ static bool     pumpEverRun = false;
++static uint32_t manualSince = 0;
+ 
+ static void relayWrite(uint8_t pin, bool on) {
+   digitalWrite(pin, (on ^ RELAY_ACTIVE_LOW) ? HIGH : LOW);
+@@ -407,7 +411,14 @@
+ void ctrlUpdate() {
+   uint32_t now = millis();
+   if (pumpOn && now - pumpStart >= pumpPulseMs) { pumpOn = false; relayWrite(RELAY_PUMP_PIN, false); }
+-  if (manualMode) return;
++  if (manualMode) {
++    if (now - manualSince >= MANUAL_TIMEOUT_MS) { manualMode = false; Serial.println("MODE,AUTO,reason=manual-timeout"); }
++    else {
++      // safety cutoff that stays active in MANUAL: no air temperature at all -> cooler off
++      if (!dhtSensorOk && !dsSensorOk) setCool(false, now, true);
++      return;
++    }
++  }
+   if (now - ctrlLast < CONTROL_INTERVAL_MS) return;
+   ctrlLast = now;
+ 
+@@ -447,7 +458,8 @@
+     buf[len] = 0; len = 0;
+     uint32_t now = millis();
+     if      (!strcmp(buf, "A"))  { manualMode = false; Serial.println("MODE,AUTO"); continue; }
+-    manualMode = true;
++    if      (!strcmp(buf, "M"))  { manualMode = true; manualSince = now; Serial.println("MODE,MANUAL"); continue; }
++    if (!manualMode) { Serial.printf("CMD,ignored=%s (send M first)\n", buf); continue; }
+     if      (!strcmp(buf, "F1")) setFan(true, now, true);
+     else if (!strcmp(buf, "F0")) setFan(false, now, true);
+     else if (!strcmp(buf, "H1")) setHum(true, now, true);
+@@ -460,6 +472,7 @@
+       if (!pumpOn) startPump(now, (uint32_t)atoi(buf + 1) * 1000UL);
+     }
+     else { Serial.printf("CMD,unknown=%s\n", buf); continue; }
++    manualSince = now;                           // an accepted command restarts the timeout
+     Serial.printf("MODE,MANUAL,cmd=%s\n", buf);
+   }
+ }

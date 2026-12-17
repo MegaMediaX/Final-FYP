@@ -1,0 +1,50 @@
+{
+  "schema": "fyp-sensor-status/1",
+  "source": "board",
+  "device": {
+    "uptime_s": 15,
+    "boot_count": 7,
+    "reset_reason": "BROWNOUT",
+    "heap_free": 182340,
+    "fw": "wp5-example"
+  },
+  "net": {
+    "mode": "STA",
+    "rssi_dbm": -61
+  },
+  "sample": {
+    "seq": 3,
+    "age_s": 0.4,
+    "stale": false,
+    "time": null
+  },
+  "sensors": {
+    "t1": 24.4,
+    "t2": 24.7,
+    "tavg": 24.55,
+    "airT": 24.6,
+    "rh": 87.5,
+    "soil1": 72,
+    "soil2": 74,
+    "soil": 73,
+    "co2": 410,
+    "co2warm": true
+  },
+  "sensor_err": [],
+  "control": {
+    "mode": "AUTO",
+    "fan": false,
+    "hum": false,
+    "cool": true,
+    "pump": false,
+    "fanWhy": "-",
+    "temp_ctrl": 24.6,
+    "temp_src": "airT"
+  },
+  "alerts": [
+    {
+      "code": "CO2_WARMUP",
+      "level": "info"
+    }
+  ]
+}

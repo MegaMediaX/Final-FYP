@@ -1,0 +1,181 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -27,7 +27,9 @@
+     Humidifier ON  RH  < 85 %                       OFF  RH >= 90 %
+     Cooler     ON  T   > 24.0 C                     OFF  T <= 21.0 C  (min 3 min ON / 3 min OFF)
+     Pump       5 s pulse when soil < 60 %, then at least 10 min before the next pulse
+-    A device whose sensor has no valid reading is switched OFF (fail-safe).
++    Sensor loss: humidifier OFF when RH is lost; pump never starts without a soil reading;
++    cooler and fans switch OFF only when BOTH of their inputs are lost (one-sensor loss falls back
++    to the other input and prints a WARN line).
+ 
+   Serial Monitor 115200 baud. Every 5 s:
+     ALL,t1=..,t2=..,tavg=..,airT=..,rh=..,soil1=..,soil2=..,soil=..,co2=..,co2warm=..
+@@ -36,8 +38,10 @@
+     F1 / F0  fans on/off      H1 / H0  humidifier on/off
+     C1 / C0  cooler on/off    P        one 5 s pump pulse
+     P<n>     pump pulse of n seconds (1-30), e.g. P10     P0  pump off now
+-    A        back to automatic control
+-  Any manual command switches the board to MANUAL mode until A is sent.
++    M        enter MANUAL mode (all commands above are ignored in AUTO mode)
++    A        back to automatic control (also automatic after 15 min without a command)
++  Unknown or damaged lines never change the mode. In MANUAL the cooler is still
++  switched off when no air temperature is available.
+   ============================================================================
+ */
+ #include <OneWire.h>
+@@ -294,7 +298,7 @@
+ // Call every loop(). Returns true when a new reading (or failure) is available.
+ bool co2Update() {
+   uint32_t now = millis();
+-  co2WarmingUp = (now - co2StartMs) < CO2_WARMUP_MS;
++  if (co2WarmingUp) co2WarmingUp = (now - co2StartMs) < CO2_WARMUP_MS;   // latch: millis() wrap (49.7 days) must not restart the warm-up
+ 
+   if (co2State == CO2_IDLE) {
+     if (now - co2LastTime < CO2_READ_INTERVAL_MS) return false;
+@@ -349,10 +353,14 @@
+ const int      SOIL_PUMP_ON_PCT     = 60;     // pump pulse when soil moisture below this
+ const uint32_t PUMP_PULSE_MS        = 5000;   // pulse length (5 s, changed from 2 s on 2026-12-15)
+ const uint32_t PUMP_LOCKOUT_MS      = 600000; // 10 min between pulses (water must soak in)
++const uint8_t  PUMP_MAX_NO_RISE     = 2;      // AUTO pulses that did not raise the soil value before the pump is blocked
++const int      SOIL_MIN_RISE_PCT    = 3;      // soil % must rise by this much between two AUTO pulses
++const uint32_t PUMP_MANUAL_GAP_MS   = 60000;  // manual pulses at least 60 s apart
+ const uint32_t COOLER_MIN_ON_MS     = 180000; // 3 min: protects the Peltier modules
+ const uint32_t COOLER_MIN_OFF_MS    = 180000;
+ const uint32_t FAN_HUM_MIN_SWITCH_MS = 30000; // fans / humidifier: at least 30 s between changes
+ const uint32_t CONTROL_INTERVAL_MS  = 1000;   // control decision once per second
++const uint32_t MANUAL_TIMEOUT_MS    = 900000; // 15 min without a command: back to AUTO
+ 
+ // ---- results / state ----
+ bool fanOn = false, humOn = false, coolOn = false, pumpOn = false;
+@@ -364,6 +372,8 @@
+ static uint32_t ctrlLast = 0, fanChanged = 0, humChanged = 0, coolChanged = 0;
+ static uint32_t pumpStart = 0, pumpLastPulse = 0, pumpPulseMs = 5000;
+ static bool     pumpEverRun = false;
++static uint8_t  pumpNoRise = 0; static int soilAtPulse = -1; static bool pumpBlockedWarned = false;
++static uint32_t manualSince = 0;
+ 
+ static void relayWrite(uint8_t pin, bool on) {
+   digitalWrite(pin, (on ^ RELAY_ACTIVE_LOW) ? HIGH : LOW);
+@@ -378,7 +388,8 @@
+   }
+   uint32_t now = millis();
+   fanChanged = humChanged = now - FAN_HUM_MIN_SWITCH_MS;
+-  coolChanged = now - COOLER_MIN_OFF_MS;
++  coolChanged = now;                           // min-OFF counts from boot (was pre-aged: cooler could start at once)
++  pumpLastPulse = now; pumpEverRun = true;     // boot counts as a pulse: first AUTO pulse after PUMP_LOCKOUT_MS
+ }
+ 
+ static void setFan(bool on, uint32_t now, bool force = false) {
+@@ -407,14 +418,23 @@
+ void ctrlUpdate() {
+   uint32_t now = millis();
+   if (pumpOn && now - pumpStart >= pumpPulseMs) { pumpOn = false; relayWrite(RELAY_PUMP_PIN, false); }
+-  if (manualMode) return;
++  if (manualMode) {
++    if (now - manualSince >= MANUAL_TIMEOUT_MS) { manualMode = false; Serial.println("MODE,AUTO,reason=manual-timeout"); }
++    else {
++      // safety cutoff that stays active in MANUAL: no air temperature at all -> cooler off
++      if (!dhtSensorOk && !dsSensorOk) setCool(false, now, true);
++      return;
++    }
++  }
+   if (now - ctrlLast < CONTROL_INTERVAL_MS) return;
+   ctrlLast = now;
+ 
+   // ---- fans: CO2 too high OR humidity too high ----
+   bool co2Valid = co2SensorOk && !co2WarmingUp;
++  bool co2Warm  = co2SensorOk && co2WarmingUp;   // preheat reading: may start the fans, never keeps them on
+   bool rhValid  = dhtSensorOk;
+-  bool co2High  = co2Valid && (fanOn ? co2Ppm >= CO2_FAN_OFF_PPM : co2Ppm > CO2_FAN_ON_PPM);
++  bool co2High  = (co2Valid && (fanOn ? co2Ppm >= CO2_FAN_OFF_PPM : co2Ppm > CO2_FAN_ON_PPM)) ||
++                  (co2Warm && co2Ppm > CO2_FAN_ON_PPM);
+   bool rhHigh   = rhValid  && (fanOn ? airHumidityPct >= RH_FAN_OFF_PCT : airHumidityPct > RH_FAN_ON_PCT);
+   bool wantFan  = co2High || rhHigh;
+   fanReason = co2High ? (rhHigh ? "CO2+RH" : "CO2") : (rhHigh ? "RH" : "-");
+@@ -432,34 +452,75 @@
+   else if (coolOn  && controlTemperatureC <= T_COOL_OFF_C) setCool(false, now);
+ 
+   // ---- pump: short pulse when the casing is dry ----
++  if (soilSensorOk && soilMoisturePercent >= SOIL_PUMP_ON_PCT) { pumpNoRise = 0; soilAtPulse = -1; pumpBlockedWarned = false; }
+   if (!pumpOn && soilSensorOk && soilMoisturePercent < SOIL_PUMP_ON_PCT &&
+-      (!pumpEverRun || now - pumpLastPulse >= PUMP_LOCKOUT_MS))
+-    startPump(now);
++      (!pumpEverRun || now - pumpLastPulse >= PUMP_LOCKOUT_MS)) {
++    bool noRise = soilAtPulse >= 0 && soilMoisturePercent < soilAtPulse + SOIL_MIN_RISE_PCT;
++    if (noRise && pumpNoRise >= PUMP_MAX_NO_RISE) {   // watering does not change the reading: probe out of soil or wire broken
++      if (!pumpBlockedWarned) { pumpBlockedWarned = true; Serial.println("WARN,pump_blocked=soil_not_rising"); }
++    } else {
++      pumpNoRise = noRise ? pumpNoRise + 1 : 0; soilAtPulse = soilMoisturePercent;
++      startPump(now);
++    }
++  }
++
++  // ---- warn once per change when an input is not used (actuation above is unchanged)
++  static uint8_t unusedPrev = 0xFF;
++  uint8_t unused = (co2Valid ? 0 : 1) | (rhValid ? 0 : 2) | (dsSensorOk ? 0 : 4) | (soilSensorOk ? 0 : 8);
++  if (unused != unusedPrev) {
++    unusedPrev = unused;
++    if (!unused) Serial.println("INFO,all_inputs_used");
++    else Serial.printf("WARN,unused_inputs=%s%s%s%s\n", (unused & 1) ? "CO2 " : "", (unused & 2) ? "RH " : "",
++                       (unused & 4) ? "DS18B20 " : "", (unused & 8) ? "SOIL " : "");
++  }
+ }
+ 
++static uint32_t pumpManualAt = 0; static bool pumpManualSeen = false;
++static bool manualPumpAllowed(uint32_t now) {
++  if (pumpManualSeen && now - pumpManualAt < PUMP_MANUAL_GAP_MS) return false;
++  pumpManualSeen = true; pumpManualAt = now; return true;
++}
++const uint32_t CMD_LINE_TIMEOUT_MS  = 1000;   // a half-received line older than this is dropped
+ // Manual test commands from the Serial Monitor (see header)
+ void ctrlSerialCommands() {
+   static char buf[8]; static uint8_t len = 0;
++  static uint32_t lastRx = 0;
++  static bool bad = false;
+   while (Serial.available()) {
+     char c = Serial.read();
+-    if (c != '\n' && c != '\r') { if (len < sizeof(buf) - 1) buf[len++] = toupper(c); continue; }
++    uint32_t rx = millis();
++    if (len > 0 && rx - lastRx > CMD_LINE_TIMEOUT_MS) { len = 0; bad = false; }   // drop stale noise
++    lastRx = rx;
++    if (c != '\n' && c != '\r') {
++      if ((uint8_t)c < 0x20 || (uint8_t)c > 0x7E) bad = true;   // NUL / control / non-ASCII byte
++      if (len < sizeof(buf) - 1) buf[len++] = toupper(c); else bad = true;   // line longer than 7 chars
++      continue;
++    }
+     if (len == 0) continue;
+     buf[len] = 0; len = 0;
++    if (bad) { bad = false; Serial.println("CMD,rejected"); continue; }
+     uint32_t now = millis();
+     if      (!strcmp(buf, "A"))  { manualMode = false; Serial.println("MODE,AUTO"); continue; }
+-    manualMode = true;
++    if      (!strcmp(buf, "M"))  { manualMode = true; manualSince = now; Serial.println("MODE,MANUAL"); continue; }
++    if (!manualMode) { Serial.printf("CMD,ignored=%s (send M first)\n", buf); continue; }
+     if      (!strcmp(buf, "F1")) setFan(true, now, true);
+     else if (!strcmp(buf, "F0")) setFan(false, now, true);
+     else if (!strcmp(buf, "H1")) setHum(true, now, true);
+     else if (!strcmp(buf, "H0")) setHum(false, now, true);
+-    else if (!strcmp(buf, "C1")) setCool(true, now, true);
+-    else if (!strcmp(buf, "C0")) setCool(false, now, true);
+-    else if (!strcmp(buf, "P"))  { if (!pumpOn) startPump(now); }
++    else if (!strcmp(buf, "C1")) { setCool(true, now);  if (!coolOn) { Serial.println("CMD,refused=cooler min time (C1F forces)"); continue; } }
++    else if (!strcmp(buf, "C0")) { setCool(false, now); if (coolOn)  { Serial.println("CMD,refused=cooler min time (C0F forces)"); continue; } }
++    else if (!strcmp(buf, "C1F")) setCool(true, now, true);    // bench only: bypasses the 3 min protection
++    else if (!strcmp(buf, "C0F")) setCool(false, now, true);
++    else if (!strcmp(buf, "P"))  { if (!pumpOn) { if (!manualPumpAllowed(now)) { Serial.println("CMD,refused=pump gap 60 s"); continue; } startPump(now); } }
+     else if (!strcmp(buf, "P0")) { pumpOn = false; relayWrite(RELAY_PUMP_PIN, false); }
+     else if (buf[0] == 'P' && atoi(buf + 1) >= 1 && atoi(buf + 1) <= 30) {
+-      if (!pumpOn) startPump(now, (uint32_t)atoi(buf + 1) * 1000UL);
++      if (!pumpOn) {
++        if (!manualPumpAllowed(now)) { Serial.println("CMD,refused=pump gap 60 s"); continue; }
++        startPump(now, (uint32_t)atoi(buf + 1) * 1000UL);
++      }
+     }
+     else { Serial.printf("CMD,unknown=%s\n", buf); continue; }
++    manualSince = now;                           // an accepted command restarts the timeout
+     Serial.printf("MODE,MANUAL,cmd=%s\n", buf);
+   }
+ }

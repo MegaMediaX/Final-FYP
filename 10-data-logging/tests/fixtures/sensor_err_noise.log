@@ -1,0 +1,21 @@
+ets Jun  8 2016 00:22:57
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+[0;32mI (31) boot: ESP-IDF v4.4.1[0m
+
+=== FYP sensor board: automatic control ===
+DS18B20 probes found: 2 (expected 2)
+CO2 warming up for 3 min: fans ignore CO2 until then
+00:00:00.000 -> ALL,t1=20.00,t2=20.20,tavg=20.10,airT=20.1,rh=87.0,soil1=70,soil2=72,soil=71,co2=ERR,co2warm=1
+00:00:00.000 -> CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+00:00:05.185 -> ALL,t1=20.00,t2=20.20,tavg=20.10,airT=ERR,rh=ERR,soil1=70,soil2=72,soil=71,co2=480,co2warm=0
+00:00:05.185 -> CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+00:00:10.370 -> ALL,t1=ERR,t2=ERR,tavg=ERR,airT=ERR,rh=ERR,soil1=70,soil2=72,soil=71,co2=700,co2warm=0
+00:00:10.370 -> CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+00:00:15.555 -> ALL,t1=20.00,t2=20.20,tavg=20.10,airT=20
+00:00:15.555 -> CTRL,mode=AUTO,fan=0,hum=
+00:00:20.740 -> ALL,t1=20.00,t2=20.20,tavg=20.10,airT=20.1,rh=87.0,soil1=70,soil2=72,soil=71,co2=ERR,co2warm=0
+00:00:20.740 -> CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+
+00:00:25.925 -> ALL,t1=20.00,t2=20.20,tavg=20.10,airT=20.1,rh=87.0,soil1=ERR,soil2=ERR,soil=ERR,co2=700,co2warm=0
+00:00:25.925 -> CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-

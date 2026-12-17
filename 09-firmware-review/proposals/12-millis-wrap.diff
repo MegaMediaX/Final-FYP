@@ -1,0 +1,13 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -294,7 +294,7 @@
+ // Call every loop(). Returns true when a new reading (or failure) is available.
+ bool co2Update() {
+   uint32_t now = millis();
+-  co2WarmingUp = (now - co2StartMs) < CO2_WARMUP_MS;
++  if (co2WarmingUp) co2WarmingUp = (now - co2StartMs) < CO2_WARMUP_MS;   // latch: millis() wrap (49.7 days) must not restart the warm-up
+ 
+   if (co2State == CO2_IDLE) {
+     if (now - co2LastTime < CO2_READ_INTERVAL_MS) return false;

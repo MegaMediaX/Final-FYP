@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:fyp:sensor-board:status:1",
+  "title": "FYP sensor board status (GET /status), version 1",
+  "description": "Read-only snapshot of the sensor ESP32. One snapshot per 5 s serial cycle (ALL + CTRL). Field names follow the serial ALL/CTRL keys (see spec.md section 7). RECOMMENDATION for Ameer, not implemented on the board.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "source", "device", "net", "sample", "sensors", "sensor_err", "control", "alerts"],
+  "$defs": {
+    "nullableNumber": {"type": ["number", "null"]},
+    "nullableInt": {"type": ["integer", "null"]},
+    "sensorKey": {"enum": ["t1", "t2", "tavg", "airT", "rh", "soil1", "soil2", "soil", "co2"]}
+  },
+  "properties": {
+    "schema": {"const": "fyp-sensor-status/1"},
+    "source": {
+      "description": "board = real firmware; mock-* = 11-wifi-design mock server.",
+      "enum": ["board", "mock-replay", "mock-synthetic"]
+    },
+    "device": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["uptime_s", "boot_count", "reset_reason", "heap_free", "fw"],
+      "properties": {
+        "uptime_s": {"type": "integer", "minimum": 0, "description": "Seconds since this boot (millis()/1000)."},
+        "boot_count": {"type": ["integer", "null"], "minimum": 0, "description": "Boots counted in NVS; null if not kept."},
+        "reset_reason": {
+          "description": "esp_reset_reason() of this boot; null if unknown (mock).",
+          "enum": ["POWERON", "EXT", "SW", "PANIC", "INT_WDT", "TASK_WDT", "WDT", "DEEPSLEEP", "BROWNOUT", "SDIO", "UNKNOWN", null]
+        },
+        "heap_free": {"type": ["integer", "null"], "minimum": 0, "description": "ESP.getFreeHeap() in bytes; null in mock."},
+        "fw": {"type": ["string", "null"], "maxLength": 24, "description": "Firmware build tag, e.g. a date string."}
+      }
+    },
+    "net": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "rssi_dbm"],
+      "properties": {
+        "mode": {"enum": ["STA", "AP"], "description": "STA = joined farm Wi-Fi; AP = own fallback access point."},
+        "rssi_dbm": {"type": ["integer", "null"], "maximum": 0, "description": "STA signal strength; null in AP mode or mock."}
+      }
+    },
+    "sample": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["seq", "age_s", "stale", "time"],
+      "properties": {
+        "seq": {"type": "integer", "minimum": 0, "description": "Snapshot counter since boot; 0 = no snapshot yet."},
+        "age_s": {"type": "number", "minimum": 0, "description": "Seconds since the snapshot was taken."},
+        "stale": {"type": "boolean", "description": "true when age_s > 15 (3 missed cycles) or seq = 0."},
+        "time": {"type": ["string", "null"], "description": "ISO 8601 wall time if known; null (the board has no RTC)."}
+      }
+    },
+    "sensors": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Same values as the ALL line. null = ERR (no valid reading) or no snapshot yet.",
+      "required": ["t1", "t2", "tavg", "airT", "rh", "soil1", "soil2", "soil", "co2", "co2warm"],
+      "properties": {
+        "t1": {"$ref": "#/$defs/nullableNumber", "description": "DS18B20 #1, degC, 2 decimals."},
+        "t2": {"$ref": "#/$defs/nullableNumber", "description": "DS18B20 #2, degC, 2 decimals."},
+        "tavg": {"$ref": "#/$defs/nullableNumber", "description": "DS18B20 average of valid probes, degC."},
+        "airT": {"$ref": "#/$defs/nullableNumber", "description": "DHT22 air temperature, degC, 1 decimal."},
+        "rh": {"type": ["number", "null"], "minimum": 0, "maximum": 100, "description": "DHT22 relative humidity, %."},
+        "soil1": {"type": ["integer", "null"], "minimum": 0, "maximum": 100},
+        "soil2": {"type": ["integer", "null"], "minimum": 0, "maximum": 100},
+        "soil": {"type": ["integer", "null"], "minimum": 0, "maximum": 100, "description": "Soil moisture used by the pump rule, %."},
+        "co2": {"type": ["integer", "null"], "minimum": 0, "description": "MH-Z14A, ppm."},
+        "co2warm": {"type": ["boolean", "null"], "description": "true during the 3 min CO2 warm-up (fans ignore CO2)."}
+      }
+    },
+    "sensor_err": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/sensorKey"},
+      "description": "Keys whose value is ERR in this snapshot. Empty when all valid."
+    },
+    "control": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Same values as the CTRL line, plus the control temperature the cooler uses. null only when seq = 0.",
+      "required": ["mode", "fan", "hum", "cool", "pump", "fanWhy", "temp_ctrl", "temp_src"],
+      "properties": {
+        "mode": {"enum": ["AUTO", "MANUAL", null]},
+        "fan": {"type": ["boolean", "null"]},
+        "hum": {"type": ["boolean", "null"]},
+        "cool": {"type": ["boolean", "null"]},
+        "pump": {"type": ["boolean", "null"]},
+        "fanWhy": {"enum": ["-", "CO2", "RH", "CO2+RH", null]},
+        "temp_ctrl": {"$ref": "#/$defs/nullableNumber", "description": "airT, else tavg (the cooler rule), else null."},
+        "temp_src": {"enum": ["airT", "tavg", null]}
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "level"],
+        "properties": {
+          "code": {"enum": ["STALE", "MANUAL_MODE", "SENSOR_ERR", "CO2_WARMUP", "T_HIGH", "T_LOW", "RH_HIGH", "RH_LOW", "CO2_HIGH"]},
+          "level": {"enum": ["info", "warn", "alarm"]}
+        }
+      }
+    }
+  }
+}

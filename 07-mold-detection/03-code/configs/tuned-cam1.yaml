@@ -1,0 +1,37 @@
+# Site configuration for molddet2 (python -m molddet2.run --config configs/v2.yaml --frames DIR --out DIR).
+# Only what differs from molddet2/defaults.yaml is listed. Every default, its tier ([TUNED] [FORMAT] [JUDGE] [GUESS]
+# [SITE]) and its justification are in defaults.yaml. Unknown keys are refused, so a typo cannot pass silently.
+#
+# Only five values may be tuned (design v2 6.1): green.s_min, green.f_G, white.k_w, region.A_min, white.g_on.
+# Tune them on CAM1 only, then freeze them for the other cameras. Do not edit [JUDGE] values to fit a result.
+
+input:
+  cameras: [CAM1]                 # [SITE] list every camera whose frames are in the folder
+  utc_offset_hours: 0.0           # [SITE] set to the local offset of the filename stamps (frames carry local time)
+
+card:
+  # Card mode is the design operating mode (design 2.1-2.2): fog, tint and lighting gates, absolute-level and
+  # health checks, and alarms all need the card. `global` is only an explicit fallback: no card, WATCH only,
+  # and every frame/status message says "no card (global mode)".
+  mode: card                      # [SITE] design mode. `global` = loud WATCH-only fallback
+  white_rect: [254, 416, 278, 464]  # [SITE] CAM1 v2b synthetic card (synthetic-v2b-data/CAM1/card_rects.yaml); CAM2 gets its own via the evaluate2 overlay
+  black_rect: [290, 416, 314, 464]  # [SITE] CAM1 v2b synthetic card
+  # ae_locked: true               # [SITE] only if the camera firmware AE/AWB is verified locked (enables the absolute level and chroma checks)
+
+geometry:
+  bed_width_mm: 680.0             # [GUESS] replace with the calibration photo measurement; areas and rates scale with it
+
+grid:
+  exclude_cells: [r5c3]           # [SITE] cell holding the card (CAM1 v2b)
+  # mask_rects: [[0, 0, 112, 64]] # [SITE] pixel rectangles never judged (card holder, ruler, cable)
+  roi: [0, 0, 640, 480]
+
+# ---- the five [TUNED] values (design 6.1), tuned on CAM1 v2b only; see 04-tests-and-results/tuning-log.md ----
+green:
+  s_min: 0.08
+  f_G: 0.15
+white:
+  k_w: 4.0
+  g_on: 400.0
+region:
+  A_min: 600.0

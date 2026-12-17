@@ -1,0 +1,155 @@
+# molddet2 defaults (design-v2.md). Single source of every value used by the code.
+# Three tiers, as in design section 6:
+#   [TUNED]  the five values that may be tuned (on CAM1 only, then frozen).
+#   [FORMAT] fixed by the image format or physics.
+#   [JUDGE]  fixed by engineering judgement (design 6.3), not tuned.
+#   [GUESS]  a value the design does not give; chosen by the implementer, to be replaced by a measurement.
+#   [SITE]   depends on the installation (rectangles, bed width); set per rig.
+
+input:
+  cameras: [CAM1]                       # [SITE] cameras to process
+  filename_regex: '^(CAM\d)_(\d{8}_\d{6})\.jpg$'   # [SITE] camera firmware naming
+  ignore_regex: '^latest_'              # [SITE] files that are not frames
+  events_file: events.csv               # [SITE] farmer log: start, casing, rebaseline, watering, harvest, pinning, ack
+  expected_size: [640, 480]             # [FORMAT] OV2640 VGA frame, design 3 REJECT_CORRUPT
+  index_regex: '^frame_(\d+)\.jpg$'     # [SITE] synthetic frame naming (frame_0007.jpg)
+  index_camera: CAM1                    # [SITE] camera of index-named frames
+  index_interval_hours: 1.0             # [SITE] spacing of index-named frames
+  index_epoch: '2026-01-01 00:00:00'    # [SITE] UTC time of frame_0000
+  utc_offset_hours: 0.0                 # [SITE] filename stamps are local time; subtract this to get UTC (design 7.3, L3)
+
+grid:
+  roi: [0, 0, 640, 480]                 # [FORMAT] whole frame
+  subcell_px: 16                        # [FORMAT] JPEG MCU alignment (design 1.1)
+  subcells_per_cell: 5                  # [FORMAT] 5x5 sub-cells -> 8x6 = 48 cells (design 1.1, kept for reporting)
+  exclude_cells: []                     # [SITE] e.g. the cell holding the reference card
+  mask_rects: []                        # [SITE] pixel rectangles (x0,y0,x1,y1) that are never judged
+
+geometry:
+  bed_width_mm: 680.0                   # [GUESS] ground width seen across the ROI; 680 mm = wide-lens case in design 1.2, replace by the calibration photo
+  area_map: null                        # [SITE] optional .npy file with per-sub-cell ground area a(s) in mm2 (design 1.2)
+
+pixel:
+  gamma: 2.2                            # [FORMAT] linearisation and re-encode exponent 1/gamma (design 2.1, 6.2)
+  clip_level: 250                       # [FORMAT] design 6.2
+  dark_level: 8                         # [FORMAT] black level, design 6.2
+  max_clip_frac: 0.05                   # [FORMAT] sub-cell invalid above this clipped share, design 6.2
+  max_dark_frac: 0.5                    # [GUESS] inherited from v1 (hidden constant v1 pixel.max_dark_frac); design names none
+  card_unit_floor: 0.005                # [FORMAT] clamp of card units below, design 2.1
+
+card:
+  mode: global                          # [SITE] EXPLICIT FALLBACK: no card, bed-referenced, no fog/tint/lighting gate, alarms are WATCH only and every frame says so. The design mode is card (see configs/v2.yaml)
+  white_rect: null                      # [SITE] pixel rectangle of the light-grey patch
+  black_rect: null                      # [SITE] pixel rectangle of the black patch
+  white2_rect: null                     # [SITE] optional second card, white patch (design 2.2)
+  black2_rect: null                     # [SITE] optional second card, black patch
+  trim: 0.10                            # [FORMAT] trimmed mean, design 2.1 and 6.2
+  cv_max: 0.08                          # [JUDGE] patch uniformity, design 2.2 (black patch: spread std(K)/(W-K), see card.py)
+  contrast_min: 3.0                     # [JUDGE] min over channels of W/K, design 2.2
+  chroma_drift_max: 0.05                # [JUDGE] ln(W_G/W_R) or ln(W_B/W_G) drift from installation, design 2.2; checked only when ae_locked (AWB moves it)
+  second_card_max: 0.05                 # [JUDGE] per-channel ratio card1/card2 drift, design 2.2
+  ae_locked: false                      # [SITE] true only if firmware AE/AWB is locked: enables the absolute level check
+  abs_level_ratio: 1.25                 # [JUDGE] absolute W change vs installation (only if ae_locked), design 2.2
+  degraded_hours: 24                    # [JUDGE] card failing this long -> DEGRADED, design 2.2
+
+references:
+  short_h: 6                            # [JUDGE] short reference window, design 2.3
+  gate_h: 24                            # [JUDGE] gate reference window
+  rolling_lo_h: 24                      # [JUDGE] rolling reference = frames between t-48h and t-24h
+  rolling_hi_h: 48                          # [JUDGE] upper edge of the rolling reference window
+  rolling_ext_h: 72                     # [JUDGE] extension when fewer than min_frames
+  min_frames: 6                         # [JUDGE] frames needed in the rolling reference
+  short_min_frames: 3                   # [GUESS] frames needed in the short and gate references (design gives none)
+  casing_delay_h: 6                     # [JUDGE] casing reference starts this long after the casing event, design 2.3
+  casing_frames: 6                      # [JUDGE] frames in the casing reference
+  start_delay_h: 0                      # [GUESS] same for a 'start' event or the implicit start (first frame, no events); design silent
+  ring_h: 72                            # [JUDGE] stored history (design 5.2)
+
+gates:
+  dark_level: 0.02                      # [JUDGE] per-channel median, linear, design 3 REJECT_DARK
+  dark_white: 0.05                      # [JUDGE] any W_c below this: LEDs off
+  tint_max: 0.15                        # [JUDGE] REJECT_TINT
+  lighting_ratio: 1.5                   # [JUDGE] REJECT_LIGHTING, |ln(W/W24h)| > ln(this)
+  gross_ratio: 4.0                      # [JUDGE] cumulative change vs installation -> DEGRADED
+  veil_delta: 0.10                      # [JUDGE] REJECT_FOG vs 24 h reference [v2.1 item 3: checked BEFORE the card health check; 24 h reference from all healthy-card readings, item 4]
+  veil_abs: 0.35                        # [JUDGE] REJECT_FOG absolute
+  min_valid_frac: 0.70                  # [JUDGE] REJECT_LOWVALID
+  duplicate_eps: 0.0001                 # [JUDGE] REJECT_DUPLICATE
+  global_jump: 0.15                     # [JUDGE] J per sub-cell, design 3.2
+  global_frac: 0.5                      # [JUDGE] share of sub-cells with J above global_jump
+  reanchor_frames: 3                    # [JUDGE] consecutive agreeing GLOBAL_EVENT frames -> re-anchor
+  reanchor_agree: 0.05                  # [JUDGE] median J between those frames
+  degraded_global_frames: 6             # [JUDGE] disagreeing global events -> DEGRADED
+
+watering:
+  drop: 0.10                            # [JUDGE] every channel of the bed median darker by this, design 3.1
+  frac: 0.5                             # [JUDGE] share of valid sub-cells that darkened
+  recover: 0.05                         # [JUDGE] [v2.1 item 2] ONE-SIDED: period ends when no channel of the bed median is darker than (1 - this) x pre-watering level; a brighter bed (colonisation) counts as recovered
+  max_hours: 24                         # [JUDGE] or after this long
+  green_runs: true                      # [JUDGE] [v2.1 item 5] the green rule keeps running during the pause (wetting cannot fake green); white and references stay frozen
+  confirm_frames: 3                     # [GUESS] a logged period with no visible darkening (card) or no pre-watering level ends after this many suppressed frames (review C2)
+
+starvation:
+  min_points: 4                         # [JUDGE] [v2.2 C2] OK frames needed in each half window, design 3.3; the half windows are 12 h of ANALYSABLE time (watering pauses are skipped, also in region growth) and there is no verdict before 24 h of it
+  degraded_hours: 24                    # [JUDGE]
+
+green:
+  s_min: 0.10                           # [TUNED] pixel saturation floor and white neutrality limit. HF Rule B: 0.15 halved detections, 0.05 added ~40 %. Range 0.08-0.15
+  f_G: 0.15                             # [TUNED] share of green pixels for an active sub-cell. HF sweep: 0.05 fired on 77 % of images, 0.30 on 15 %. Range 0.10-0.30
+  hue_lo: 80                            # [JUDGE] degrees, HF Rule B (cuts yellow-green ties)
+  hue_hi: 200                           # [JUDGE] degrees, green through teal
+  v_lo: 0.15                            # [JUDGE] pixel value range, HF Rule B
+  v_hi: 0.90                            # [JUDGE]
+  off_factor: 0.5                       # [JUDGE] stays on while F_G >= f_G * this; also the casing newness limit
+
+white:
+  k_w: 4.0                              # [TUNED] activation in units of the sub-cell's own noise. Range 3-6
+  g_on: 400.0                           # [TUNED] mm2/day in BOTH 12 h halves. 15 mm-radius patch spreading 4 mm/day gives 377. Range 200-800
+  off_factor: 0.5                       # [JUDGE] stays active while D_anchor >= k_w * this * sigma
+  sigma_floor: 0.02                     # [GUESS] PLACEHOLDER until measured on a static real scene (design 4.2, step 0)
+  sigma_window_h: 48                    # [JUDGE] frames used for the per-sub-cell noise
+  sigma_min_diffs: 5                    # [GUESS] frame differences needed before the measured noise replaces the floor
+  alarm_policy: watch_only              # [JUDGE] [v2.1 item 6] watch_only: white regions are never alarms ('white anomaly', WATCH) at any stage; alarm: old stage policy below
+  alarm_in_case_run: false              # [JUDGE] only with alarm_policy: alarm. White = WATCH only in the case run, design 5.5
+
+region:
+  A_min: 600.0                          # [TUNED] mm2, about two 17 mm sub-cells (design 6.1). Range 300-1200
+  off_factor: 0.5                       # [JUDGE] OFF evidence below A_min * this
+  half_window_h: 12                     # [JUDGE] two non-overlapping windows, design 5.3
+  min_points: 4                         # [JUDGE] OK frames per half window
+  n_on: 3                               # [JUDGE] ON evidence frames to flag
+  n_off: 6                              # [JUDGE] OFF evidence frames to clear
+  span_min_h: 2                         # [JUDGE] ON frames must span at least this
+  span_max_h: 12                        # [JUDGE] and at most this
+  cover_top_fraction: 0.25              # [JUDGE] brightest share of the region that defines w, design 4.2
+  green_after_white_min_d: 1            # [JUDGE] days, design 7.2
+  green_after_white_max_d: 6            # [JUDGE] days
+
+cell:
+  min_valid_frac: 0.6                   # [GUESS] inherited from v1; a cell with fewer valid sub-cells is UNKNOWN in the cell log
+
+stage:
+  pinning_day: 7                        # [JUDGE] days since casing at which fruiting starts, design 5.4
+
+mushroom:
+  circularity_min: 0.6                  # [JUDGE] design 5.4
+  diameter_min_mm: 10                   # [JUDGE]
+  diameter_max_mm: 80                   # [JUDGE]
+  rim_mm: 6                             # [JUDGE] 80 % -> 20 % of the rim step within this distance
+  rim_hi: 0.8                           # [JUDGE]
+  rim_lo: 0.2                           # [JUDGE]
+  growth_max: 400.0                     # [JUDGE] [v2.1 item 8] mm2/day of cap-like area in BOTH 12 h halves above which a cap-like patch is spreading, not a cap (same scale as white.g_on, not tied to it)
+  growth_diam_mm: 30.0                  # [JUDGE] [v2.1 item 8] the growth test applies only to cap-like patches wider than this (young caps grow fast)
+  growth_diam_hard_mm: 50.0             # [JUDGE] [v2.1 item 8] above this diameter one growing 12 h window is enough to reject the cap reading (24 h of history are not awaited)
+  soft_rim_mm: 3.0                      # [GUESS] [v2.2 C6b] edge softness: a cap-like component needs an 80-20 % rim of at most this (soft cobweb halos are 3-9 mm; synthetic pin rims 1-2 mm); the effective limit is min(rim_mm, soft_rim_mm). Unmeasured on real caps: a blurred real cap falls back to WATCH, never to an alarm
+  persist_frames: 4                     # [GUESS] [v2.2 C6b] cap-like coverage must be present in each of this many consecutive OK frames before it is subtracted (PROBABLE_MUSHROOM); a transient blob stays WATCH
+  rays: 16                              # [GUESS] radial profiles per component
+  ray_step_px: 0.5                      # [GUESS] sampling step along a ray
+
+alarm:
+  latch: true                           # [JUDGE] latch until ack, design 6.3
+  stale_hours: 6                        # [JUDGE] [v2.1 item 1: not counted inside a watering pause, status PAUSED_WATERING] no OK frame for this long -> DEGRADED. Design says 3; raised so a 4 h fog run is not DEGRADED (review C2)
+
+output:
+  annotate_every: 1                     # [SITE] stamped annotated JPEG every n-th frame; latest always
+  write_state: true                     # [SITE] persist detector state after every frame (design 7.3)

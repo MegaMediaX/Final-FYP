@@ -1,0 +1,10 @@
+22:57:14 start CAM1 
+report: ../04-tests-and-results/synthetic-v2b-harness-report-CAM1.md
+22:57:56 start CAM1 -nocasing
+report: ../04-tests-and-results/synthetic-v2b-harness-report-CAM1-nocasing.md
+CAM1 done; CAM2 starts (config frozen, hash bd4647bb71204afdbd8131e875151a5ab9cef037b26cc97f4a1bff6e1f5d2a0d)
+22:58:38 start CAM2 
+report: ../04-tests-and-results/synthetic-v2b-harness-report-CAM2.md
+22:59:25 start CAM2 -nocasing
+report: ../04-tests-and-results/synthetic-v2b-harness-report-CAM2-nocasing.md
+done

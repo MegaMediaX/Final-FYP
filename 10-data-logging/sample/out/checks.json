@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "PASS": 15,
+    "FAIL": 0,
+    "WARN": 0,
+    "NODATA": 6
+  },
+  "parse": {
+    "lines": 2884,
+    "noise": 3,
+    "all": 1440,
+    "ctrl": 1440,
+    "mode": 0,
+    "cmd_unknown": 0,
+    "boot": 1,
+    "truncated": 0,
+    "legacy": 0,
+    "bad_fields": 0
+  },
+  "dropped": 0,
+  "results": [
+    {
+      "step": 2,
+      "name": "fans.manual_commands",
+      "status": "NODATA",
+      "detail": "no F1/F0 command followed by a CTRL line"
+    },
+    {
+      "step": 3,
+      "name": "humidifier.manual_commands",
+      "status": "NODATA",
+      "detail": "no H1/H0 command followed by a CTRL line"
+    },
+    {
+      "step": 4,
+      "name": "pump.manual_pulse",
+      "status": "NODATA",
+      "detail": "no manual P/P<n> command with a CTRL line after it"
+    },
+    {
+      "step": 4,
+      "name": "pump.lockout_10min",
+      "status": "PASS",
+      "detail": "2 pulses, all AUTO gaps >= 600 s"
+    },
+    {
+      "step": 4,
+      "name": "pump.only_when_dry",
+      "status": "PASS",
+      "detail": "2 AUTO pulse(s), soil < 60 each time"
+    },
+    {
+      "step": 4,
+      "name": "pump.boot_pulse",
+      "status": "PASS",
+      "detail": "1 reset(s), no pulse in first 600 s"
+    },
+    {
+      "step": 5,
+      "name": "cooler.thresholds",
+      "status": "PASS",
+      "detail": "4 change(s) respect ON > 24.0 / OFF <= 21.0 C"
+    },
+    {
+      "step": 5,
+      "name": "cooler.min_times_3min",
+      "status": "PASS",
+      "detail": "4 period(s) all >= 180 s"
+    },
+    {
+      "step": 5,
+      "name": "cooler.pulldown_25_to_18",
+      "status": "NODATA",
+      "detail": "temperature never reached 25.0 C"
+    },
+    {
+      "step": 6,
+      "name": "auto.temp_18_25",
+      "status": "PASS",
+      "detail": "100.0% of 1440 samples in band (min 21.0, max 24.0 C)"
+    },
+    {
+      "step": 6,
+      "name": "auto.rh_85_90",
+      "status": "PASS",
+      "detail": "99.2% of 1440 samples in band (min 84.9, max 90.1 %)"
+    },
+    {
+      "step": 6,
+      "name": "auto.co2_below_1000",
+      "status": "PASS",
+      "detail": "99.6% of 1404 samples in band (min 621.0, max 1001.0 ppm)"
+    },
+    {
+      "step": 6,
+      "name": "auto.run_length",
+      "status": "PASS",
+      "detail": "2.00 h of AUTO data (full run needs >= 1.0 h)"
+    },
+    {
+      "step": 6,
+      "name": "relay.fan_hysteresis",
+      "status": "PASS",
+      "detail": "4 change(s) match CO2 1000/800 ppm, RH 95/90 %"
+    },
+    {
+      "step": 6,
+      "name": "relay.humidifier_85_90",
+      "status": "PASS",
+      "detail": "14 change(s) match ON < 85 %, OFF >= 90 %"
+    },
+    {
+      "step": 6,
+      "name": "relay.failsafe_err",
+      "status": "NODATA",
+      "detail": "no sensor ERR in AUTO rows"
+    },
+    {
+      "step": 6,
+      "name": "relay.co2_warmup_ignored",
+      "status": "PASS",
+      "detail": "36 warm-up row(s), fans ignored CO2"
+    },
+    {
+      "step": 6,
+      "name": "auto.no_unknown_commands",
+      "status": "PASS",
+      "detail": "no CMD,unknown lines"
+    },
+    {
+      "step": 6,
+      "name": "auto.manual_time",
+      "status": "PASS",
+      "detail": "log stayed in AUTO"
+    },
+    {
+      "step": 8,
+      "name": "pulldown.time_to_band",
+      "status": "NODATA",
+      "detail": "temperature never above 25.0 C"
+    },
+    {
+      "step": 8,
+      "name": "pulldown.hold_18_25",
+      "status": "PASS",
+      "detail": "100.0% of 1440 samples in 18-25 C (min 21.0, max 24.0)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -349,6 +349,7 @@
+ const int      SOIL_PUMP_ON_PCT     = 60;     // pump pulse when soil moisture below this
+ const uint32_t PUMP_PULSE_MS        = 5000;   // pulse length (5 s, changed from 2 s on 2026-12-15)
+ const uint32_t PUMP_LOCKOUT_MS      = 600000; // 10 min between pulses (water must soak in)
++const uint32_t PUMP_MANUAL_GAP_MS   = 60000;  // manual pulses at least 60 s apart
+ const uint32_t COOLER_MIN_ON_MS     = 180000; // 3 min: protects the Peltier modules
+ const uint32_t COOLER_MIN_OFF_MS    = 180000;
+ const uint32_t FAN_HUM_MIN_SWITCH_MS = 30000; // fans / humidifier: at least 30 s between changes
+@@ -437,6 +438,11 @@
+     startPump(now);
+ }
+ 
++static uint32_t pumpManualAt = 0; static bool pumpManualSeen = false;
++static bool manualPumpAllowed(uint32_t now) {
++  if (pumpManualSeen && now - pumpManualAt < PUMP_MANUAL_GAP_MS) return false;
++  pumpManualSeen = true; pumpManualAt = now; return true;
++}
+ // Manual test commands from the Serial Monitor (see header)
+ void ctrlSerialCommands() {
+   static char buf[8]; static uint8_t len = 0;
+@@ -454,10 +460,13 @@
+     else if (!strcmp(buf, "H0")) setHum(false, now, true);
+     else if (!strcmp(buf, "C1")) setCool(true, now, true);
+     else if (!strcmp(buf, "C0")) setCool(false, now, true);
+-    else if (!strcmp(buf, "P"))  { if (!pumpOn) startPump(now); }
++    else if (!strcmp(buf, "P"))  { if (!pumpOn) { if (!manualPumpAllowed(now)) { Serial.println("CMD,refused=pump gap 60 s"); continue; } startPump(now); } }
+     else if (!strcmp(buf, "P0")) { pumpOn = false; relayWrite(RELAY_PUMP_PIN, false); }
+     else if (buf[0] == 'P' && atoi(buf + 1) >= 1 && atoi(buf + 1) <= 30) {
+-      if (!pumpOn) startPump(now, (uint32_t)atoi(buf + 1) * 1000UL);
++      if (!pumpOn) {
++        if (!manualPumpAllowed(now)) { Serial.println("CMD,refused=pump gap 60 s"); continue; }
++        startPump(now, (uint32_t)atoi(buf + 1) * 1000UL);
++      }
+     }
+     else { Serial.printf("CMD,unknown=%s\n", buf); continue; }
+     Serial.printf("MODE,MANUAL,cmd=%s\n", buf);

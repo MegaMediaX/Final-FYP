@@ -1,0 +1,12 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -379,6 +379,7 @@
+   uint32_t now = millis();
+   fanChanged = humChanged = now - FAN_HUM_MIN_SWITCH_MS;
+   coolChanged = now - COOLER_MIN_OFF_MS;
++  pumpLastPulse = now; pumpEverRun = true;     // boot counts as a pulse: first AUTO pulse after PUMP_LOCKOUT_MS
+ }
+ 
+ static void setFan(bool on, uint32_t now, bool force = false) {

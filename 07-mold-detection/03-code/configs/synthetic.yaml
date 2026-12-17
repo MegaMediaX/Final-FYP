@@ -1,0 +1,6 @@
+# Tuned for the synthetic scenarios only. Everything not listed keeps the design default.
+# Single change vs design.md: white.cell_growth_on 0.20 -> 1.2 (fraction of a cell per day).
+# Reason (see 04-tests-and-results/synthetic-evaluation.md): the generator's slowly spreading
+# mycelium patches reach cell growth rates of 1.16/day, which 0.20 flags as WHITE_ANOMALY.
+white:
+  cell_growth_on: 1.2

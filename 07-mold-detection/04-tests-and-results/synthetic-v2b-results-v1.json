@@ -1,0 +1,162 @@
+{
+ "v1-defaults|CAM1": {
+  "nomold_alarm_episodes": {
+   "nomold_card_17d": 10,
+   "nomold_card_dirty_17d": 10,
+   "nomold_card_removed_17d": 10,
+   "nomold_card_shadow_17d": 10
+  },
+  "premold_fa": {
+   "moldmush_cobweb_10mm_centre": 0,
+   "moldmush_cobweb_10mm_edge": 0,
+   "moldmush_cobweb_3mm_centre": 0,
+   "moldmush_cobweb_3mm_edge": 0,
+   "moldmush_green_mycelium_10mm_centre": 0,
+   "moldmush_green_mycelium_10mm_edge": 0,
+   "moldmush_green_mycelium_3mm_centre": 0,
+   "moldmush_green_mycelium_3mm_edge": 0,
+   "moldmush_green_peat_10mm_centre": 0,
+   "moldmush_green_peat_10mm_edge": 0,
+   "moldmush_green_peat_3mm_centre": 0,
+   "moldmush_green_peat_3mm_edge": 0
+  },
+  "overall": [
+   10,
+   12
+  ],
+  "by_substrate": {
+   "cobweb": [
+    2,
+    4
+   ],
+   "green_mycelium": [
+    4,
+    4
+   ],
+   "green_peat": [
+    4,
+    4
+   ]
+  }
+ },
+ "v1-defaults|CAM2": {
+  "nomold_alarm_episodes": {
+   "nomold_card_17d": 7,
+   "nomold_card_dirty_17d": 7,
+   "nomold_card_removed_17d": 7,
+   "nomold_card_shadow_17d": 7
+  },
+  "premold_fa": {
+   "moldmush_cobweb_10mm_centre": 0,
+   "moldmush_cobweb_10mm_edge": 0,
+   "moldmush_cobweb_3mm_centre": 0,
+   "moldmush_cobweb_3mm_edge": 0,
+   "moldmush_green_mycelium_10mm_centre": 0,
+   "moldmush_green_mycelium_10mm_edge": 0,
+   "moldmush_green_mycelium_3mm_centre": 0,
+   "moldmush_green_mycelium_3mm_edge": 0,
+   "moldmush_green_peat_10mm_centre": 0,
+   "moldmush_green_peat_10mm_edge": 0,
+   "moldmush_green_peat_3mm_centre": 0,
+   "moldmush_green_peat_3mm_edge": 0
+  },
+  "overall": [
+   12,
+   12
+  ],
+  "by_substrate": {
+   "cobweb": [
+    4,
+    4
+   ],
+   "green_mycelium": [
+    4,
+    4
+   ],
+   "green_peat": [
+    4,
+    4
+   ]
+  }
+ },
+ "v1-synthetic-cfg|CAM1": {
+  "nomold_alarm_episodes": {
+   "nomold_card_17d": 10,
+   "nomold_card_dirty_17d": 10,
+   "nomold_card_removed_17d": 10,
+   "nomold_card_shadow_17d": 10
+  },
+  "premold_fa": {
+   "moldmush_cobweb_10mm_centre": 0,
+   "moldmush_cobweb_10mm_edge": 0,
+   "moldmush_cobweb_3mm_centre": 0,
+   "moldmush_cobweb_3mm_edge": 0,
+   "moldmush_green_mycelium_10mm_centre": 0,
+   "moldmush_green_mycelium_10mm_edge": 0,
+   "moldmush_green_mycelium_3mm_centre": 0,
+   "moldmush_green_mycelium_3mm_edge": 0,
+   "moldmush_green_peat_10mm_centre": 0,
+   "moldmush_green_peat_10mm_edge": 0,
+   "moldmush_green_peat_3mm_centre": 0,
+   "moldmush_green_peat_3mm_edge": 0
+  },
+  "overall": [
+   8,
+   12
+  ],
+  "by_substrate": {
+   "cobweb": [
+    0,
+    4
+   ],
+   "green_mycelium": [
+    4,
+    4
+   ],
+   "green_peat": [
+    4,
+    4
+   ]
+  }
+ },
+ "v1-synthetic-cfg|CAM2": {
+  "nomold_alarm_episodes": {
+   "nomold_card_17d": 0,
+   "nomold_card_dirty_17d": 0,
+   "nomold_card_removed_17d": 0,
+   "nomold_card_shadow_17d": 0
+  },
+  "premold_fa": {
+   "moldmush_cobweb_10mm_centre": 0,
+   "moldmush_cobweb_10mm_edge": 0,
+   "moldmush_cobweb_3mm_centre": 0,
+   "moldmush_cobweb_3mm_edge": 0,
+   "moldmush_green_mycelium_10mm_centre": 0,
+   "moldmush_green_mycelium_10mm_edge": 0,
+   "moldmush_green_mycelium_3mm_centre": 0,
+   "moldmush_green_mycelium_3mm_edge": 0,
+   "moldmush_green_peat_10mm_centre": 0,
+   "moldmush_green_peat_10mm_edge": 0,
+   "moldmush_green_peat_3mm_centre": 0,
+   "moldmush_green_peat_3mm_edge": 0
+  },
+  "overall": [
+   8,
+   12
+  ],
+  "by_substrate": {
+   "cobweb": [
+    0,
+    4
+   ],
+   "green_mycelium": [
+    4,
+    4
+   ],
+   "green_peat": [
+    4,
+    4
+   ]
+  }
+ }
+}

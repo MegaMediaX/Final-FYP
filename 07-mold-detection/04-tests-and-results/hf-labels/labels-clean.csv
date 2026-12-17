@@ -1,0 +1,292 @@
+file,final_label,colour_class,confidence,dup_group,keep,sources,note
+IMG20230519140627_01.jpg,no_mold,none,high,G001,True,ai:no+recheck:no_mold+spot:no,white oyster mushrooms fruiting on white mycelium bag
+IMG20230519140629_01.jpg,no_mold,none,high,G001,False,ai:no+recheck:no_mold,white oyster mushrooms on bag; no mold
+IMG20230519140710_01.jpg,mold,green,med,G002,True,ai:unsure+recheck:mold+spot:yes,grey-green fuzzy patches mid and right among white mycelium; close-up
+IMG20230519140711_01.jpg,mold,green,med,G002,False,ai:unsure+recheck:mold,dark grey-green patches at bottom right and lower area among white mycelium; grey smudge mid-left
+IMG20230519140905.jpg,mold,green,medium,G003,True,ai:yes,Green patch at lower right of bag; rest is white mycelium and straw
+IMG20230519140907.jpg,mold,green,medium,G003,False,ai:yes,Dark green patches at lower right; straw strands present
+IMG20230519140911.jpg,mold,green,medium,G003,False,ai:yes,Green patches at lower right of bag
+IMG20230519140917.jpg,mold,green,medium,G003,False,ai:yes,Green patch at lower right; finger at left edge
+IMG20230519140925.jpg,mold,green,medium,G003,False,ai:yes,Green patch at lower right corner
+IMG20230519141043.jpg,mold,green,medium,G004,True,ai:yes,Green patch at lower right corner
+IMG20230519141047.jpg,mold,green,medium,G004,False,ai:yes,Green patch at lower right
+IMG20230519141054.jpg,mold,green,medium,G004,False,ai:yes,Green patch at lower right
+IMG20230519141057.jpg,mold,green,medium,G004,False,ai:yes,Green patch at lower right
+IMG20230519141113.jpg,mold,green,medium,G005,False,ai:yes,Green patch at lower right among straw strands
+IMG20230519141117.jpg,mold,green,high,G005,True,ai:yes+spot:yes,Teal green patch at lower right
+IMG20230519141118.jpg,mold,green,medium,G005,False,ai:yes,Green patch at lower right; finger in frame
+IMG20230519141119.jpg,mold,green,medium,G005,False,ai:yes,Green patch at lower right; finger at left edge
+IMG20230519141144.jpg,mold,green,medium,G005,False,ai:yes,Green patches in lower centre-right of bag
+IMG20230519141147.jpg,no_mold,none,high,G005,False,ai:no+recheck:no_mold,White oyster mushrooms and white mycelium; no green or grey-teal
+IMG20230519141151.jpg,no_mold,none,high,G005,False,ai:no+recheck:no_mold+spot:no,white oyster fruiting; black marker ink only
+IMG20230519141152.jpg,no_mold,none,high,G005,False,ai:no+recheck:no_mold,white fruiting bodies; black marker lines only
+IMG20230519141202.jpg,mold,green,high,G005,False,ai:no+recheck:mold+spot:yes,extensive grey-teal and dark green sporulating patches across bag
+IMG20230519141210.jpg,mold,green,medium,G005,False,ai:yes,Grey-green mould patches across bag with yellow-orange droplets; straw strands present
+IMG20230519141221.jpg,mold,green,medium,G005,False,ai:yes,Grey-green mould patches across most of bag; yellow-orange droplets
+IMG20230519141222.jpg,mold,green,medium,G005,False,ai:yes,Grey-green mould patches across bag; yellow-orange droplets
+IMG20230519141223.jpg,mold,green,medium,G005,False,ai:yes,Grey-green mould patches across bag; yellow-orange droplets
+IMG20230519141224.jpg,mold,green,medium,G005,False,ai:yes,Dark green and grey mould patches along bag folds
+IMG20230519141225.jpg,mold,green,medium,G005,False,ai:yes,Dark green and grey mould patches along bag folds
+IMG20230519141228.jpg,mold,green,medium,G005,False,ai:yes,Dark green mould patches along bag folds; yellow-orange droplets
+IMG20230519141229.jpg,mold,green,medium,G005,False,ai:yes,Dark green mould patches along bag folds; yellow-orange droplets
+IMG20230519141231.jpg,mold,green,medium,G005,False,ai:yes,Teal-green patches scattered across mid and lower-right of bag; yellow tie crosses frame
+IMG20230519141234.jpg,mold,green,high,G005,False,ai:yes+spot:yes,Sparse teal patches around middle band; tie crosses frame
+IMG20230519141234_01.jpg,mold,green,medium,G005,False,ai:yes,Sparse teal patches on upper and middle band; tie crosses frame
+IMG20230519141236.jpg,mold,green,medium,G005,False,ai:yes,Grey-green patches on middle band and right edge
+IMG20230519141236_01.jpg,mold,green,high,G005,False,ai:yes+spot:yes,Teal patches along middle and right side of bag
+IMG20230519141238.jpg,mold,green,medium,G005,False,ai:yes,Green-grey patches across middle and lower band
+IMG20230519141239.jpg,mold,green,medium,G005,False,ai:yes,Green-teal patches along middle to lower band among brown straw
+IMG20230519141241.jpg,mold,green,medium,G005,False,ai:yes,Dark teal patches on right and lower band
+IMG20230519141243.jpg,mold,green,medium,G005,False,ai:yes,Teal-green patches across lower-middle band
+IMG20230519141245.jpg,mold,green,medium,G005,False,ai:yes,Dense teal patches on upper and middle band
+IMG20230519141246.jpg,mold,green,medium,G005,False,ai:yes,Teal patches mostly on right and lower-left; top of bag clean
+IMG20230519141250.jpg,mold,green,medium,G005,False,ai:yes,Teal patches across upper half; similar to 141250_01
+IMG20230519141250_01.jpg,mold,green,medium,G005,False,ai:yes,Teal-green patches across upper and middle frame; dark violet streaks on bag film
+IMG20230519141252.jpg,mold,green,high,G005,False,ai:yes+spot:yes,Teal-green patches across middle and lower frame
+IMG20230519141253.jpg,mold,green,medium,G005,False,ai:yes,Teal patches across lower-middle band; slight blur
+IMG20230519141255.jpg,mold,green,high,G005,False,ai:yes+spot:yes,Teal and green patches across middle band
+IMG20230519141257.jpg,mold,green,medium,G005,False,ai:yes,Green patches on middle band alongside white mycelium
+IMG20230519141259.jpg,mold,green,medium,G005,False,ai:yes,Teal patches across middle and lower bands
+IMG20230519141302.jpg,mold,green,medium,G005,False,ai:yes,Teal patches on middle band; image soft-focus; no watermark seen
+IMG20230519141303.jpg,mold,green,medium,G005,False,ai:yes,Teal patches across middle and lower bands
+IMG20230519141340.jpg,no_mold,none,high,G005,False,ai:no+recheck:no_mold,oyster mushrooms fruiting on white colonised bag
+IMG20230519141343.jpg,no_mold,none,high,G005,False,ai:no+recheck:no_mold,White fruiting bodies and white mycelium
+IMG20230519141345.jpg,no_mold,none,high,G005,False,ai:no+recheck:no_mold,white oyster fruiting and primordium; marker ink
+IMG20230519141352.jpg,no_mold,none,med,G005,False,ai:no+recheck:no_mold+spot:no,mushrooms and white mycelium; dark area is shaded substrate
+IMG20230519141353.jpg,no_mold,none,high,G005,False,ai:no+recheck:no_mold,white mycelium and oyster fruiting bodies
+IMG20230519141354.jpg,no_mold,none,med,G005,False,ai:no+recheck:no_mold,blurry oyster mushrooms; dark area is shadow
+IMG20230519141356.jpg,no_mold,none,med,G005,False,ai:no+recheck:no_mold+spot:no,White mycelium and mushrooms; dark upper bag is shadow not mold
+IMG20230519141432.jpg,no_mold,none,high,G006,True,ai:no+recheck:no_mold,healthy white mycelium with primordium
+IMG20230519141433.jpg,no_mold,none,high,G006,False,ai:no+recheck:no_mold,white mycelium and small primordium
+IMG20230519141437.jpg,excluded,n/a,low,G006,False,ai:no+recheck:unclear,white mycelium and pinhead; small dark specks bottom likely ink or debris
+IMG20230519141440.jpg,no_mold,none,high,G006,False,ai:no+recheck:no_mold,white mycelium and pinhead
+IMG20230519141455.jpg,no_mold,none,med,G006,False,ai:no+recheck:no_mold,Dim bag with white mycelium; no distinct coloured growth
+IMG20230519141501.jpg,no_mold,none,med,G007,False,ai:no+recheck:no_mold,brownish-grey mycelium and fruiting; no green or teal seen
+IMG20230519141502.jpg,no_mold,none,high,G007,True,ai:no+recheck:no_mold,healthy mushrooms; pink marker writing
+IMG20230519141504.jpg,no_mold,none,high,G007,False,ai:no+recheck:no_mold,white mycelium with oyster mushrooms; pink marker
+IMG20230519141508.jpg,mold,green,high,G007,False,ai:no+recheck:mold,many grey-teal and green patches across straw substrate
+IMG20230519141510.jpg,mold,green,medium,G007,False,ai:yes,Green-teal patches over lower half of straw substrate; white fuzz near top centre may be mycelium
+IMG20230519141511.jpg,mold,green,medium,G007,False,ai:yes,Green-teal patches on lower and right half
+IMG20230519141512.jpg,mold,green,medium,G007,False,ai:yes,Green-teal patches across lower half
+IMG20230519141513.jpg,mold,green,medium,G007,False,ai:yes,Green patches along lower half
+IMG20230519141514.jpg,mold,green,medium,G007,False,ai:yes,Green patches on lower and mid section
+IMG20230519141515.jpg,mold,green,medium,G007,False,ai:yes,Green patches scattered over lower half
+IMG20230519141516.jpg,mold,green,medium,G007,False,ai:yes,Green patches across lower half
+IMG20230519141517.jpg,mold,green,medium,G007,False,ai:yes,Green patches on lower and left side
+IMG20230519141519.jpg,mold,green,medium,G007,False,ai:yes,Green patches over lower half
+IMG20230519141520.jpg,mold,green,medium,G007,False,ai:yes,Green patches over lower half; glare on bag film
+IMG20230519141521.jpg,mold,green,medium,G007,False,ai:yes,Green patches plus purple-grey fuzz; glare on film
+IMG20230519141523.jpg,mold,green,medium,G007,False,ai:yes,Green patches over lower half
+IMG20230519141524.jpg,mold,green,high,G007,False,ai:yes+spot:yes,Green patches over lower half
+IMG20230519141524_01.jpg,mold,green,medium,G007,False,ai:yes,Green patches over lower half
+IMG20230519141526.jpg,mold,green,medium,G007,False,ai:yes,Green patches on right side; left side dark
+IMG20230519141526_01.jpg,mold,green,medium,G007,False,ai:yes,Dark left side hides part of bag; green patches on right
+IMG20230519141529.jpg,mold,green,medium,G007,False,ai:yes,Green patches lower right; white fuzz may be mycelium
+IMG20230519141529_01.jpg,mold,green,medium,G007,False,ai:yes,Green patches on right; white fuzz near centre
+IMG20230519141530.jpg,mold,green,medium,G007,False,ai:yes,Small green patches on lower part of bag
+IMG20230519141545.jpg,no_mold,none,med,G007,False,ai:unsure+recheck:no_mold,White mushrooms; orange-yellow metabolite staining only
+IMG20230519141548.jpg,no_mold,none,med,G007,False,ai:unsure+recheck:no_mold,yellow exudate and dark brown wet patch but no coloured sporulation
+IMG20230519141549.jpg,mold,green,medium,G007,False,ai:yes,Small green patches at lower edge
+IMG20230519141550.jpg,mold,green,medium,G007,False,ai:yes,Small green patches in lower third
+IMG20230519141600.jpg,no_mold,none,high,G008,True,ai:no+recheck:no_mold,white mycelium with small pins; no tint
+IMG20230519141604.jpg,no_mold,none,high,G008,False,ai:no+recheck:no_mold,white mycelium and one fruiting body
+IMG20230519141605.jpg,no_mold,none,high,G008,False,ai:no+recheck:no_mold,solid white mycelium with small mushroom
+IMG20230519141610.jpg,no_mold,none,high,G008,False,ai:no+recheck:no_mold,Fully white mycelium with one small mushroom
+IMG20230519141620.jpg,no_mold,none,high,G008,False,ai:no+recheck:no_mold+spot:no,dense white mycelium with pin heads
+IMG20230519141623.jpg,no_mold,none,high,G008,False,ai:unsure+recheck:no_mold,white mycelium with pins
+IMG20230519141626.jpg,no_mold,none,med,G008,False,ai:unsure+recheck:no_mold+spot:no,white mycelium on straw; no coloured growth
+IMG20230519141630.jpg,no_mold,none,med,G008,False,ai:unsure+recheck:no_mold,white mycelium primordia; small dark brown spots under condensation
+IMG20230519141632.jpg,excluded,n/a,low,G008,False,ai:unsure+recheck:unclear,Blurry dim grey-dark substrate with dark patches; cannot separate rot or shadow from mold
+IMG20230519141701.jpg,mold,green,medium,G009,False,ai:yes,Clear dark green fuzzy patches with white on substrate near straw; ties are not mold
+IMG20230519141713.jpg,mold,green,high,G009,True,ai:yes+spot:yes,Dark green and black band across middle of bag; partly blurred
+IMG20230519141716.jpg,mold,green,medium,G009,False,ai:yes,Dark green speckled band across middle of bag
+IMG20230519141720.jpg,mold,green,high,G009,False,ai:yes+spot:yes,Dark green band across middle of bag with white patches above
+IMG20230519141722.jpg,mold,green,medium,G009,False,ai:yes,Dark green band across middle of bag; similar to previous frame
+IMG20230519141725.jpg,mold,green,medium,G009,False,ai:yes,Green-grey band with white growth; black marker lines nearby could be confused
+IMG20230519141727.jpg,mold,green,medium,G009,False,ai:yes,Green band with brown clump; black marker lines and straw could be confused
+IMG20230519141732.jpg,mold,green,medium,G009,False,ai:yes,Green band toward lower middle of bag; smaller than neighbouring frames
+IMG20230519141750.jpg,mold,green,medium,G009,False,ai:yes,Small teal green patches on translucent bag near middle
+IMG20230519141752.jpg,mold,green,high,G009,False,ai:yes+spot:yes,Small teal green patches near middle; similar view to previous frame
+IMG20230519141755.jpg,mold,green,medium,G009,False,ai:yes,Pale teal patches mid-right on bag; slightly soft focus
+IMG20230519141803.jpg,mold,green,medium,G010,False,ai:yes,Pale green patch on upper left of substrate; blurred
+IMG20230519141809.jpg,mold,green,medium,G010,False,ai:yes,Green fuzzy patch in centre of bag
+IMG20230519141810.jpg,mold,green,medium,G010,False,ai:yes,Green fuzzy patch in centre of bag
+IMG20230519141812.jpg,mold,green,high,G010,True,ai:yes+spot:yes,Green fuzzy patches in centre of bag beside straw
+IMG20230519141820.jpg,mold,green,medium,G010,False,ai:yes,Dark green patches in centre and right of bag
+IMG20230519141822.jpg,mold,green,high,G010,False,ai:unsure+recheck:mold+spot:yes,clear grey-teal and dark green sporulating patches on straw under condensation
+IMG20230519141824.jpg,mold,green,high,G010,False,ai:yes+spot:yes,Green patches in lower centre of bag
+IMG20230519141825.jpg,mold,green,medium,G010,False,ai:yes,Green patch in lower centre of bag; black marker marks nearby
+IMG20230519141832.jpg,mold,green,medium,G010,False,ai:yes,Green fuzzy patches in centre of bag
+IMG20230519141834.jpg,mold,green,medium,G010,False,ai:yes,Teal-green speckled patch in lower-middle band of bag; soft focus
+IMG20230519141835.jpg,mold,green,high,G010,False,ai:unsure+recheck:mold+spot:yes,blue-green sporulating patch lower centre on straw
+IMG20230519141841.jpg,mold,green,medium,G010,False,ai:yes,Scattered teal-green patches over straw and casing; yellow strap crosses frame
+IMG20230519141844.jpg,mold,green,medium,G010,False,ai:yes,Teal-green patches on upper straw surface
+IMG20230519141845.jpg,mold,green,medium,G010,False,ai:yes,Soft focus; teal-green patches on upper half
+IMG20230519141850.jpg,mold,green,medium,G010,False,ai:yes,"Green patches on straw, moderately sharp"
+IMG20230519141851.jpg,mold,green,medium,G010,False,ai:yes,Grey-green patches with white dusting on straw
+IMG20230519141859.jpg,mold,green,medium,G010,False,ai:yes,Teal patches on upper and side surfaces
+IMG20230519141901.jpg,mold,green,medium,G010,False,ai:yes,Green patches top left and right
+IMG20230519141908.jpg,mold,green,medium,G010,False,ai:yes,Soft focus; green-grey patches in upper area
+IMG20230519141910.jpg,mold,green,high,G010,False,ai:yes+spot:yes,Teal specks upper centre; purple marker writing on bag is not mold
+IMG20230519141911.jpg,mold,green,medium,G010,False,ai:yes,Teal patches upper right and lower left
+IMG20230519141915.jpg,mold,green,medium,G010,False,ai:yes,Clear teal-green cluster near centre with white mycelium around it
+IMG20230519141923.jpg,mold,green,high,G010,False,ai:unsure+recheck:mold,several grey-teal and green patches on browned straw
+IMG20230519141924.jpg,mold,green,medium,G010,False,ai:yes,Several teal patches around centre and lower left
+IMG20230519141927.jpg,mold,green,medium,G010,False,ai:yes,Teal-green patches mid-frame and bottom
+IMG20230519141928.jpg,mold,green,medium,G010,False,ai:yes,Green patches near strap at bottom
+IMG20230519141931.jpg,mold,green,medium,G010,False,ai:yes,Green patches upper middle and lower left
+IMG20230519142045.jpg,mold,green,high,G011,True,ai:unsure+recheck:mold,teal-green patches lower middle of bag plus a few upper right; mostly white elsewhere
+IMG20230519142047.jpg,mold,green,high,G011,False,ai:yes+spot:yes,"Grey-green mottling over straw, mostly mid-frame"
+IMG20230519142049.jpg,mold,green,high,G011,False,ai:unsure+recheck:mold,Several teal-green speckled patches under condensation at upper right and lower left
+IMG20230519142053.jpg,mold,green,medium,G011,False,ai:yes,Small teal patch upper right; mostly white colonised substrate
+IMG20230519142054.jpg,mold,green,medium,G011,False,ai:yes,Teal patches upper right and lower left; hand at right edge
+IMG20230519142056.jpg,mold,green,medium,G011,False,ai:yes,Teal patches upper centre-right and lower left
+IMG20230519142103.jpg,mold,green,medium,G011,False,ai:yes,Teal-green patches lower left
+IMG20230519142104.jpg,excluded,n/a,medium,G011,False,ai:yes+spot:unsure,Grey-green patches centre-right; yellow bead-like spots could be confused with mold | CONFLICT spot=unsure
+IMG20230519142106.jpg,mold,green,med,G011,False,ai:unsure+recheck:mold,grey-green flecks and dark green spots scattered across dark wet substrate
+IMG20230519142108.jpg,mold,green,medium,G011,False,ai:yes,Green-grey patch upper centre
+IMG20230519142109.jpg,mold,green,medium,G011,False,ai:yes,Green-grey patches upper right
+IMG20230519142111.jpg,mold,green,medium,G011,False,ai:yes,Teal patches right side mid-frame
+IMG20230519142112.jpg,mold,green,high,G011,False,ai:yes+spot:yes,Green patches top centre
+IMG20230519142116.jpg,mold,green,med,G011,False,ai:unsure+recheck:mold,small green patch at lower right near the strap; rest is white mycelium
+IMG20230519142118.jpg,mold,green,medium,G011,False,ai:yes,small dark-teal patch on lower middle of dark substrate
+IMG20230519142123.jpg,mold,green,medium,G011,False,ai:yes,teal-grey patch mid-lower partly obscured by glare
+IMG20230519142124.jpg,mold,green,medium,G011,False,ai:yes,green patches mid-right; yellow-orange droplets are not mold
+IMG20230519142130.jpg,mold,green,medium,G011,False,ai:yes,green-grey patches upper centre
+IMG20230519142140.jpg,no_mold,none,med,G011,False,ai:no+recheck:no_mold,white mycelium; blue marker lines
+IMG20230519142142.jpg,no_mold,none,med,G011,False,ai:no+recheck:no_mold,white mycelium; yellow/grey tint from bag wall
+IMG20230519142255.jpg,mold,green,med,G012,False,ai:unsure+recheck:mold,Teal-green fuzzy patches near the marker writing and lower centre
+IMG20230519142258.jpg,mold,green,medium,G012,True,ai:yes,green patches lower left near marker
+IMG20230519142302.jpg,mold,green,medium,G013,False,ai:yes,green patch lower left beside marker
+IMG20230519142307.jpg,mold,green,medium,G013,False,ai:yes,green-grey patch lower left
+IMG20230519142309.jpg,mold,green,medium,G013,False,ai:yes,teal patch bottom centre
+IMG20230519142311.jpg,mold,green,medium,G013,False,ai:yes,teal patches centre
+IMG20230519142317.jpg,mold,green,medium,G013,False,ai:yes,fuzzy teal patch lower centre
+IMG20230519142326.jpg,mold,green,medium,G013,False,ai:yes,green-teal patches lower right
+IMG20230519142328.jpg,mold,green,medium,G013,False,ai:yes,green fuzz on lower left
+IMG20230519142330.jpg,mold,green,high,G013,True,ai:unsure+recheck:mold,grey-teal patches among white mycelium with yellow droplets
+IMG20230519142331.jpg,mold,green,medium,G013,False,ai:yes,green patches lower left
+IMG20230519142333.jpg,mold,green,medium,G013,False,ai:yes,teal patches right side
+IMG20230519142334.jpg,mold,green,high,G013,False,ai:unsure+recheck:mold,clear grey-teal Trichoderma patch right of centre (~5%)
+IMG20230519142336.jpg,excluded,n/a,medium,G013,False,ai:yes+spot:unsure,teal patch right side | CONFLICT spot=unsure
+IMG20230519142340.jpg,mold,green,med,G013,False,ai:no+recheck:mold,grey-green patch top-left under condensation; rest dark brown wet
+IMG20230519142341.jpg,mold,green,medium,G013,False,ai:yes,teal patch centre right
+IMG20230519142348.jpg,mold,green,high,G013,False,ai:yes+spot:yes,green patch upper area beside yellow strap
+IMG20230519142437.jpg,mold,green,medium,G014,False,ai:yes,green-grey patch upper left
+IMG20230519142445.jpg,no_mold,none,high,G014,True,ai:no+recheck:no_mold,clean white mycelium
+IMG20230519142448.jpg,no_mold,none,med,G014,False,ai:no+recheck:no_mold,White mycelium; one faint grey spot near the top is not convincing
+IMG20230519142455.jpg,no_mold,none,med,G014,False,ai:no+recheck:no_mold,white mycelium; slight grey shading from shadow only
+IMG20230519142501.jpg,no_mold,none,high,G015,True,ai:no+recheck:no_mold+spot:no,white mycelium and mushrooms
+IMG20230519142502.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold,white mycelium and fruiting bodies
+IMG20230519142506.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold,Healthy white mycelium with mushroom primordia
+IMG20230519142506_01.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold+spot:no,healthy white mycelium and mushrooms
+IMG20230519142509.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold,white mushroom and normal mycelium bags
+IMG20230519142512.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold,white mushrooms; yellow metabolite staining only
+IMG20230519142524.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold,mushroom gills close-up
+IMG20230519142527.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold+spot:no,white mycelium with mushrooms; yellow droplets only
+IMG20230519142553.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold,White mycelium and mushroom pins
+IMG20230519142557.jpg,no_mold,none,high,G015,False,ai:no+recheck:no_mold+spot:no,white primordia and mycelium; ink marks
+IMG20230519142600.jpg,no_mold,none,high,G016,True,ai:no+recheck:no_mold,white mushroom; black marker lines
+IMG20230519142604.jpg,no_mold,none,high,G016,False,ai:no+recheck:no_mold,white mycelium; black marker ink only
+IMG20230519142609.jpg,no_mold,none,high,G016,False,ai:no+recheck:no_mold+spot:no,white mycelium and oyster mushrooms; dark is shadow
+IMG20230519142614.jpg,no_mold,none,high,G016,False,ai:no+recheck:no_mold+spot:no,White mushrooms and mycelium; blurry but no coloured growth
+IMG20230519142640.jpg,no_mold,none,med,G016,False,ai:no+recheck:no_mold,white mycelium with yellow exudate; ink marks
+IMG20230519142641.jpg,no_mold,none,med,G016,False,ai:no+recheck:no_mold,white mycelium and marker; no tint seen
+IMG20230519142643.jpg,no_mold,none,med,G016,False,ai:no+recheck:no_mold,white mycelium; grey tint is plastic shadow
+IMG20230519142659.jpg,no_mold,none,med,G016,False,ai:no+recheck:no_mold,white-grey mycelium with yellow exudate; ink writing
+IMG20230519142700.jpg,no_mold,none,high,G017,True,ai:no+recheck:no_mold+spot:no,White mycelium with yellow exudate and ink writing
+IMG20230519142704.jpg,excluded,n/a,low,G017,False,ai:no+recheck:unclear,blurry grey-tinted mycelium and ink; grey could be shadow or faint mold
+IMG20230519142719.jpg,no_mold,none,high,G017,False,ai:no+recheck:no_mold,healthy mushroom cluster
+IMG20230519142724.jpg,no_mold,none,high,G017,False,ai:no+recheck:no_mold,oyster mushrooms
+IMG20230519142727.jpg,no_mold,none,high,G017,False,ai:no+recheck:no_mold+spot:no,mushrooms on bag
+IMG20230519142838.jpg,no_mold,none,high,G018,True,ai:no+recheck:no_mold+spot:no,Clean white mycelium with mushrooms
+IMG20230519142843.jpg,no_mold,none,low,G018,False,ai:no+recheck:no_mold,wide room view of bags; no visible mold at this scale
+IMG20230519143019.jpg,excluded,n/a,low,G019,False,ai:no+recheck:unclear+spot:unsure,dark wet substrate; tiny greenish-black spot near upper left; cannot separate from rot
+IMG20230519143023.jpg,mold,green,low,G019,True,ai:unsure+recheck:mold,tiny dark green spot near centre and black specks lower left amid white mycelium
+IMG20230519143028.jpg,excluded,n/a,low,G019,False,ai:unsure+recheck:unclear,dark brown/purple wet area with white mycelium; tiny green speck near grains
+IMG20230519143032.jpg,excluded,n/a,low,G019,False,ai:unsure+recheck:unclear+spot:yes,Dark purple-brown patches under condensation next to white mycelium; mold or wet rot cannot be separated | CONFLICT spot=yes
+IMG20230519143033.jpg,excluded,n/a,low,G019,False,ai:unsure+recheck:unclear,dark purple-brown and black blotches under condensation; tiny green spot near straw
+IMG20230519143034.jpg,excluded,n/a,low,G019,False,ai:unsure+recheck:unclear,blurry; dark brown/black substrate under condensation
+IMG20230519143035.jpg,excluded,n/a,low,G019,False,ai:unsure+recheck:unclear,blurry dark image; cannot assess
+IMG20230519143140_01.jpg,mold,green,med,G020,True,ai:unsure+recheck:mold+spot:yes,dark green-black clusters near yellow grains in white mycelium
+IMG20230519143141_01.jpg,excluded,n/a,low,G020,False,ai:unsure+recheck:unclear,Dark specks among straw; blurry with hand in frame
+IMG20230519143144_01.jpg,excluded,n/a,low,G020,False,ai:unsure+recheck:unclear,injection photo; few small black spots in bag; cannot separate from rot
+IMG20230519143145_01.jpg,excluded,n/a,low,G020,False,ai:unsure+recheck:unclear,syringe image; small dark green or black specks in straw
+IMG20230519143147_01.jpg,mold,green,med,G020,False,ai:unsure+recheck:mold+spot:yes,small dark green and black patches top and centre among straw
+IMG20230519143151_01.jpg,mold,green,med,G020,False,ai:unsure+recheck:mold,dark green-black patches amid white mycelium and grain
+IMG20230519143152_01.jpg,excluded,n/a,low,G020,False,ai:unsure+recheck:unclear+spot:yes,Blurry bag with dark spots among straw; cannot confirm mold | CONFLICT spot=yes
+IMG20230519172102.jpg,excluded,n/a,low,G021,False,ai:unsure+recheck:unclear+spot:no,rotting blackened mushrooms on straw; decay not clearly mold | CONFLICT spot=no
+IMG20230519172103.jpg,excluded,n/a,low,G021,False,ai:unsure+recheck:unclear+spot:no,black decayed mushrooms and wet rot; no clear green | CONFLICT spot=no
+IMG20230519172105.jpg,no_mold,none,med,G021,True,ai:unsure+recheck:no_mold,black ink-cap-like mushrooms on straw; not Trichoderma
+IMG20230519172107.jpg,excluded,n/a,low,G021,False,ai:unsure+recheck:unclear+spot:unsure,straw with dried black mushrooms and dark wet patches; likely rot
+IMG20230519172114.jpg,no_mold,none,med,G021,False,ai:unsure+recheck:no_mold,Torn bag with straw and a mushroom; grey look is lighting and plastic
+IMG20230519172115.jpg,no_mold,none,med,G021,False,ai:unsure+recheck:no_mold,torn bags and straw with a mushroom; no coloured mold
+IMG20230519172215.jpg,no_mold,none,med,G022,True,ai:unsure+recheck:no_mold,white mycelium and pins; grey-blue is condensation
+IMG20230519172217.jpg,no_mold,none,med,G022,False,ai:unsure+recheck:no_mold,white mycelium strands; dark area is background
+IMG20230519172222.jpg,excluded,n/a,low,G022,False,ai:unsure+recheck:unclear,dark grey-black substrate under condensation; cannot separate from wet rot
+IMG20230519172228.jpg,excluded,n/a,low,G022,False,ai:unsure+recheck:unclear,Black-brown wet patches with condensation droplets; possible rot
+IMG20230519172234.jpg,excluded,n/a,low,G022,False,ai:unsure+recheck:unclear+spot:unsure,black patches under heavy condensation; could be wet rot or black mold
+IMG20230519172248.jpg,excluded,n/a,low,G022,False,ai:unsure+recheck:unclear+spot:unsure,black blotch under condensation; cannot separate from wet rot
+IMG20230519172251.jpg,excluded,n/a,low,G022,False,ai:no+recheck:unclear,dark wet substrate with black patch under condensation; cannot separate from rot
+IMG20230519172257.jpg,excluded,n/a,low,G022,False,ai:no+recheck:unclear+spot:unsure,dark brown-black blotches under condensation
+IMG20230519172303.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,Large dark grey-purple black blotch under condensation; mold or wet rot cannot be separated
+IMG20230519172315.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,black blotch with white blobs under condensation
+IMG20230519172324.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,large dark brown-black wet area with condensation; likely rot
+IMG20230519172329.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,black-grey wet patches under condensation among white mycelium
+IMG20230519172330.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,dark brown-black wet substrate under condensation
+IMG20230519172340.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,Dark brown liquid pooling beside white mycelium; looks like wet rot
+IMG20230519172344.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,dark brown wet patch in white mycelium; likely rot
+IMG20230519172345.jpg,excluded,n/a,low,G023,False,ai:unsure+recheck:unclear,dark brown/black patches in substrate; rot vs mold unresolved
+IMG20230519172350.jpg,no_mold,none,high,G023,True,ai:unsure+recheck:no_mold+spot:no,oyster mushrooms on bag
+IMG20230519172353.jpg,no_mold,none,high,G023,False,ai:no+recheck:no_mold+spot:no,mushrooms on clean bag
+IMG20230519172357.jpg,no_mold,none,high,G023,False,ai:no+recheck:no_mold,Healthy white oyster mushroom cluster
+IMG20230519172400.jpg,no_mold,none,med,G024,False,ai:no+recheck:no_mold,white oyster mushrooms; small brown wet patch only
+IMG20230519172403.jpg,no_mold,none,high,G024,True,ai:no+recheck:no_mold,healthy bag with mushrooms; brown patch is wet substrate
+IMG20230519172434.jpg,no_mold,none,high,G024,False,ai:no+recheck:no_mold,oyster mushrooms on yellowish bag
+IMG20230519172437.jpg,no_mold,none,high,G024,False,ai:no+recheck:no_mold,mushrooms on clean bag
+IMG20230519172442.jpg,no_mold,none,high,G024,False,ai:no+recheck:no_mold,White mushrooms on yellow-brown bags; no coloured mold
+IMG20230519172451.jpg,excluded,n/a,low,G024,False,ai:unsure+recheck:unclear,black blotch with condensation and white mycelium
+IMG20230519172454.jpg,mold,dark_ambiguous,medium,G024,False,ai:yes,Dark patches with granular grey-white dots across bag; colour uncertain
+IMG20230519172502.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark granular patches on bag; blurred
+IMG20230519172509.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark speckled patches on bag; blurred
+IMG20230519172526.jpg,mold,black,high,G025,True,ai:yes+spot:yes,"Small dark speckled patch on bag | black/dark-brown mold, not Trichoderma green"
+IMG20230519172531.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark granular patches on bag face
+IMG20230519172531_01.jpg,mold,black,high,G025,False,ai:yes+spot:yes,"Dark granular patches on bag | black/dark-brown mold, not Trichoderma green"
+IMG20230519172533.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark granular patches on bag; blurred
+IMG20230519172534.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark granular patches on bag
+IMG20230519172537.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark granular patches with white specks
+IMG20230519172539.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark granular patches on bag
+IMG20230519172540.jpg,mold,black,high,G025,False,ai:yes+spot:yes,"Dark granular patches; blurred | black/dark-brown mold, not Trichoderma green"
+IMG20230519172545.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark patches plus white cord-like hyphae lower right; blue ties present
+IMG20230519172547.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark patches and streaks; white cord-like growth lower right
+IMG20230519172548.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark patches; white cords lower right
+IMG20230519172551.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark patches on bag; blue ties
+IMG20230519172552.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark speckled patches; blue ties
+IMG20230519172559.jpg,mold,dark_ambiguous,medium,G025,False,ai:yes,Dark speckled patches on bag
+IMG20230519172612.jpg,excluded,n/a,low,G026,False,ai:unsure+recheck:unclear,dark murky bag with condensation; poor lighting
+IMG20230519172614.jpg,excluded,n/a,low,G026,False,ai:unsure+recheck:unclear,dark blurry bag; grey patch top-left ambiguous
+IMG20230519172617.jpg,excluded,n/a,low,G026,False,ai:unsure+recheck:unclear,too dark and blurred to judge
+IMG20230519172635.jpg,no_mold,none,high,G026,True,ai:no+recheck:no_mold,White mushroom cluster and clean substrate
+IMG20230519172636.jpg,no_mold,none,high,G026,False,ai:no+recheck:no_mold,healthy oyster cluster
+IMG20230519172644.jpg,no_mold,none,med,G026,False,ai:no+recheck:no_mold,mushrooms on bag; no tint seen
+IMG20230519172653.jpg,no_mold,none,high,G026,False,ai:no+recheck:no_mold+spot:no,oyster mushrooms on bag
+IMG20230519172701.jpg,no_mold,none,high,G027,True,ai:no+recheck:no_mold+spot:no,mushrooms on clean bag
+IMG20230519172709.jpg,no_mold,none,high,G027,False,ai:no+recheck:no_mold,Mushrooms and substrate with orange staining; one tiny dark spot only
+IMG20230519172717.jpg,excluded,n/a,low,G027,False,ai:no+recheck:unclear,dark brown and black blotches under wet plastic
+IMG20230519172726.jpg,excluded,n/a,low,G027,False,ai:unsure+recheck:unclear+spot:unsure,dark wet blotches under condensation; likely rot
+IMG20230519172735.jpg,excluded,n/a,low,G027,False,ai:unsure+recheck:unclear,dark purple-black wet blotches under condensation
+IMG20230519172742.jpg,no_mold,none,med,G027,False,ai:unsure+recheck:no_mold,brownish mushrooms; dark patch under bag is stain
+IMG20230519172804.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear,Wide shot; a few bags look dark or black but the plastic and distance make it ambiguous
+IMG20230519172809.jpg,no_mold,none,low,G028,True,ai:unsure+recheck:no_mold,overview of hanging bags; one bag has some black marks but not resolvable
+IMG20230519172852.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear+spot:unsure,black wet area with condensation; no green seen
+IMG20230519172853.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear+spot:unsure,black patches under condensation; likely wet rot or mold
+IMG20230519172859.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear+spot:unsure,black blotches under condensation; likely wet rot
+IMG20230519172900.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear+spot:unsure,Black blotches under condensation with grey-white speckles; mold or rot cannot be separated
+IMG20230519172902.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear,black patches under condensation in straw bag
+IMG20230519172903.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear,same scene as 172852; black wet area
+IMG20230519172919.jpg,no_mold,none,med,G028,False,ai:unsure+recheck:no_mold,black ink-cap mushroom gills and stalks on straw; not Trichoderma
+IMG20230519172921.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear,dried black mushrooms and dark wet patches in straw
+IMG20230519172924.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear,Black patches under plastic folds; mold or wet rot or plastic cannot be separated
+IMG20230519172925.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:unclear,blackened decaying mushrooms; not clearly mold
+IMG20230519172926.jpg,excluded,n/a,med,G028,False,ai:unsure+recheck:unclear,black rotted mushroom caps on straw; wet rot
+IMG20230519172928.jpg,excluded,n/a,low,G028,False,ai:unsure+recheck:no_mold+spot:unsure,black gill-like patches likely ink-cap mushrooms under bag | CONFLICT spot=unsure

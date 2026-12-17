@@ -1,0 +1,32 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -27,7 +27,9 @@
+     Humidifier ON  RH  < 85 %                       OFF  RH >= 90 %
+     Cooler     ON  T   > 24.0 C                     OFF  T <= 21.0 C  (min 3 min ON / 3 min OFF)
+     Pump       5 s pulse when soil < 60 %, then at least 10 min before the next pulse
+-    A device whose sensor has no valid reading is switched OFF (fail-safe).
++    Sensor loss: humidifier OFF when RH is lost; pump never starts without a soil reading;
++    cooler and fans switch OFF only when BOTH of their inputs are lost (one-sensor loss falls back
++    to the other input and prints a WARN line).
+ 
+   Serial Monitor 115200 baud. Every 5 s:
+     ALL,t1=..,t2=..,tavg=..,airT=..,rh=..,soil1=..,soil2=..,soil=..,co2=..,co2warm=..
+@@ -435,6 +437,16 @@
+   if (!pumpOn && soilSensorOk && soilMoisturePercent < SOIL_PUMP_ON_PCT &&
+       (!pumpEverRun || now - pumpLastPulse >= PUMP_LOCKOUT_MS))
+     startPump(now);
++
++  // ---- warn once per change when an input is not used (actuation above is unchanged)
++  static uint8_t unusedPrev = 0xFF;
++  uint8_t unused = (co2Valid ? 0 : 1) | (rhValid ? 0 : 2) | (dsSensorOk ? 0 : 4) | (soilSensorOk ? 0 : 8);
++  if (unused != unusedPrev) {
++    unusedPrev = unused;
++    if (!unused) Serial.println("INFO,all_inputs_used");
++    else Serial.printf("WARN,unused_inputs=%s%s%s%s\n", (unused & 1) ? "CO2 " : "", (unused & 2) ? "RH " : "",
++                       (unused & 4) ? "DS18B20 " : "", (unused & 8) ? "SOIL " : "");
++  }
+ }
+ 
+ // Manual test commands from the Serial Monitor (see header)

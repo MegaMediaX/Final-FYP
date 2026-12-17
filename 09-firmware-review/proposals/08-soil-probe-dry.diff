@@ -1,0 +1,41 @@
+# UNCOMPILED, not bench-tested. Recommendation for Ameer (owner of the firmware); nothing here was applied to his file.
+# Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
+--- a/automatic_control_code.ino
++++ b/automatic_control_code.ino
+@@ -349,6 +349,8 @@
+ const int      SOIL_PUMP_ON_PCT     = 60;     // pump pulse when soil moisture below this
+ const uint32_t PUMP_PULSE_MS        = 5000;   // pulse length (5 s, changed from 2 s on 2026-12-15)
+ const uint32_t PUMP_LOCKOUT_MS      = 600000; // 10 min between pulses (water must soak in)
++const uint8_t  PUMP_MAX_NO_RISE     = 2;      // AUTO pulses that did not raise the soil value before the pump is blocked
++const int      SOIL_MIN_RISE_PCT    = 3;      // soil % must rise by this much between two AUTO pulses
+ const uint32_t COOLER_MIN_ON_MS     = 180000; // 3 min: protects the Peltier modules
+ const uint32_t COOLER_MIN_OFF_MS    = 180000;
+ const uint32_t FAN_HUM_MIN_SWITCH_MS = 30000; // fans / humidifier: at least 30 s between changes
+@@ -364,6 +366,7 @@
+ static uint32_t ctrlLast = 0, fanChanged = 0, humChanged = 0, coolChanged = 0;
+ static uint32_t pumpStart = 0, pumpLastPulse = 0, pumpPulseMs = 5000;
+ static bool     pumpEverRun = false;
++static uint8_t  pumpNoRise = 0; static int soilAtPulse = -1; static bool pumpBlockedWarned = false;
+ 
+ static void relayWrite(uint8_t pin, bool on) {
+   digitalWrite(pin, (on ^ RELAY_ACTIVE_LOW) ? HIGH : LOW);
+@@ -432,9 +435,17 @@
+   else if (coolOn  && controlTemperatureC <= T_COOL_OFF_C) setCool(false, now);
+ 
+   // ---- pump: short pulse when the casing is dry ----
++  if (soilSensorOk && soilMoisturePercent >= SOIL_PUMP_ON_PCT) { pumpNoRise = 0; soilAtPulse = -1; pumpBlockedWarned = false; }
+   if (!pumpOn && soilSensorOk && soilMoisturePercent < SOIL_PUMP_ON_PCT &&
+-      (!pumpEverRun || now - pumpLastPulse >= PUMP_LOCKOUT_MS))
+-    startPump(now);
++      (!pumpEverRun || now - pumpLastPulse >= PUMP_LOCKOUT_MS)) {
++    bool noRise = soilAtPulse >= 0 && soilMoisturePercent < soilAtPulse + SOIL_MIN_RISE_PCT;
++    if (noRise && pumpNoRise >= PUMP_MAX_NO_RISE) {   // watering does not change the reading: probe out of soil or wire broken
++      if (!pumpBlockedWarned) { pumpBlockedWarned = true; Serial.println("WARN,pump_blocked=soil_not_rising"); }
++    } else {
++      pumpNoRise = noRise ? pumpNoRise + 1 : 0; soilAtPulse = soilMoisturePercent;
++      startPump(now);
++    }
++  }
+ }
+ 
+ // Manual test commands from the Serial Monitor (see header)

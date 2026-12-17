@@ -1,1 +1,14 @@
 00-inbox-raw/
+
+# local-only: virtual envs, caches, coverage, big generated or downloaded data
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+07-mold-detection/01-sample-data/downloads/
+07-mold-detection/04-tests-and-results/synthetic-v*-data/
+07-mold-detection/04-tests-and-results/synthetic-v3-run*/
+07-mold-detection/04-tests-and-results/synthetic/
+07-mold-detection/04-tests-and-results/synthetic*-run*/
+07-mold-detection/04-tests-and-results/hf-smoke/

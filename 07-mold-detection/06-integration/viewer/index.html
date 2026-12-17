@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mold monitor: live, annotated, status</title>
+<style>
+  body { font-family: sans-serif; margin: 12px; background: #fafafa; color: #222; }
+  h1 { font-size: 1.1em; margin: 0 0 8px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 14px; }
+  .card { background: #fff; border: 1px solid #ccc; padding: 6px; }
+  .card img { display: block; max-width: 420px; height: auto; background: #eee; min-height: 60px; }
+  .card h2 { font-size: .9em; margin: 0 0 4px; }
+  .status { min-width: 260px; font-size: .9em; }
+  .badge { display: inline-block; padding: 2px 8px; color: #fff; background: #777; border-radius: 3px; }
+  .badge.OK, .badge.OK_EMPTY { background: #2a7d2a; }
+  .badge.ALARM_WHITE, .badge.ALARM_COLOUR, .badge.ALARM { background: #b22; }
+  .thumbs img { height: 54px; margin: 2px; border: 1px solid #bbb; }
+  #stamp { color: #666; font-size: .8em; }
+</style>
+</head>
+<body>
+<h1>Mold monitor <span id="stamp"></span></h1>
+<div id="cams"></div>
+<script>
+// Static page: no server, no network. Paths are relative to this file; override in the URL:
+//   index.html?photos=../photos&out=../mold_out&cams=CAM1,CAM2&refresh=5
+var q = new URLSearchParams(location.search);
+var PHOTOS = q.get("photos") || "../photos";
+var OUT = q.get("out") || "../mold_out";
+var CAMS = (q.get("cams") || "CAM1").split(",");
+var REFRESH = Math.max(1, parseInt(q.get("refresh") || "5", 10)) * 1000;
+
+function paths(cam) {
+  return {
+    live: PHOTOS + "/latest_" + cam + ".jpg",
+    annotated: OUT + "/annotated/" + cam + "_latest_annot.jpg"
+  };
+}
+function el(tag, attrs, text) {
+  var e = document.createElement(tag);
+  for (var k in (attrs || {})) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+function card(title, src) {
+  var c = el("div", {"class": "card"});
+  c.appendChild(el("h2", {}, title));
+  var img = el("img", {"data-src": src, alt: title + " (no image yet)"});
+  c.appendChild(img);
+  return c;
+}
+function build() {
+  var root = document.getElementById("cams");
+  CAMS.forEach(function (cam) {
+    var p = paths(cam), row = el("div", {"class": "row", id: "row-" + cam});
+    row.appendChild(card(cam + " live", p.live));
+    row.appendChild(card(cam + " annotated", p.annotated));
+    var st = el("div", {"class": "card status", id: "status-" + cam}, "status: waiting");
+    row.appendChild(st);
+    root.appendChild(row);
+    root.appendChild(el("div", {"class": "thumbs", id: "thumbs-" + cam}));
+  });
+}
+function refreshImages(t) {
+  document.querySelectorAll("img[data-src]").forEach(function (img) {
+    img.src = img.getAttribute("data-src") + "?t=" + t;
+  });
+}
+function loadScript(src, done) {          // works from file://, no XHR needed
+  var s = document.createElement("script");
+  s.src = src + "?t=" + Date.now();
+  s.onload = function () { s.remove(); done(true); };
+  s.onerror = function () { s.remove(); done(false); };
+  document.head.appendChild(s);
+}
+function showStatus(status) {
+  if (!status) return;
+  document.getElementById("stamp").textContent = "status updated " + (status.updated || "?");
+  (status.cameras || []).forEach(function (c) {
+    var box = document.getElementById("status-" + c.camera);
+    if (!box) return;
+    box.textContent = "";
+    box.appendChild(el("span", {"class": "badge " + c.status}, c.status));
+    box.appendChild(el("div", {}, "last frame: " + (c.last_frame || "-")));
+    var cells = (c.flagged_cells || []).map(function (f) { return f.cell + " " + f.type; });
+    box.appendChild(el("div", {}, "flagged cells: " + (cells.join(", ") || "none")));
+    box.appendChild(el("div", {}, "action: " + (status.recommended_action || "-")));
+  });
+}
+function showThumbs() {
+  var idx = window.FRAMES_INDEX;
+  if (!idx) return;
+  CAMS.forEach(function (cam) {
+    var box = document.getElementById("thumbs-" + cam);
+    if (!box) return;
+    box.textContent = "";
+    (idx.frames[cam] || []).slice().reverse().forEach(function (name) {
+      box.appendChild(el("img", {src: PHOTOS + "/" + name, title: name, alt: name}));
+    });
+  });
+}
+function tick() {
+  refreshImages(Date.now());
+  loadScript(OUT + "/status.js", function () { showStatus(window.MOLD_STATUS); });
+  loadScript(PHOTOS + "/frames_index.js", showThumbs);
+}
+build();
+tick();
+setInterval(tick, REFRESH);
+</script>
+</body>
+</html>
