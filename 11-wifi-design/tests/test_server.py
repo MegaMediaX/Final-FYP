@@ -122,3 +122,18 @@ def test_render_page_before_first_snapshot():
     page = render_page(empty_status(uptime_s=2))
     assert "No data yet" in page
     assert "STALE" in page
+
+
+def test_nan_in_status_is_never_served_as_invalid_json():
+    st = build_status(make_row(), seq=4, age_s=1.5, uptime_s=900)
+    st["sensors"]["rh"] = float("nan")        # a feed bug must not emit "NaN"
+    srv = make_server(FixedFeed(st), port=0)
+    thread = threading.Thread(target=srv.serve_forever, daemon=True)
+    thread.start()
+    try:
+        resp, body = request(srv, "GET", "/status")
+    finally:
+        srv.shutdown()
+        srv.server_close()
+    assert resp.status == 500
+    assert b"NaN" not in body

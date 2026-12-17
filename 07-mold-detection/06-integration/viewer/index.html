@@ -8,18 +8,31 @@
   h1 { font-size: 1.1em; margin: 0 0 8px; }
   .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 14px; }
   .card { background: #fff; border: 1px solid #ccc; padding: 6px; }
-  .card img { display: block; max-width: 420px; height: auto; background: #eee; min-height: 60px; }
+  .card { box-sizing: border-box; max-width: 100%; }
+  .card img { display: block; max-width: min(420px, 100%); height: auto; background: #eee; min-height: 60px; }
   .card h2 { font-size: .9em; margin: 0 0 4px; }
   .status { min-width: 260px; font-size: .9em; }
   .badge { display: inline-block; padding: 2px 8px; color: #fff; background: #777; border-radius: 3px; }
   .badge.OK, .badge.OK_EMPTY { background: #2a7d2a; }
   .badge.ALARM_WHITE, .badge.ALARM_COLOUR, .badge.ALARM { background: #b22; }
   .thumbs img { height: 54px; margin: 2px; border: 1px solid #bbb; }
+  .badge.ALARM_WHITE, .badge.ALARM_GREEN { background: #b22; }
+  .badge.WATCH { background: #c80; }
+  .badge.DEGRADED { background: #c60; }
+  .badge.PAUSED_WATERING, .badge.BASELINE_BUILDING { background: #357; }
+  .badge.UNAVAILABLE { background: #555; }
   #stamp { color: #666; font-size: .8em; }
+  #banner { margin: 0 0 10px; padding: 6px 10px; border: 1px solid #ccc; background: #fff; font-size: .9em; }
+  #banner.alarm { border-color: #b22; background: #fdd; font-weight: bold; }
+  #banner.warn { border-color: #c60; background: #fec; }
+  .alarmline { color: #b22; font-weight: bold; }
+  .degline { color: #a40; }
+  @media (max-width: 480px) { .thumbs img { height: 40px; } .status { min-width: 0; } }
 </style>
 </head>
 <body>
 <h1>Mold monitor <span id="stamp"></span></h1>
+<div id="banner" role="status">status: waiting</div>
 <div id="cams"></div>
 <script>
 // Static page: no server, no network. Paths are relative to this file; override in the URL:
@@ -28,6 +41,7 @@ var q = new URLSearchParams(location.search);
 var PHOTOS = q.get("photos") || "../photos";
 var OUT = q.get("out") || "../mold_out";
 var CAMS = (q.get("cams") || "CAM1").split(",");
+var STALE_MIN = Math.max(1, parseInt(q.get("stale") || "180", 10));   // minutes before "updated" is flagged old
 var REFRESH = Math.max(1, parseInt(q.get("refresh") || "5", 10)) * 1000;
 
 function paths(cam) {
@@ -73,18 +87,52 @@ function loadScript(src, done) {          // works from file://, no XHR needed
   s.onerror = function () { s.remove(); done(false); };
   document.head.appendChild(s);
 }
+function names(list) {   // schema 2 flagged_regions/watch_regions ({cells, label}) and schema 1 flagged_cells ({cell, type})
+  return (list || []).map(function (f) {
+    return f.cells ? (f.label || f.rule || "region") + " " + f.cells.join("+") : (f.cell + " " + (f.type || ""));
+  });
+}
+function unavailable(why) {
+  var b = document.getElementById("banner");
+  b.className = "warn"; b.textContent = "status unavailable: " + why;
+  document.getElementById("stamp").textContent = "";
+  CAMS.forEach(function (cam) {
+    var box = document.getElementById("status-" + cam);
+    if (box) { box.textContent = ""; box.appendChild(el("span", {"class": "badge UNAVAILABLE"}, "UNAVAILABLE")); box.appendChild(el("div", {}, why)); }
+  });
+}
 function showStatus(status) {
-  if (!status) return;
-  document.getElementById("stamp").textContent = "status updated " + (status.updated || "?");
+  if (!status || typeof status !== "object") return unavailable("status.js missing, unreadable or empty");
+  var stamp = document.getElementById("stamp"), age = Date.parse(status.updated);
+  stamp.textContent = "status updated " + (status.updated || "?");
+  var sys = status.system_status || "?", banner = document.getElementById("banner"), alarm = /^ALARM/.test(sys);
+  banner.className = alarm ? "alarm" : (status.degraded || sys === "DEGRADED") ? "warn" : "";
+  banner.textContent = "system: " + sys + " | action: " + (status.recommended_action || "-") +
+    (status.degraded ? " | DEGRADED: " + (status.message || "see cameras") : "");
+  if (isNaN(age)) stamp.textContent += " (time unreadable)";
+  else if ((Date.now() - age) / 60000 > STALE_MIN) { stamp.textContent += " (STALE: over " + STALE_MIN + " min old)"; if (!alarm) banner.className = "warn"; }
+  var seen = {};
   (status.cameras || []).forEach(function (c) {
+    seen[c.camera] = true;
     var box = document.getElementById("status-" + c.camera);
     if (!box) return;
     box.textContent = "";
     box.appendChild(el("span", {"class": "badge " + c.status}, c.status));
+    var al = c.alarm || {};
+    if (al.latched || al.active)    // an alarm is always listed, whatever else is wrong
+      box.appendChild(el("div", {"class": "alarmline"}, "ALARM " + (al.type || "") + (al.active ? " (active)" : " (latched, not acknowledged)") + (al.since ? " since " + al.since : "")));
+    if (c.degraded) box.appendChild(el("div", {"class": "degline"}, "degraded: " + (c.degraded_reason || c.message || "yes")));
     box.appendChild(el("div", {}, "last frame: " + (c.last_frame || "-")));
-    var cells = (c.flagged_cells || []).map(function (f) { return f.cell + " " + f.type; });
-    box.appendChild(el("div", {}, "flagged cells: " + (cells.join(", ") || "none")));
-    box.appendChild(el("div", {}, "action: " + (status.recommended_action || "-")));
+    var flagged = names(c.flagged_regions || c.flagged_cells);
+    box.appendChild(el("div", {}, "flagged: " + (flagged.join(", ") || "none")));
+    var watch = names(c.watch_regions);
+    if (watch.length) box.appendChild(el("div", {}, "watch: " + watch.join(", ")));
+    box.appendChild(el("div", {}, "action: " + (c.recommended_action || status.recommended_action || "-")));
+    if (c.message) box.appendChild(el("div", {}, c.message));
+  });
+  CAMS.forEach(function (cam) {
+    var box = document.getElementById("status-" + cam);
+    if (box && !seen[cam]) { box.textContent = ""; box.appendChild(el("span", {"class": "badge UNAVAILABLE"}, "NO STATUS")); box.appendChild(el("div", {}, cam + " not in status.json")); }
   });
 }
 function showThumbs() {
@@ -101,7 +149,8 @@ function showThumbs() {
 }
 function tick() {
   refreshImages(Date.now());
-  loadScript(OUT + "/status.js", function () { showStatus(window.MOLD_STATUS); });
+  window.MOLD_STATUS = undefined;   // never show a previous tick's status when this load fails
+  loadScript(OUT + "/status.js", function (ok) { if (ok) showStatus(window.MOLD_STATUS); else unavailable("status.js not found in " + OUT); });
   loadScript(PHOTOS + "/frames_index.js", showThumbs);
 }
 build();

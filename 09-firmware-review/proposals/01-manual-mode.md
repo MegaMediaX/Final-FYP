@@ -21,10 +21,11 @@ A bumped USB cable, a terminal that sends a prompt or an `H0` meant for the humi
 Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 
 ## Side effects and trade-offs
+- `H0` changes meaning: after this patch the habit in status.md:30 ("send `H0` to go to manual") is silently ignored in AUTO and the pump keeps its AUTO behaviour. The bench notes must be updated together with this patch (see doc-corrections row 5).
 - Bench work now needs `M` first. The old habit of sending `H0` to "go to manual" no longer works (it is ignored in AUTO).
 - Side effect: in the first ~1.3 s after boot there is no air temperature yet, so a `C1F` sent that early is switched off again. Wait 2 s after boot (test `test_side_effect_manual_c1_in_the_first_second_is_cut_by_the_no_sensor_rule`).
 - Bench tests of the cooler with both temperature sensors unplugged are impossible in MANUAL on purpose.
 - Lighter alternative if Ameer prefers: keep today's rule that valid commands enter MANUAL, change only (b) for unknown lines, keep (c) and (d). This still leaves `H0` entering MANUAL.
 
 ## Suggested bench check for Ameer
-Send `x` and then `H0` in AUTO: expect `CMD,ignored=` lines and `mode=AUTO` in the next `CTRL` line. Send `M`, `F1`: fans on, `mode=MANUAL`. Wait 15 min idle: `MODE,AUTO,reason=manual-timeout`.
+Send `x` and then `H0` in AUTO: expect `CMD,ignored=` lines and `mode=AUTO` in the next `CTRL` line. Send `M`, `F1`: fans on, `mode=MANUAL`. Wait 15 min idle: `MODE,AUTO,reason=manual-timeout`. **Note: after the timeout, automatic control resumes unattended and can start the pump or cooler (same for any long bench session left in MANUAL). Have the pump in water and the heatsink fan on first, or disconnect the loads. A `WARN,manual_timeout_in=60s` line before the switch would help; it is not in the diff.**

@@ -1,0 +1,55 @@
+{
+  "schema": "fyp-sensor-status/1",
+  "source": "board",
+  "device": {
+    "uptime_s": 400,
+    "boot_count": 9,
+    "reset_reason": "PANIC",
+    "heap_free": 182340,
+    "fw": "wp5-example"
+  },
+  "net": {
+    "mode": "STA",
+    "rssi_dbm": -61
+  },
+  "sample": {
+    "seq": 80,
+    "age_s": 1.2,
+    "stale": false,
+    "time": null
+  },
+  "sensors": {
+    "t1": 22.31,
+    "t2": 22.66,
+    "tavg": 22.48,
+    "airT": 22.4,
+    "rh": 87.5,
+    "soil1": 30,
+    "soil2": 32,
+    "soil": 31,
+    "co2": 820,
+    "co2warm": false
+  },
+  "sensor_err": [],
+  "control": {
+    "mode": "AUTO",
+    "fan": false,
+    "hum": false,
+    "cool": false,
+    "pump": false,
+    "pump_blocked": true,
+    "fanWhy": "-",
+    "temp_ctrl": 22.4,
+    "temp_src": "airT"
+  },
+  "alerts": [
+    {
+      "code": "REBOOTED",
+      "level": "alarm"
+    },
+    {
+      "code": "PUMP_BLOCKED",
+      "level": "alarm"
+    }
+  ]
+}

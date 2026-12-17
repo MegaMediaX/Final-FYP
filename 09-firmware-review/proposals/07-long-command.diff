@@ -11,7 +11,7 @@
      char c = Serial.read();
 -    if (c != '\n' && c != '\r') { if (len < sizeof(buf) - 1) buf[len++] = toupper(c); continue; }
 +    if (c != '\n' && c != '\r') {
-+      if (len < sizeof(buf) - 1) buf[len++] = toupper(c); else bad = true;   // line longer than 7 chars
++      if (len < sizeof(buf) - 1) buf[len++] = toupper((unsigned char)c); else bad = true;   // line longer than 7 chars
 +      continue;
 +    }
      if (len == 0) continue;

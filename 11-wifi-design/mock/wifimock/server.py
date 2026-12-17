@@ -83,12 +83,13 @@ class StatusHandler(BaseHTTPRequestHandler):
             return
         try:
             status = self.server.feed.status()
+            body = (json.dumps(status, separators=(",", ":"), allow_nan=False).encode()
+                    if path == "/status" else None)
         except Exception:  # never leak internals to the client; log locally
             log.exception("feed failed")
             self._send(500, "text/plain; charset=utf-8", b"internal error\n")
             return
         if path == "/status":
-            body = json.dumps(status, separators=(",", ":")).encode()
             self._send(200, "application/json", body)
         else:
             self._send(200, "text/html; charset=utf-8", render_page(status).encode())

@@ -19,7 +19,7 @@ After a glitch the operator cannot get back to AUTO with a single `A`; he has to
 Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 
 ## Side effects and trade-offs
-Noise and `A` within 1 s are still joined; the line is rejected (with 06) and a second clean `A` works. Typing slower than 1 s per character is not supported.
+Noise and `A` within 1 s are still joined; the line is rejected (with 06) and a second clean `A` works. Typing slower than 1 s per character is not supported. Terminals that send each keystroke at once (PuTTY, `screen`) can drop a line typed slowly; the Arduino Serial Monitor sends a whole line.
 
 ## Suggested bench check for Ameer
 Send a stray byte without Enter, wait 2 s, then `A`+Enter: `MODE,AUTO`.

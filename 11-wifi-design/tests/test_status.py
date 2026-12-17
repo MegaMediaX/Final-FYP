@@ -19,8 +19,8 @@ def test_normal_row_maps_fields_and_validates(validator):
     assert st["sensors"]["co2"] == 970
     assert st["sensors"]["co2warm"] is False
     assert st["control"] == {"mode": "AUTO", "fan": True, "hum": False, "cool": False,
-                             "pump": False, "fanWhy": "CO2", "temp_ctrl": 20.3,
-                             "temp_src": "airT"}
+                             "pump": False, "pump_blocked": False, "fanWhy": "CO2",
+                             "temp_ctrl": 20.3, "temp_src": "airT"}
     assert st["sample"] == {"seq": 12, "age_s": 1.0, "stale": False, "time": None}
     assert st["device"]["uptime_s"] == 60
     assert st["sensor_err"] == []
@@ -131,5 +131,79 @@ def test_empty_status_before_first_snapshot(validator):
     assert st["sample"]["stale"] is True
     assert all(v is None for v in st["sensors"].values())
     assert all(v is None for v in st["control"].values())
-    assert codes(st) == ["STALE"]
+    assert codes(st) == ["STALE", "REBOOTED"]
     assert st["sensor_err"] == []
+
+
+# --- review fixes (opus-review M3, M5): NaN -> null, REBOOTED, PUMP_BLOCKED ---------------
+NAN = float("nan")
+
+
+@pytest.mark.parametrize("key", ["t1", "t2", "tavg", "airT", "rh", "soil1", "soil2", "soil",
+                                 "co2"])
+def test_nan_sensor_becomes_json_null(key, validator):
+    st = build_status(make_row(**{key: NAN}), seq=1, age_s=0.0, uptime_s=900)
+    validator.validate(st)
+    assert st["sensors"][key] is None
+    assert key in st["sensor_err"]
+    import json
+    json.dumps(st, allow_nan=False)          # must not raise: no NaN/Infinity literal
+
+
+def test_nan_airt_falls_back_to_tavg_for_control_temp():
+    st = build_status(make_row(airT=NAN, tavg=22.0), seq=1, age_s=0.0, uptime_s=900)
+    assert st["control"]["temp_src"] == "tavg"
+    assert st["control"]["temp_ctrl"] == 22.0
+
+
+def test_infinity_is_also_null():
+    st = build_status(make_row(rh=float("inf")), seq=1, age_s=0.0, uptime_s=900)
+    assert st["sensors"]["rh"] is None
+
+
+def test_reboot_alert_when_uptime_under_ten_minutes():
+    st = build_status(make_row(), seq=1, age_s=0.0, uptime_s=599, boot_count=4,
+                      reset_reason="POWERON")
+    alert = next(a for a in st["alerts"] if a["code"] == "REBOOTED")
+    assert alert["level"] == "warn"
+    st = build_status(make_row(), seq=1, age_s=0.0, uptime_s=600, boot_count=4)
+    assert "REBOOTED" not in codes(st)
+
+
+@pytest.mark.parametrize("reason", ["BROWNOUT", "PANIC", "INT_WDT", "TASK_WDT", "WDT"])
+def test_abnormal_reset_reason_makes_reboot_an_alarm(reason):
+    st = build_status(make_row(), seq=1, age_s=0.0, uptime_s=30, boot_count=4,
+                      reset_reason=reason)
+    alert = next(a for a in st["alerts"] if a["code"] == "REBOOTED")
+    assert alert["level"] == "alarm"
+
+
+def test_boot_count_change_since_last_poll_raises_reboot_alert_after_uptime_window():
+    st = build_status(make_row(), seq=1, age_s=0.0, uptime_s=5000, boot_count=5,
+                      prev_boot_count=4)
+    assert "REBOOTED" in codes(st)
+    st = build_status(make_row(), seq=1, age_s=0.0, uptime_s=5000, boot_count=5,
+                      prev_boot_count=5)
+    assert "REBOOTED" not in codes(st)
+    st = build_status(make_row(), seq=1, age_s=0.0, uptime_s=5000, boot_count=None,
+                      prev_boot_count=4)
+    assert "REBOOTED" not in codes(st)
+
+
+def test_pump_blocked_is_a_control_field_and_an_alarm(validator):
+    st = build_status(make_row(pump_blocked=1), seq=1, age_s=0.0, uptime_s=900)
+    validator.validate(st)
+    assert st["control"]["pump_blocked"] is True
+    alert = next(a for a in st["alerts"] if a["code"] == "PUMP_BLOCKED")
+    assert alert["level"] == "alarm"
+
+
+def test_pump_blocked_defaults_to_false_for_legacy_rows():
+    st = build_status(make_row(), seq=1, age_s=0.0, uptime_s=900)
+    assert st["control"]["pump_blocked"] is False
+    assert "PUMP_BLOCKED" not in codes(st)
+
+
+def test_pump_blocked_must_be_a_flag():
+    with pytest.raises(ValueError):
+        build_status(make_row(pump_blocked=2), seq=1, age_s=0.0, uptime_s=900)

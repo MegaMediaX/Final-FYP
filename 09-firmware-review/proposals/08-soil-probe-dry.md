@@ -23,5 +23,7 @@ Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 - A real casing whose reading rises less than 3 points per pulse would also be blocked after three pulses. The two constants are Ameer's to tune against the real probe response (not known yet).
 - The block is kept in RAM only; a reset (with proposal 02: after 10 min) allows up to three more pulses.
 
+- **Open limit (not fixed here): one probe out, one in soil.** The 16 Dec sample (software.md:58) shows `soil1=11,soil2=0`. The pump rule uses the average, so with one probe at 0 % the average cannot reach 60 %, the pump keeps watering until the good probe saturates, and this block only trips after that. Then the block does not clear (it needs a reading of 60 % or more). A per-probe plausibility check (a probe at or near the in-air `SOIL_DRY_RAW`, about 4000+, treated as a fault like raw below 50) would carry the rule on the other probe alone. It is not in the diff because the in-air and dry-casing raw values have not been measured, so a safe threshold is unknown; Ameer can choose it once he has raw readings from both.
+
 ## Suggested bench check for Ameer
-With the probe in air and the board running: three pulses 10 min apart, then `WARN,pump_blocked=soil_not_rising` and no more pulses.
+**Safety first: pump submerged in water (plan.md:50, status.md:30) and its outlet into a container away from the electronics, before you run this check.** With the probe in air and the board running: three pulses 10 min apart, then `WARN,pump_blocked=soil_not_rising` and no more pulses.

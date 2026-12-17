@@ -17,7 +17,8 @@ def load(path):
 def test_examples_exist():
     names = {p.stem for p in FILES}
     assert {"01-normal-auto", "02-manual-after-h0-dht-and-ds-err", "03-co2-err-fans-on-rh",
-            "04-boot-co2-warmup", "05-stale", "06-no-snapshot-yet"} <= names
+            "04-boot-co2-warmup", "05-stale", "06-no-snapshot-yet",
+            "07-pump-blocked-after-panic"} <= names
 
 
 @pytest.mark.parametrize("path", FILES, ids=lambda p: p.stem)
@@ -61,8 +62,15 @@ def mutate(doc, dotted, value):
     ("net.mode", "ETH"),
     ("alerts", [{"code": "PUMP_NOW", "level": "warn"}]),
     ("sensor_err", ["fan"]),
+    ("control.pump_blocked", "yes"),
+    ("control.pump_blocked", KeyError),
 ])
 def test_schema_rejects_bad_payloads(dotted, value, validator):
     good = load(EXAMPLES / "01-normal-auto.json")
     with pytest.raises(Exception):
         validator.validate(mutate(good, dotted, value))
+
+
+def test_nan_literal_is_not_valid_in_examples():
+    for path in FILES:
+        json.loads(path.read_text(), parse_constant=lambda c: pytest.fail(f"{c} in {path}"))

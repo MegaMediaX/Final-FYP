@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:fyp:sensor-board:status:1",
   "title": "FYP sensor board status (GET /status), version 1",
-  "description": "Read-only snapshot of the sensor ESP32. One snapshot per 5 s serial cycle (ALL + CTRL). Field names follow the serial ALL/CTRL keys (see spec.md section 7). RECOMMENDATION for Ameer, not implemented on the board.",
+  "description": "Read-only snapshot of the sensor ESP32. One snapshot per 5 s serial cycle (ALL + CTRL). Field names follow the serial ALL/CTRL keys (see spec.md section 6). RECOMMENDATION for Ameer, not implemented on the board.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema", "source", "device", "net", "sample", "sensors", "sensor_err", "control", "alerts"],
@@ -55,7 +55,7 @@
     "sensors": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Same values as the ALL line. null = ERR (no valid reading) or no snapshot yet.",
+      "description": "Same values as the ALL line. null = ERR (no valid reading) or no snapshot yet. A missing reading is JSON null, never NaN/Infinity (not valid JSON); the board checks isnan before formatting.",
       "required": ["t1", "t2", "tavg", "airT", "rh", "soil1", "soil2", "soil", "co2", "co2warm"],
       "properties": {
         "t1": {"$ref": "#/$defs/nullableNumber", "description": "DS18B20 #1, degC, 2 decimals."},
@@ -80,13 +80,14 @@
       "type": "object",
       "additionalProperties": false,
       "description": "Same values as the CTRL line, plus the control temperature the cooler uses. null only when seq = 0.",
-      "required": ["mode", "fan", "hum", "cool", "pump", "fanWhy", "temp_ctrl", "temp_src"],
+      "required": ["mode", "fan", "hum", "cool", "pump", "pump_blocked", "fanWhy", "temp_ctrl", "temp_src"],
       "properties": {
         "mode": {"enum": ["AUTO", "MANUAL", null]},
         "fan": {"type": ["boolean", "null"]},
         "hum": {"type": ["boolean", "null"]},
         "cool": {"type": ["boolean", "null"]},
         "pump": {"type": ["boolean", "null"]},
+        "pump_blocked": {"type": ["boolean", "null"], "description": "true while the pump lockout is active (09-firmware-review proposal 08 WARN pump_blocked). false if the firmware has no lockout."},
         "fanWhy": {"enum": ["-", "CO2", "RH", "CO2+RH", null]},
         "temp_ctrl": {"$ref": "#/$defs/nullableNumber", "description": "airT, else tavg (the cooler rule), else null."},
         "temp_src": {"enum": ["airT", "tavg", null]}
@@ -100,7 +101,7 @@
         "additionalProperties": false,
         "required": ["code", "level"],
         "properties": {
-          "code": {"enum": ["STALE", "MANUAL_MODE", "SENSOR_ERR", "CO2_WARMUP", "T_HIGH", "T_LOW", "RH_HIGH", "RH_LOW", "CO2_HIGH"]},
+          "code": {"enum": ["STALE", "REBOOTED", "PUMP_BLOCKED", "MANUAL_MODE", "SENSOR_ERR", "CO2_WARMUP", "T_HIGH", "T_LOW", "RH_HIGH", "RH_LOW", "CO2_HIGH"]},
           "level": {"enum": ["info", "warn", "alarm"]}
         }
       }

@@ -24,5 +24,7 @@ Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 - After a clean power-up the chamber waits 3 min before the first cooling, even when it is hot. Acceptable for a thermally slow box; Ameer can use a shorter value for boot only if he prefers.
 - Manual forced `C1F` is still immediate (see proposal 10).
 
+- Reset-loop trade-off (silent): with this patch, resets less than 3 min apart mean the cooler never runs and resets less than 10 min apart mean the pump never waters, and nothing is printed to say so. Cooler: the Peltier is protected, but a chamber can overheat while the board keeps resetting. Pump: the casing can dry out. Both are probably the right choice, since a board that keeps resetting should not run actuators on its own, but it should be known. Optional, Ameer's call (not in any diff): print one boot line with `esp_reset_reason()` (for example `BOOT,reason=BROWNOUT`) so reset loops show up in the log, and a `WARN,cooler_hold=boot` line while the boot hold blocks a wanted start. 11-wifi-design already plans to report `reset_reason`.
+
 ## Suggested bench check for Ameer
-Power-cycle the board with air above 24 C: cooler relay stays off for 3 min after boot, then clicks on at the next tick.
+**Safety first: hot-side heatsink fan switched on and running before the cooler relay is switched on (check, or run it, before any `C1`/`C1F` or before the 3 min boot hold ends).** Power-cycle the board with air above 24 C: cooler relay stays off for 3 min after boot, then clicks on at the next tick.

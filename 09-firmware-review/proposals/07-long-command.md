@@ -19,7 +19,7 @@ A mistyped pump command can run for a different time than the operator meant. Bo
 Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 
 ## Side effects and trade-offs
-None for valid commands (longest is `P30`).
+None for valid commands (longest is `P30`). Known and accepted, already in the original: `atoi` accepts `P1X` as 1 s and `P 5` as 5 s; the 1-30 range check still holds.
 
 ## Suggested bench check for Ameer
 Send `P0000100`: expect `CMD,rejected`, no pump click.

@@ -37,6 +37,7 @@
     "hum": null,
     "cool": null,
     "pump": null,
+    "pump_blocked": null,
     "fanWhy": null,
     "temp_ctrl": null,
     "temp_src": null
@@ -45,6 +46,10 @@
     {
       "code": "STALE",
       "level": "alarm"
+    },
+    {
+      "code": "REBOOTED",
+      "level": "warn"
     }
   ]
 }

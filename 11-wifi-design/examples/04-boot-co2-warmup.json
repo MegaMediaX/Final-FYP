@@ -37,11 +37,16 @@
     "hum": false,
     "cool": true,
     "pump": false,
+    "pump_blocked": false,
     "fanWhy": "-",
     "temp_ctrl": 24.6,
     "temp_src": "airT"
   },
   "alerts": [
+    {
+      "code": "REBOOTED",
+      "level": "alarm"
+    },
     {
       "code": "CO2_WARMUP",
       "level": "info"

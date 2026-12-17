@@ -64,7 +64,7 @@ class Patches:
     trunc: bool = False  # 07 reject lines longer than 7 characters
     soil_cap: bool = False  # 08 block AUTO pump when pulses do not raise the soil value
     warm_on: bool = False  # 09 during CO2 warm-up the reading may switch the fans ON (never hold them)
-    manual_min: bool = False  # 10 manual C1/C0 respect the cooler min times; C1F/C0F force
+    manual_min: bool = False  # 10 manual C1 respects the cooler min-OFF; C0 always forces OFF; C1F forces ON (bench)
     manual_pump: bool = False  # 11 manual pulses at least 60 s apart
     wrap: bool = False  # 12 CO2 warm-up flag latched (millis() wrap)
 
@@ -327,17 +327,18 @@ class Firmware:
             self.set_hum(True, now, True)
         elif buf == b"H0":
             self.set_hum(False, now, True)
-        elif buf == b"C1" or buf == b"C0":
-            on = buf == b"C1"
-            if self.patches.manual_min:  # proposal 10: respect the min times
-                self.set_cool(on, now)
-                if self.cool_on != on:
-                    self._print("CMD,refused=cooler min time (%sF forces)" % text)
+        elif buf == b"C0":
+            self.set_cool(False, now, True)  # proposal 10: an OFF request is never refused by a timer
+        elif buf == b"C1":
+            if self.patches.manual_min:  # proposal 10: C1 respects the min-OFF time
+                self.set_cool(True, now)
+                if not self.cool_on:
+                    self._print("CMD,refused=cooler min time (C1F forces)")
                     return
             else:
-                self.set_cool(on, now, True)
-        elif self.patches.manual_min and buf in (b"C1F", b"C0F"):
-            self.set_cool(buf == b"C1F", now, True)  # bench only
+                self.set_cool(True, now, True)
+        elif self.patches.manual_min and buf == b"C1F":
+            self.set_cool(True, now, True)  # bench only
         elif buf == b"P":
             if not self.pump_on:
                 if not self._manual_pump_ok(now):

@@ -10,7 +10,7 @@ Recommendations only. Ameer owns the firmware. The .ino was never compiled, uplo
 | `model-patched/` | Copy of 08-control-sim's model with one flag per proposal (`Patches`). Tests: `tests/baseline` (original 85 tests, patches off: still pass), `tests/normal` (thresholds and sensors, run with patches off and on), `tests/patched` (risk before/after per proposal). |
 | `.venv/` | venv (`--system-site-packages`, pytest from the system). |
 
-Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (198 passed, line coverage 99.7 %, `../.venv/bin/python -I tools/linecov.py`).
+Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (200 passed, line coverage 99.7 %, `../.venv/bin/python -I tools/linecov.py`).
 
 Sources: the .ino, `08-control-sim/docs/findings.md`, `08-control-sim/docs/opus-fidelity-check.md` (extra risks X1-X6), `05-research-findings/03-code-analysis.md`, `04-remaining-work/software-scope-decision.md` (WP2).
 

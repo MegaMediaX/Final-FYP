@@ -24,5 +24,7 @@ Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 ## Side effects and trade-offs
 - Two new line types (`WARN,` and `INFO,`) appear in the serial output. A log parser must tolerate unknown line prefixes (the WP3 parser is meant to).
 
+- `WARN,unused_inputs=CO2` is printed at every boot and lasts the whole CO2 warm-up, even when proposal 09 uses the warm-up reading to start the fans. That is harmless.
+
 ## Suggested bench check for Ameer
 Unplug the CO2 sensor TX wire: after about 15 s expect one `WARN,unused_inputs=CO2` line and `co2=ERR`. Replug: `INFO,all_inputs_used`.

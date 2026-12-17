@@ -1,4 +1,4 @@
-# 09. Resets less than 3 min apart switch CO2 control off for good
+# 09. Resets less than 3 min apart switch CO2 control off for as long as the resets continue
 
 > Recommendation for Ameer, who owns this firmware. Nothing was applied to his file. The diff is written against a text copy (`automatic_control_code.baseline.ino`), is UNCOMPILED and not bench-tested. Model results show what the source text says, not what the board does.
 
@@ -12,7 +12,7 @@ Rank 5 of 12 | Severity: Medium | Diff: `proposals/09-co2-warmup-reset.diff`
 The same supply fault that causes proposals 02 and 04 also turns off CO2 ventilation, so a chamber can build up CO2 while it resets. (If the MH-Z14A keeps its 5 V across an ESP32-only reset it may already be warm; the sketch cannot tell.)
 
 ## Minimal fix
-`09-co2-warmup-reset.diff`: during warm-up a CO2 reading above 1000 ppm may switch the fans ON (never hold them on, and the 800 ppm OFF side stays AUTO/RH-driven). After warm-up nothing changes.
+`09-co2-warmup-reset.diff`: during warm-up a CO2 reading above 1000 ppm may switch the fans ON (no hysteresis during warm-up: the fans follow the 1000 ppm line only, they are not held on down to 800 ppm; the OFF side stays AUTO/RH-driven). After warm-up nothing changes.
 
 ## Proof in the Python model
 `tests/patched/test_fix09_co2_warmup.py`: `test_reset_loop_with_high_co2` (fans off before, on after), `test_low_co2_during_warmup_does_not_start_fans`, `test_warmup_reading_never_holds_the_fans_on`, `test_after_warmup_behaviour_is_the_original_one`.

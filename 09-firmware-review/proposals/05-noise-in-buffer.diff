@@ -18,7 +18,7 @@
 +    if (len > 0 && rx - lastRx > CMD_LINE_TIMEOUT_MS) { len = 0; }   // drop stale noise
 +    lastRx = rx;
 +    if (c != '\n' && c != '\r') {
-+      if (len < sizeof(buf) - 1) buf[len++] = toupper(c);
++      if (len < sizeof(buf) - 1) buf[len++] = toupper((unsigned char)c);
 +      continue;
 +    }
      if (len == 0) continue;

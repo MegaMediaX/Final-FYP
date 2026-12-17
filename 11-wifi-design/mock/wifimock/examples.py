@@ -39,6 +39,10 @@ def build_examples() -> dict:
             seq=3, age_s=0.4, uptime_s=15, boot_count=7, reset_reason="BROWNOUT"),
         # Control loop alive but no new snapshot for 42 s (sensor cycle stuck).
         "05-stale": _board(_row(), age_s=42.0, uptime_s=1243),
+        # Pump lockout active after a panic reset 6.7 min ago (proposal 08 WARN pump_blocked).
+        "07-pump-blocked-after-panic": _board(
+            _row(pump_blocked=1, soil=31, soil1=30, soil2=32),
+            seq=80, uptime_s=400, boot_count=9, reset_reason="PANIC"),
         # First seconds after boot, running its own access point.
         "06-no-snapshot-yet": empty_status(uptime_s=2, source="board", boot_count=8,
                                            net_mode="AP"),

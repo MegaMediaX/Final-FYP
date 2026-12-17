@@ -7,12 +7,13 @@ changed (the 10-data-logging parser is imported read-only, with bytecode writing
 | Path | Content |
 |---|---|
 | `spec.md` | the design: STA + AP fallback, read-only `GET /` and `GET /status`, no remote control, memory/timing impact, security, failure modes, serial -> JSON mapping, review checklist, bench tests T1-T6 for Ameer |
-| `open-questions.md` | 11 questions for Ameer |
+| `opus-review.md` | independent review (Opus, 2026-12-18) plus the "review fixes applied" table at the end |
+| `open-questions.md` | 13 questions for Ameer |
 | `status.schema.json` | JSON Schema (2020-12), id `fyp-sensor-status/1` |
-| `examples/*.json` | 6 payloads from WP1 states (normal, S1 MANUAL + ERR, S4 CO2 ERR, boot after brown-out, stale, no snapshot) |
+| `examples/*.json` | 7 payloads from WP1 states (normal, S1 MANUAL + ERR, S4 CO2 ERR, boot after brown-out, stale, no snapshot, pump lockout after PANIC) |
 | `mock/wifimock/` | stdlib-only mock: `status.py` (row -> JSON), `serialmap.py` (JSON -> ALL/CTRL), `feeds.py` (replay via fyplog, synthetic), `server.py` (HTTP, loopback only), `cli.py`, `examples.py` |
 | `tools/gen_examples.py` | regenerates `examples/` |
-| `tests/` | 99 pytest tests (schema, examples, mapping, round trip, feeds, server, CLI) |
+| `tests/` | 127 pytest tests (schema, examples, mapping, round trip, feeds, server, CLI) |
 
 ## Use (from this folder)
     PYTHONPATH=mock .venv/bin/python -m wifimock serve --replay ../10-data-logging/sample/session_demo.log --speed 10
@@ -27,6 +28,6 @@ changed (the 10-data-logging parser is imported read-only, with bytecode writing
 `07-mold-detection/03-code/.venv` site-packages for pytest-cov (read-only reuse, no downloads). The mock itself needs
 only the Python standard library; jsonschema is used by the tests only.
 
-## Status (2026-12-17)
-99 tests pass, coverage 99 %. Manual check done: served the 10-data-logging demo log, polled it, piped the lines into
+## Status (2026-12-18)
+127 tests pass, coverage 99 % (review fixes H1, H2, M1-M5 applied, see opus-review.md). On 2026-12-17: 99 tests. Manual check done: served the 10-data-logging demo log, polled it, piped the lines into
 fyplog (rows parsed, checks ran), `POST /status` gave 405. Board-side numbers in spec.md section 5 are estimates.

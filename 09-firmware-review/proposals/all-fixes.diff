@@ -95,7 +95,7 @@
    bool rhHigh   = rhValid  && (fanOn ? airHumidityPct >= RH_FAN_OFF_PCT : airHumidityPct > RH_FAN_ON_PCT);
    bool wantFan  = co2High || rhHigh;
    fanReason = co2High ? (rhHigh ? "CO2+RH" : "CO2") : (rhHigh ? "RH" : "-");
-@@ -432,34 +452,75 @@
+@@ -432,34 +452,74 @@
    else if (coolOn  && controlTemperatureC <= T_COOL_OFF_C) setCool(false, now);
  
    // ---- pump: short pulse when the casing is dry ----
@@ -143,7 +143,7 @@
 +    lastRx = rx;
 +    if (c != '\n' && c != '\r') {
 +      if ((uint8_t)c < 0x20 || (uint8_t)c > 0x7E) bad = true;   // NUL / control / non-ASCII byte
-+      if (len < sizeof(buf) - 1) buf[len++] = toupper(c); else bad = true;   // line longer than 7 chars
++      if (len < sizeof(buf) - 1) buf[len++] = toupper((unsigned char)c); else bad = true;   // line longer than 7 chars
 +      continue;
 +    }
      if (len == 0) continue;
@@ -161,10 +161,9 @@
 -    else if (!strcmp(buf, "C1")) setCool(true, now, true);
 -    else if (!strcmp(buf, "C0")) setCool(false, now, true);
 -    else if (!strcmp(buf, "P"))  { if (!pumpOn) startPump(now); }
-+    else if (!strcmp(buf, "C1")) { setCool(true, now);  if (!coolOn) { Serial.println("CMD,refused=cooler min time (C1F forces)"); continue; } }
-+    else if (!strcmp(buf, "C0")) { setCool(false, now); if (coolOn)  { Serial.println("CMD,refused=cooler min time (C0F forces)"); continue; } }
++    else if (!strcmp(buf, "C1")) { setCool(true, now);  if (!coolOn) { Serial.println("CMD,refused=cooler min time (C1F forces)"); continue; } }  // only an ON request waits out the 3 min min-OFF
 +    else if (!strcmp(buf, "C1F")) setCool(true, now, true);    // bench only: bypasses the 3 min protection
-+    else if (!strcmp(buf, "C0F")) setCool(false, now, true);
++    else if (!strcmp(buf, "C0")) setCool(false, now, true);    // OFF is never refused by a timer
 +    else if (!strcmp(buf, "P"))  { if (!pumpOn) { if (!manualPumpAllowed(now)) { Serial.println("CMD,refused=pump gap 60 s"); continue; } startPump(now); } }
      else if (!strcmp(buf, "P0")) { pumpOn = false; relayWrite(RELAY_PUMP_PIN, false); }
      else if (buf[0] == 'P' && atoi(buf + 1) >= 1 && atoi(buf + 1) <= 30) {

@@ -22,4 +22,4 @@ Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 Does not check soil moisture; that would stop wet-bench priming, which is a legitimate use.
 
 ## Suggested bench check for Ameer
-`M`, `P3`, `P3` again within a minute: second refused.
+**Safety first: pump submerged in water (plan.md:50, status.md:30) and its outlet into a container away from the electronics, before you run this check.** `M`, `P3`, `P3` again within a minute: second refused.

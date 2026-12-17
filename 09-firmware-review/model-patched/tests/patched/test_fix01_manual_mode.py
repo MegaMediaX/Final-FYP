@@ -135,7 +135,7 @@ def test_manual_c1_and_c0_still_work_with_sensors_present(mk_on):
     feed(b, "M\nC1F\n")
     b.run(300)
     assert b.pin(COOLER) == 1
-    feed(b, "C0F\n")
+    feed(b, "C0\n")
     b.run(300)
     assert b.pin(COOLER) == 0
 

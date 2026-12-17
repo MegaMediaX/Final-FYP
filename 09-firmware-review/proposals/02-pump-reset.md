@@ -24,5 +24,7 @@ Run: `cd model-patched && ../.venv/bin/python -I -m pytest -q` (all pass).
 - A reset loop with a period above 10 min still waters once per boot. Saving the last pulse time in flash (NVS) would remove that; it is Ameer's call.
 - Does not replace a float switch on a spare GPIO (pin choice is Ameer's).
 
+- Reset-loop trade-off (silent): with this patch, resets less than 10 min apart mean the pump never waters (and, with proposal 04, resets less than 3 min apart mean the cooler never runs), and nothing is printed to say so. The casing can dry out while the board keeps resetting. This is probably the right choice, since a board that keeps resetting should not water on its own, but it should be known. Optional, Ameer's call (not in any diff): print one boot line with `esp_reset_reason()` (for example `BOOT,reason=BROWNOUT`) so reset loops show up in the log, and a `WARN,cooler_hold=boot` line while the boot hold blocks a wanted start. 11-wifi-design already plans to report `reset_reason`.
+
 ## Suggested bench check for Ameer
-Reset the board (EN button) with the probe in air: no pump click for 10 min, then one pulse. Repeat the reset every few minutes: no pulse.
+**Safety first: pump submerged in water (plan.md:50, status.md:30) and its outlet into a container away from the electronics, before you run this check.** Reset the board (EN button) with the probe in air: no pump click for 10 min, then one pulse. Repeat the reset every few minutes: no pulse.

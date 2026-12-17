@@ -39,6 +39,7 @@
     "hum": false,
     "cool": false,
     "pump": false,
+    "pump_blocked": false,
     "fanWhy": "RH",
     "temp_ctrl": 22.4,
     "temp_src": "airT"

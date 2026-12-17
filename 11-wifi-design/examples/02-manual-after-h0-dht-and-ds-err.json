@@ -43,6 +43,7 @@
     "hum": false,
     "cool": true,
     "pump": false,
+    "pump_blocked": false,
     "fanWhy": "-",
     "temp_ctrl": null,
     "temp_src": null

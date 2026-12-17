@@ -96,7 +96,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         if args.cmd == "serve":
             return _serve(args)
         if args.cmd == "dump":
-            print(json.dumps(_feed(args).status(), indent=2))
+            print(json.dumps(_feed(args).status(), indent=2, allow_nan=False))
             return 0
         return _poll(args)
     except (OSError, ValueError) as exc:

@@ -2,16 +2,15 @@
 # Written against proposals/automatic_control_code.baseline.ino (a text copy). Check: patch --dry-run -p1 < this file
 --- a/automatic_control_code.ino
 +++ b/automatic_control_code.ino
-@@ -452,8 +452,10 @@
+@@ -452,8 +452,9 @@
      else if (!strcmp(buf, "F0")) setFan(false, now, true);
      else if (!strcmp(buf, "H1")) setHum(true, now, true);
      else if (!strcmp(buf, "H0")) setHum(false, now, true);
 -    else if (!strcmp(buf, "C1")) setCool(true, now, true);
 -    else if (!strcmp(buf, "C0")) setCool(false, now, true);
-+    else if (!strcmp(buf, "C1")) { setCool(true, now);  if (!coolOn) { Serial.println("CMD,refused=cooler min time (C1F forces)"); continue; } }
-+    else if (!strcmp(buf, "C0")) { setCool(false, now); if (coolOn)  { Serial.println("CMD,refused=cooler min time (C0F forces)"); continue; } }
++    else if (!strcmp(buf, "C1")) { setCool(true, now);  if (!coolOn) { Serial.println("CMD,refused=cooler min time (C1F forces)"); continue; } }  // only an ON request waits out the 3 min min-OFF
 +    else if (!strcmp(buf, "C1F")) setCool(true, now, true);    // bench only: bypasses the 3 min protection
-+    else if (!strcmp(buf, "C0F")) setCool(false, now, true);
++    else if (!strcmp(buf, "C0")) setCool(false, now, true);    // OFF is never refused by a timer
      else if (!strcmp(buf, "P"))  { if (!pumpOn) startPump(now); }
      else if (!strcmp(buf, "P0")) { pumpOn = false; relayWrite(RELAY_PUMP_PIN, false); }
      else if (buf[0] == 'P' && atoi(buf + 1) >= 1 && atoi(buf + 1) <= 30) {
