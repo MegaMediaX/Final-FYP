@@ -23,4 +23,4 @@ Strong points: freeze-and-hash, pre-registration, exact intervals, published neg
 - Pre-registration hashes match the current files.
 - v3 synthetic scenario `CAM3/nomold_A_17d` regenerated: 416 of 416 files byte-identical.
 - Firmware diffs: 13 of 13 pass `git apply --check` on a scratch copy; the baseline is byte-identical to the received .ino.
-- Photo-check dev tuning re-run (determinism check): see the note at the end of `review.md` section 4 if present.
+- Photo-check dev tuning re-run in scratch: same chosen values, identical frozen config hash (`584ccbf7...`), `tuning-dev.json` identical.
