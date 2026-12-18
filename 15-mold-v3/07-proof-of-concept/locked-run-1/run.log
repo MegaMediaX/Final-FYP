@@ -1,0 +1,44 @@
+[00:08:27] LOCKED RUN: hashes verified. Metrics are written only at the end.
+[00:08:48] D-ZEN N=20 seed=0 bank_photos=20 patches=2048 20.0s
+[00:08:53] D-ZEN N=20 seed=1 bank_photos=20 patches=2048 4.5s
+[00:08:57] D-ZEN N=20 seed=2 bank_photos=20 patches=2048 4.5s
+[00:09:02] D-ZEN N=20 seed=3 bank_photos=20 patches=2048 4.5s
+[00:09:06] D-ZEN N=20 seed=4 bank_photos=20 patches=2048 4.5s
+[00:09:15] D-ZEN N=50 seed=0 bank_photos=50 patches=5120 9.1s
+[00:09:24] D-ZEN N=50 seed=1 bank_photos=50 patches=5120 9.1s
+[00:09:33] D-ZEN N=50 seed=2 bank_photos=50 patches=5120 9.0s
+[00:09:42] D-ZEN N=50 seed=3 bank_photos=50 patches=5120 9.0s
+[00:09:51] D-ZEN N=50 seed=4 bank_photos=50 patches=5120 9.1s
+[00:14:20] D-ZEN N=all seed=0 bank_photos=410 patches=41984 268.6s
+[00:15:10] D-MEND N=20 seed=0 bank_photos=20 patches=2048 49.7s
+[00:15:14] D-MEND N=20 seed=1 bank_photos=20 patches=2048 4.0s
+[00:15:17] D-MEND N=20 seed=2 bank_photos=20 patches=2048 3.8s
+[00:15:21] D-MEND N=20 seed=3 bank_photos=20 patches=2048 3.4s
+[00:15:24] D-MEND N=20 seed=4 bank_photos=20 patches=2048 3.4s
+[00:15:32] D-MEND N=50 seed=0 bank_photos=50 patches=5120 7.7s
+[00:15:39] D-MEND N=50 seed=1 bank_photos=50 patches=5120 6.9s
+[00:15:45] D-MEND N=50 seed=2 bank_photos=50 patches=5120 6.3s
+[00:15:52] D-MEND N=50 seed=3 bank_photos=50 patches=5120 6.4s
+[00:15:58] D-MEND N=50 seed=4 bank_photos=50 patches=5120 6.2s
+[00:16:44] D-MEND N=all seed=0 bank_photos=164 patches=16793 46.1s
+[00:16:57] D-HF N=20 seed=0 bank_photos=20 patches=2048 13.3s
+[00:16:59] D-HF N=20 seed=1 bank_photos=20 patches=2048 1.9s
+[00:17:01] D-HF N=20 seed=2 bank_photos=20 patches=2048 1.5s
+[00:17:02] D-HF N=20 seed=3 bank_photos=20 patches=2048 1.1s
+[00:17:03] D-HF N=20 seed=4 bank_photos=20 patches=2048 1.0s
+[00:17:03] D-HF N=50: SKIPPED, only 37 healthy TRAIN photos
+[00:17:05] D-HF N=all seed=0 bank_photos=37 patches=3788 2.5s
+[00:17:07] D-M18K N=20 seed=0 bank_photos=20 patches=2048 2.2s
+[00:17:08] D-M18K N=20 seed=1 bank_photos=20 patches=2048 0.9s
+[00:17:09] D-M18K N=20 seed=2 bank_photos=20 patches=2048 1.0s
+[00:17:10] D-M18K N=20 seed=3 bank_photos=20 patches=2048 1.0s
+[00:17:11] D-M18K N=20 seed=4 bank_photos=20 patches=2048 0.9s
+[00:17:15] D-M18K N=50 seed=0 bank_photos=50 patches=5120 4.2s
+[00:17:20] D-M18K N=50 seed=1 bank_photos=50 patches=5120 4.2s
+[00:17:24] D-M18K N=50 seed=2 bank_photos=50 patches=5120 4.1s
+[00:17:28] D-M18K N=50 seed=3 bank_photos=50 patches=5120 4.1s
+[00:17:32] D-M18K N=50 seed=4 bank_photos=50 patches=5120 4.1s
+[00:17:41] D-M18K N=all seed=0 bank_photos=75 patches=7680 8.9s
+[00:17:46] control D-ZEN bank -> D-MEND done
+[00:17:56] control D-MEND bank -> D-ZEN done
+[00:17:56] done in 569s; wrote result.json, per-photo.csv, run.log
