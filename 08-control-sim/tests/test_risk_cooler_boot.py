@@ -13,6 +13,8 @@ def hot(dt=10):
 
 
 def test_cooler_starts_about_one_to_two_seconds_after_boot():
+    """Docstring only (review fix L5): the checked figure is about 2 s of millis() (first tick that sees a
+    valid DS18B20 value); the assert window 1.0-2.5 s is deliberately loose. The name is kept so test ids stay stable."""
     b = hot()
     b.run(3000)
     rises = b.rising_edges(COOLER)

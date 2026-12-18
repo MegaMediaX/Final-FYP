@@ -1,0 +1,560 @@
+{
+ "bootstrap_reps": 20000,
+ "m18k_held_out_per_block": {
+  "block_1": {
+   "cannot_judge": 0,
+   "first_file": "DSCF0259.JPG",
+   "last_file": "DSCF0457.JPG",
+   "max_flagged_frac": 0.0,
+   "n": 15,
+   "suspect": 0
+  },
+  "block_3": {
+   "cannot_judge": 0,
+   "first_file": "DSCF0683.JPG",
+   "last_file": "DSCF0881.JPG",
+   "max_flagged_frac": 0.0,
+   "n": 15,
+   "suspect": 0
+  },
+  "block_5": {
+   "cannot_judge": 0,
+   "first_file": "DSCF1107.JPG",
+   "last_file": "DSCF1305.JPG",
+   "max_flagged_frac": 0.0,
+   "n": 15,
+   "suspect": 0
+  },
+  "block_7": {
+   "cannot_judge": 0,
+   "first_file": "DSCF1531.JPG",
+   "last_file": "DSCF1729.JPG",
+   "max_flagged_frac": 0.0,
+   "n": 15,
+   "suspect": 0
+  },
+  "block_9": {
+   "cannot_judge": 0,
+   "first_file": "DSCF1955.JPG",
+   "last_file": "DSCF2153.JPG",
+   "max_flagged_frac": 0.0,
+   "n": 15,
+   "suspect": 0
+  }
+ },
+ "m18k_held_out_photo_level": {
+  "block_level_ci95_exact_0_of_5": [
+   0.0,
+   0.5218
+  ],
+  "blocks": 5,
+  "ci95_exact_photo_level": [
+   0.0,
+   0.048
+  ],
+  "n": 75,
+  "note": "5 time-lapse blocks of one farm; effective n is closer to blocks (or beds, unknown) than photos",
+  "suspect": 0
+ },
+ "note": "held-out scenes were seen during rule design (H1); AI labels (H3); numbers are descriptive, not validation",
+ "per_scene_dev": {
+  "hf_mold_green/G002": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 2,
+   "suspect": 0
+  },
+  "hf_mold_green/G005": {
+   "cannot_judge": 13,
+   "mean_flagged_frac": 0.00624,
+   "n": 34,
+   "suspect": 4
+  },
+  "hf_mold_green/G010": {
+   "cannot_judge": 7,
+   "mean_flagged_frac": 0.0019,
+   "n": 27,
+   "suspect": 0
+  },
+  "hf_mold_green/G011": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.00018,
+   "n": 17,
+   "suspect": 0
+  },
+  "hf_mold_green/G012": {
+   "cannot_judge": 1,
+   "mean_flagged_frac": 0.00236,
+   "n": 2,
+   "suspect": 0
+  },
+  "hf_mold_green/G014": {
+   "cannot_judge": 1,
+   "mean_flagged_frac": 0.00871,
+   "n": 1,
+   "suspect": 0
+  },
+  "hf_mold_green/G020": {
+   "cannot_judge": 1,
+   "mean_flagged_frac": 0.00361,
+   "n": 3,
+   "suspect": 0
+  },
+  "hf_no_mold/G005": {
+   "cannot_judge": 2,
+   "mean_flagged_frac": 0.00212,
+   "n": 10,
+   "suspect": 0
+  },
+  "hf_no_mold/G008": {
+   "cannot_judge": 2,
+   "mean_flagged_frac": 0.00153,
+   "n": 8,
+   "suspect": 0
+  },
+  "hf_no_mold/G011": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 2,
+   "suspect": 0
+  },
+  "hf_no_mold/G014": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.00589,
+   "n": 3,
+   "suspect": 1
+  },
+  "hf_no_mold/G015": {
+   "cannot_judge": 2,
+   "mean_flagged_frac": 0.01059,
+   "n": 10,
+   "suspect": 3
+  },
+  "hf_no_mold/G017": {
+   "cannot_judge": 3,
+   "mean_flagged_frac": 0.00643,
+   "n": 4,
+   "suspect": 0
+  },
+  "hf_no_mold/G021": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.01925,
+   "n": 3,
+   "suspect": 1
+  }
+ },
+ "per_scene_held_out": {
+  "hf_mold_dark/G024": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.06295,
+   "n": 1,
+   "suspect": 1
+  },
+  "hf_mold_dark/G025": {
+   "cannot_judge": 6,
+   "mean_flagged_frac": 0.0074,
+   "n": 16,
+   "suspect": 3
+  },
+  "hf_mold_green/G003": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 5,
+   "suspect": 0
+  },
+  "hf_mold_green/G004": {
+   "cannot_judge": 1,
+   "mean_flagged_frac": 0.00235,
+   "n": 4,
+   "suspect": 0
+  },
+  "hf_mold_green/G007": {
+   "cannot_judge": 5,
+   "mean_flagged_frac": 0.00367,
+   "n": 22,
+   "suspect": 2
+  },
+  "hf_mold_green/G009": {
+   "cannot_judge": 5,
+   "mean_flagged_frac": 0.00447,
+   "n": 11,
+   "suspect": 0
+  },
+  "hf_mold_green/G013": {
+   "cannot_judge": 4,
+   "mean_flagged_frac": 0.00203,
+   "n": 14,
+   "suspect": 0
+  },
+  "hf_mold_green/G019": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 1,
+   "suspect": 0
+  },
+  "hf_no_mold/G001": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 2,
+   "suspect": 0
+  },
+  "hf_no_mold/G006": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 4,
+   "suspect": 0
+  },
+  "hf_no_mold/G007": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 5,
+   "suspect": 0
+  },
+  "hf_no_mold/G016": {
+   "cannot_judge": 1,
+   "mean_flagged_frac": 0.00101,
+   "n": 8,
+   "suspect": 0
+  },
+  "hf_no_mold/G018": {
+   "cannot_judge": 1,
+   "mean_flagged_frac": 0.01112,
+   "n": 2,
+   "suspect": 1
+  },
+  "hf_no_mold/G022": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0284,
+   "n": 2,
+   "suspect": 2
+  },
+  "hf_no_mold/G023": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 3,
+   "suspect": 0
+  },
+  "hf_no_mold/G024": {
+   "cannot_judge": 1,
+   "mean_flagged_frac": 0.00524,
+   "n": 5,
+   "suspect": 1
+  },
+  "hf_no_mold/G026": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 4,
+   "suspect": 0
+  },
+  "hf_no_mold/G027": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 3,
+   "suspect": 0
+  },
+  "hf_no_mold/G028": {
+   "cannot_judge": 0,
+   "mean_flagged_frac": 0.0,
+   "n": 2,
+   "suspect": 0
+  }
+ },
+ "roc_auc_flagged_frac": {
+  "mold_green_vs_hf_no_mold": {
+   "auc_photo_level": 0.5768,
+   "auc_scene_cluster_bootstrap_95": [
+    0.4406,
+    0.6694
+   ],
+   "auc_scene_mean_score": 0.5909,
+   "n_neg_scenes": 11,
+   "n_pos_scenes": 6,
+   "roc_points_thr_tpr_fpr": [
+    [
+     0.0,
+     0.3684,
+     0.175
+    ],
+    [
+     0.0030293367346938774,
+     0.3509,
+     0.175
+    ],
+    [
+     0.0031321854096989965,
+     0.3158,
+     0.175
+    ],
+    [
+     0.0038865546218487396,
+     0.2807,
+     0.175
+    ],
+    [
+     0.004674234807864165,
+     0.2456,
+     0.175
+    ],
+    [
+     0.0060222725358045496,
+     0.2281,
+     0.15
+    ],
+    [
+     0.0066819158976510066,
+     0.193,
+     0.15
+    ],
+    [
+     0.007925052966101695,
+     0.1579,
+     0.15
+    ],
+    [
+     0.008108927065767284,
+     0.1404,
+     0.125
+    ],
+    [
+     0.009154240693739425,
+     0.1053,
+     0.125
+    ],
+    [
+     0.009954531118587047,
+     0.0702,
+     0.125
+    ],
+    [
+     0.011744900627615063,
+     0.0526,
+     0.1
+    ],
+    [
+     0.015250997340425532,
+     0.0351,
+     0.075
+    ],
+    [
+     0.016224701132550336,
+     0.0175,
+     0.05
+    ],
+    [
+     0.024276204564666105,
+     0.0,
+     0.025
+    ]
+   ]
+  },
+  "mold_pooled_vs_hf_no_mold": {
+   "auc_photo_level": 0.5981,
+   "auc_scene_cluster_bootstrap_95": [
+    0.4772,
+    0.6925
+   ],
+   "auc_scene_mean_score": 0.6705,
+   "n_neg_scenes": 11,
+   "n_pos_scenes": 8,
+   "roc_points_thr_tpr_fpr": [
+    [
+     0.0,
+     0.4028,
+     0.175
+    ],
+    [
+     0.003096578891708968,
+     0.375,
+     0.175
+    ],
+    [
+     0.0038865546218487396,
+     0.3333,
+     0.175
+    ],
+    [
+     0.005429082401032702,
+     0.2917,
+     0.175
+    ],
+    [
+     0.0065983952702702705,
+     0.2639,
+     0.15
+    ],
+    [
+     0.007219624596340151,
+     0.2222,
+     0.15
+    ],
+    [
+     0.00797801906779661,
+     0.1806,
+     0.15
+    ],
+    [
+     0.009154240693739425,
+     0.1528,
+     0.125
+    ],
+    [
+     0.010940972222222222,
+     0.125,
+     0.1
+    ],
+    [
+     0.013522392767031119,
+     0.0833,
+     0.1
+    ],
+    [
+     0.016224701132550336,
+     0.0694,
+     0.05
+    ],
+    [
+     0.02298210816062176,
+     0.0278,
+     0.05
+    ],
+    [
+     0.032527620623398805,
+     0.0139,
+     0.0
+    ]
+   ]
+  },
+  "mold_pooled_vs_m18k_healthy_DOMAIN_CONFOUNDED": {
+   "auc_photo_level": 0.7014,
+   "note": "different camera/species/lighting; do not read as discrimination"
+  },
+  "pooled_dev_plus_held_mold_vs_no_mold_DEV_CONTAMINATED": {
+   "auc_photo_level": 0.5409,
+   "auc_scene_cluster_bootstrap_95": [
+    0.4447,
+    0.629
+   ],
+   "note": "dev scenes chose the config, so this is optimistic by construction"
+  }
+ },
+ "scene_cluster_bootstrap_held_out": {
+  "hf_mold_green_pooled_rate_95": [
+   0.0,
+   0.0732
+  ],
+  "hf_mold_pooled_pooled_rate_95": [
+   0.013,
+   0.1558
+  ],
+  "hf_no_mold_pooled_rate_95": [
+   0.0,
+   0.25
+  ],
+  "prob_diff_le_0": 0.601,
+  "prob_green_diff_le_0": 0.8847,
+  "rate_diff_green_minus_no_mold_95": [
+   -0.2302,
+   0.0359
+  ],
+  "rate_diff_mold_minus_no_mold_95": [
+   -0.1873,
+   0.1011
+  ]
+ },
+ "scene_level_held_out": {
+  "dark_mold": {
+   "any_hit_ci95_exact": [
+    0.1581,
+    1.0
+   ],
+   "any_hit_rate": 1.0,
+   "mean_scene_suspect_rate": 0.5938,
+   "scenes": 2,
+   "scenes_with_any_suspect": 2
+  },
+  "fisher_scene_any_hit_mold_vs_no_mold": {
+   "mold": "3/8",
+   "no_mold": "3/11",
+   "p_one_sided_mold_higher": 0.5062,
+   "p_two_sided": 1.0
+  },
+  "green_mold": {
+   "any_hit_ci95_exact": [
+    0.0042,
+    0.6412
+   ],
+   "any_hit_rate": 0.1667,
+   "mean_scene_suspect_rate": 0.0152,
+   "scenes": 6,
+   "scenes_with_any_suspect": 1
+  },
+  "mold_pooled": {
+   "any_hit_ci95_exact": [
+    0.0852,
+    0.7551
+   ],
+   "any_hit_rate": 0.375,
+   "mean_scene_suspect_rate": 0.1598,
+   "scenes": 8,
+   "scenes_with_any_suspect": 3
+  },
+  "no_mold": {
+   "any_hit_ci95_exact": [
+    0.0602,
+    0.6097
+   ],
+   "any_hit_rate": 0.2727,
+   "mean_scene_suspect_rate": 0.1545,
+   "scenes": 11,
+   "scenes_with_any_suspect": 3
+  }
+ },
+ "seed": 20261218,
+ "within_hf_photo_level_held_out": {
+  "fisher_green_vs_no_mold": {
+   "p_one_sided_mold_higher": 0.9582,
+   "p_two_sided": 0.2262
+  },
+  "fisher_pooled_mold_vs_no_mold": {
+   "note": "photo-level test, ignores clustering, so p is too small; read with the cluster bootstrap",
+   "p_one_sided_mold_higher": 0.7582,
+   "p_two_sided": 0.7388
+  },
+  "hf_mold_dark": {
+   "ci95_exact_photo_level": [
+    0.0681,
+    0.499
+   ],
+   "n": 17,
+   "rate": 0.2353,
+   "suspect": 4
+  },
+  "hf_mold_green": {
+   "ci95_exact_photo_level": [
+    0.0043,
+    0.1211
+   ],
+   "n": 57,
+   "rate": 0.0351,
+   "suspect": 2
+  },
+  "hf_mold_pooled": {
+   "ci95_exact_photo_level": [
+    0.0303,
+    0.1682
+   ],
+   "n": 74,
+   "rate": 0.0811,
+   "suspect": 6
+  },
+  "hf_no_mold": {
+   "ci95_exact_photo_level": [
+    0.0279,
+    0.2366
+   ],
+   "n": 40,
+   "rate": 0.1,
+   "suspect": 4
+  }
+ }
+}

@@ -2,6 +2,8 @@
 
 Draft of 18 Dec 2026. Plain language. Every number is copied from a project file, and the file is named in square brackets right after it. Files live under `07-mold-detection/` in these folders: `00-requirements`, `02-design`, `04-tests-and-results`, `05-reports`, `06-integration`.
 
+**Status of the mold detector (review fixes C3, H4):** designed and verified on synthetic data; not validated; fails to discriminate on public real photos. On held-out HF scenes the single-photo check flags no-mold photos at least as often as mold photos (SUSPECT 4/40 no-mold vs 2/57 green and 6/74 pooled mold; scene-level any-hit 3/11 vs 3/8; AUC about 0.6 with an interval containing 0.5) [photo-check-report.md; 14-review-fixes/analysis/scene-analysis.md]. The time-series detector has never seen a real time-lapse. The synthetic camera-week rates in section 7.2 are properties of a self-generated world and must not be quoted as real false-alarm or detection rates. The HF held-out scenes were seen during rule design, and the photo-check pre-registration was not git-timestamped before scoring (photo-check-report.md, Declarations).
+
 Two rules for reading this chapter:
 
 - Everything measured here comes from **synthetic (computer-made) images** or from **photos labelled by an AI**. No real mushroom-chamber time-lapse exists. So nothing below is a real-world accuracy figure.
@@ -173,7 +175,7 @@ No tuned value changed. The new keys `mushroom.soft_rim_mm` and `mushroom.persis
 - Of the 148 re-checked images, 19 changed to mold (3 "no" and 16 "unsure") [labels-clean-summary.md, "Change from original AI labels"].
 - 7 images are in conflict and were excluded from scoring [labels-clean-summary.md, Conflicts].
 
-The Mendeley data set has not been added. The zip is still to be dropped in by Marven [INDEX.md, folder table].
+The Mendeley data set has not been added in usable form: a partial download (about 207 MB) exists but fails the integrity test, so it is unusable until Marven provides a valid zip [DOWNLOADS.md, Mendeley row]. It is reserved as an untouched test set [14-review-fixes/untouched-test-protocol.md].
 
 ### 5.2 Synthetic sets
 
@@ -186,7 +188,7 @@ All synthetic sets are produced by `03-code/synth`. They check the logic of the 
 | **v2b** | Adds the reference card, casing and pinning events, and mushroom pins growing during mold runs. 16 scenario folders per camera, 6,432 frames over both cameras (3,216 per camera), seeds 101 (CAM1) and 202 (CAM2). Includes card faults: dirty, shadowed, removed | The tune and test sets for the frozen config | [synthetic-v2b-README.md] |
 | **v3** | A fresh stream, CAM3 to CAM5, 69 scenarios, never seen when the parameters were fixed. Includes three independent no-mold beds, cobweb during the cropping phase (soft and sharp edges), white negative controls, daily-watering variants | The pre-registered test of v2.1, later re-scored for v2.2 | [synthetic-v3-README.md] |
 
-The v3 frame count is "about 24,000" in the README [synthetic-v3-README.md, Streams] and "25,000" in the evaluation [synthetic-v3-evaluation.md, header].
+The v3 set has 25,272 frames (sum of `n_frames` over the 69 scenarios in `manifest.csv`; the README's earlier "about 24,000" was wrong and has been corrected) [synthetic-v3-README.md; synthetic-v3-evaluation.md, header].
 
 Known weaknesses of the synthetic data:
 
@@ -200,6 +202,8 @@ Known weaknesses of the synthetic data:
 ## 6. Evaluation protocol
 
 ### 6.1 Tune on CAM1, freeze, test once
+
+> Deviation from the design rule (review M11, noted 2026-12-18): design-v2 said synthetic data must not be used to tune the five values; the tuning below was done on synthetic data at the requester's explicit instruction [tuning-log-abandoned.md; tuning-log.md]. The chosen `s_min` 0.08 beat its neighbours by one event, and four settings tied. Treat the tuned values as one defensible choice among several, not as an optimum; reverting to the design defaults is the alternative.
 
 The design's plan, followed for v2b [design-v2.md, 8.4; tuning-log.md]:
 
@@ -239,9 +243,39 @@ A really independent claim would need a fresh stream, scored once, pre-registere
 
 ## 7. Results
 
-All results below are on synthetic data unless the heading says "real photos". Exact 95 % confidence intervals are in square brackets.
+Real-image results come first (7.1); synthetic results (7.2) only verify the logic of the code. Exact 95 % confidence intervals are in square brackets.
 
-### 7.1 False alarms
+### 7.1 Real photos (reported first): HF check and photo check, with no demonstrated discrimination
+
+The v2 green rule was run on the HF photos with default settings. Nothing was tuned on them. Single photos only: no reference card, no casing reference and no time series, so the newness test and the state machine are not exercised [hf-check-v2.md, "What was run"]. An image counts as "fired" when a connected set of active sub-cells reaches area 600 mm². The ground scale used for that area is a guess (a(s) = 289 mm²) [hf-check-v2.md, "What was run"].
+
+One photo per scene (independent), with AI labels:
+
+| Final label | n | Fired | Rate | Exact 95 % CI | Source |
+|---|---|---|---|---|---|
+| green (mold) | 11 | 10 | 0.91 | 0.59 to 1.00 | [hf-check-v2.md] |
+| none (no mold) | 16 | 9 | 0.56 | 0.30 to 0.80 | [hf-check-v2.md] |
+
+All labelled photos including duplicates (not independent, intervals too narrow): green 127 of 143 (0.89), no-mold 51 of 80 (0.64) [hf-check-v2.md].
+
+What this means:
+
+- **Sensitivity looks fine.** 10 of 11 green photos fired.
+- **Specificity is weak.** 9 of 16 no-mold photos also fired, so a single-photo green test cannot separate mold from no mold here [hf-check-v2.md, "Reading the result"]. Photos that fired include healthy mushrooms and clean white mycelium [hf-check-v2.md].
+- The detector does not alarm on colour alone. It also needs the casing-newness test (a sub-cell already green at casing never counts), which single photos cannot supply [hf-check-v2.md, "Reading the result"].
+- Sensitivity to the settings: at `s_min` 0.15 only 5 of 11 green fired, and at `s_min` 0.08 12 of 16 no-mold fired [hf-check-v2.md, Sensitivity].
+- Few independent photos, so the intervals are wide. No claim beyond these rates is supported [hf-check-v2.md].
+
+Earlier colour work on the same set found that raw colour thresholds are fragile to white balance: a plus or minus 10 % red/blue shift changed flagged counts by 2 to 4 times, while gray-world normalisation first brought the change under 2 % [hf-colour-profile.md, section 5]. The colour profile also found the real mold is dull grey-green to blue-teal, often a few percent of a cell [hf-colour-profile.md, section 2].
+
+**Photo-check mode (frozen config, held-out, scored once)** [photo-check-report.md]. On the held-out HF scenes the SUSPECT rate was 4/40 (10.0 %) on no-mold photos, 2/57 (3.5 %) on green-mold photos and 6/74 (8.1 %) pooled over mold photos. At scene level 1/6 green-mold scenes and 3/8 mold scenes had any SUSPECT, against 3/11 no-mold scenes (Fisher p = 1.0). AUC of the flagged-area score, mold vs no-mold, was 0.60 (scene-cluster bootstrap 95 % interval 0.48 to 0.69), so discrimination is not demonstrated. M18K (healthy, a different camera and species): 0/75 SUSPECT, but flagged area was exactly zero in every photo and the 75 photos are 5 time-lapse blocks of one farm (block-level upper bound 52 %). These are rates against AI labels, on scenes seen during rule design, in a mixed-domain design. They are a negative result.
+
+
+### 7.2 Verification on synthetic data (not validation)
+
+All numbers in 7.2 are from the project's own generator, scored with the project's own detector. They show the logic runs and the state machine behaves. They are not real detection, false-alarm or delay rates.
+
+#### 7.2.1 False alarms
 
 | Test | Result | Source |
 |---|---|---|
@@ -256,7 +290,7 @@ For comparison, v1 gave 3.7 false alarms per week on the same kind of run (upper
 
 These bounds apply to the synthetic chamber model. The three beds share one noise model, so independence is in seeds only [synthetic-v3-README.md, "Honest limits"]. Even a perfect real run would only support "at most about 1 false alarm per week per camera" [design-v2.md, 8.4].
 
-### 7.2 Green and teal detection and delay
+#### 7.2.2 Green and teal detection and delay
 
 | Test | Detected | Delay from true area 600 mm² | Source |
 |---|---|---|---|
@@ -274,7 +308,7 @@ Two cautions:
 - The v2b delay is set by the confirmation windows and watering pauses, not by growth speed [synthetic-v2-evaluation.md, section 4].
 - The shorter v3 delay comes from several v2.1 changes at once, and which change gave which gain was not measured [synthetic-v3-evaluation.md, section 5].
 
-### 7.3 Cobweb
+#### 7.2.3 Cobweb
 
 **v2b (alarm-based, before the WATCH-only policy).** Cobweb events detected: CAM1 1/4 [0.01, 0.81]; CAM2 0/4 [0.00, 0.60] [synthetic-v2-evaluation.md, section 1]. The single CAM1 detection had a delay of 95 h and disappeared when the casing event was not logged [synthetic-v2-evaluation.md, sections 3 and 9].
 
@@ -298,7 +332,7 @@ Caveats:
 - Six v2.1 runs crashed before the end, so some misses are partial runs [synthetic-v3-evaluation.md, section 2]. v2.2 fixed the crash (0 of 69) [synthetic-v3-evaluation-v2.2.md, C0].
 - The halo shape (5 to 15 mm rim) is a design choice. Real cobweb appearance is unknown [synthetic-v3-README.md, "Honest limits"].
 
-### 7.4 Card faults
+#### 7.2.4 Card faults
 
 | Run | Result | Source |
 |---|---|---|
@@ -310,7 +344,7 @@ Caveats:
 
 The intended behaviour is to stop judging and say so, not to raise a false alarm. The cost is that no new alarm can form while the card is bad [synthetic-v2-evaluation.md, section 6].
 
-### 7.5 Mushrooms
+#### 7.2.5 Mushrooms
 
 | Test | Result | Source |
 |---|---|---|
@@ -323,7 +357,7 @@ Since white never alarms under the WATCH-only policy, the "0 wrongly alarmed" ch
 
 A round cobweb patch was labelled PROBABLE_MUSHROOM for 3 h in one v2b run [synthetic-v2-evaluation.md, section 7]. On soft cobweb in v3 it happened in 13 of 28 soft runs (69 cell-frames) under v2.1 and in 0 under v2.2, by the C6b definition. 32 other PROBABLE_MUSHROOM cell-frames remain in 4 cobweb runs and were not examined [synthetic-v3-evaluation-v2.2.md, sections 1 and 3].
 
-### 7.6 Paused and degraded share
+#### 7.2.6 Paused and degraded share
 
 The detector pauses analysis during and after watering, because a wet bed darkens. This costs a large share of frames.
 
@@ -338,7 +372,7 @@ The detector pauses analysis during and after watering, because a wet bed darken
 
 So roughly 40 % of frames in the healthy watered runs are paused. The v2.2 improvement in DEGRADED is largely a **relabelling**. The number of frames the system cannot analyse did not fall (1,279 paused frames before and after) [synthetic-v3-evaluation-v2.2.md, section 3; v2-bugs-v3.md, section 8]. Whether growth-rate alarms can still fire in those stretches was not tested [v2-bugs-v3.md, section 8]. The pause share is a property of the generator's watering timeline, not shown for real watering [synthetic-v3-evaluation.md, section 5].
 
-### 7.7 Pre-registered v3 criteria, v2.1 against v2.2
+#### 7.2.7 Pre-registered v3 criteria, v2.1 against v2.2
 
 | ID | Criterion | v2.1 | v2.2 | Source |
 |---|---|---|---|---|
@@ -353,29 +387,6 @@ So roughly 40 % of frames in the healthy watered runs are paused. The v2.2 impro
 
 Read together with section 6.3: the v2.2 passes are a regression check, not validation.
 
-### 7.8 Real photos: the HF check, with its weak specificity
-
-The v2 green rule was run on the HF photos with default settings. Nothing was tuned on them. Single photos only: no reference card, no casing reference and no time series, so the newness test and the state machine are not exercised [hf-check-v2.md, "What was run"]. An image counts as "fired" when a connected set of active sub-cells reaches area 600 mm². The ground scale used for that area is a guess (a(s) = 289 mm²) [hf-check-v2.md, "What was run"].
-
-One photo per scene (independent), with AI labels:
-
-| Final label | n | Fired | Rate | Exact 95 % CI | Source |
-|---|---|---|---|---|---|
-| green (mold) | 11 | 10 | 0.91 | 0.59 to 1.00 | [hf-check-v2.md] |
-| none (no mold) | 16 | 9 | 0.56 | 0.30 to 0.80 | [hf-check-v2.md] |
-
-All labelled photos including duplicates (not independent, intervals too narrow): green 127 of 143 (0.89), no-mold 51 of 80 (0.64) [hf-check-v2.md].
-
-What this means:
-
-- **Sensitivity looks fine.** 10 of 11 green photos fired.
-- **Specificity is weak.** 9 of 16 no-mold photos also fired, so a single-photo green test cannot separate mold from no mold here [hf-check-v2.md, "Reading the result"]. Photos that fired include healthy mushrooms and clean white mycelium [hf-check-v2.md].
-- The detector does not alarm on colour alone. It also needs the casing-newness test (a sub-cell already green at casing never counts), which single photos cannot supply [hf-check-v2.md, "Reading the result"].
-- Sensitivity to the settings: at `s_min` 0.15 only 5 of 11 green fired, and at `s_min` 0.08 12 of 16 no-mold fired [hf-check-v2.md, Sensitivity].
-- Few independent photos, so the intervals are wide. No claim beyond these rates is supported [hf-check-v2.md].
-
-Earlier colour work on the same set found that raw colour thresholds are fragile to white balance: a plus or minus 10 % red/blue shift changed flagged counts by 2 to 4 times, while gray-world normalisation first brought the change under 2 % [hf-colour-profile.md, section 5]. The colour profile also found the real mold is dull grey-green to blue-teal, often a few percent of a cell [hf-colour-profile.md, section 2].
-
 ---
 
 ## 8. Honest limits
@@ -386,7 +397,7 @@ Earlier colour work on the same set found that raw colour thresholds are fragile
 4. **Cobweb is not alarm-detectable by colour at this resolution.** The white rule detects "neutral local whitening that grows faster than the bed". It cannot separate cobweb from early Trichoderma, mycelium breakthrough or pins [design-v2.md, section 9, item 2; diagnosis-cobweb-suppression.md, section 1]. White regions are therefore WATCH only, and only 27 of 32 synthetic cobweb runs gave even a WATCH. Cobweb on a fully white bed may be invisible to any RGB method at this resolution [design-v2.md, 8.5]. The diagnosis assumes about 1 mm per pixel, which holds only for the wide lens, and that lens is not yet sourced [diagnosis-cobweb-suppression.md, section 1; requirements.md, 2.1].
 5. **About 40 % of frames are paused in watered runs** (39.8 % on healthy runs, up to 53.2 % on one daily-watering run) [synthetic-v3-evaluation-v2.2.md, sections 2 and 3]. The detector cannot raise a new alarm in some of those stretches, and the white rule is blind for about 30 h after casing or a re-anchor [design-v2.md, 2.3].
 6. **The HF labels are AI-made.** No human verified them. The rates measure agreement with those labels, not with the truth [hf-check-v2.md, header]. The 291 photos are only 28 scenes [labels-clean-summary.md].
-7. **The HF check has weak specificity** (9 of 16 no-mold photos fired) and used a guessed ground scale (section 7.8).
+7. **The HF check has weak specificity** (9 of 16 no-mold photos fired) and used a guessed ground scale (section 7.1).
 8. **The JPEG mapping is assumed.** The camera setting 12 is treated as libjpeg quality 80 with 4:2:2 chroma. No real CAM1 JPEG header has been read [synthetic-v2-README.md]. If the real tables are much coarser, the tests must be re-run [synthetic-v2-README.md].
 9. **The camera firmware was never run on hardware in this work.** The firmware and the laptop capture scripts are marked untested with the current firmware [requirements.md, 2.1]. The frame reader was built against the controller sketch as read, never run on hardware [06-integration/INDEX.md, "Assumptions to confirm"]. Auto white balance and exposure are still on [requirements.md, 2.2].
 10. **Other known limits.** Mold under the casing is invisible. Black mold is not detected by the green rule. Detection is slow by alarm standards [design-v2.md, section 9, items 4, 9 and 10]. The output is advisory only, since no laptop-to-controller link exists [design-v2.md, section 9, item 11]. The camera protocol has three incompatible versions in the sources [requirements.md, 2.5].

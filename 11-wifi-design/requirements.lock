@@ -1,0 +1,15 @@
+# Pinned 2026-12-18 from the installed venv (review M5). Python 3.14.4. Not installed from the internet; read with importlib.metadata.
+# Mock needs jsonschema (system) and pytest, pytest-cov (via .pth to the 03-code venv).
+jsonschema==4.19.2
+attrs==25.4.0
+referencing==0.36.2
+rpds-py==0.27.1
+jsonschema-specifications==2023.12.1
+typing_extensions==4.15.0
+pytest==9.2.0
+pytest-cov==7.1.0
+coverage==7.18.0
+pluggy==1.7.0
+iniconfig==2.3.1
+Pygments==2.21.0
+packaging==26.4

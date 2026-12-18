@@ -10,7 +10,7 @@ Verdict table
 | R1 | Any line that is not exactly `A` enters MANUAL (incl. `H0`, noise) | CONFIRMED | `tests/test_risk_manual_mode.py` |
 | R2 | Pump pulses at the first soil read after every reset | CONFIRMED | `tests/test_risk_pump_reset.py` |
 | R3 | ERR cutoff only when both redundant sensors fail | CONFIRMED (header claim on line 30 is too broad) | `tests/test_risk_err_cutoff.py` |
-| R4 | Cooler starts about 1 s after boot | CONFIRMED in substance. The model gives 2.0 s after power-on, 1.5 s after `setup()` finishes its `delay(500)`; the min-OFF timer is skipped either way | `tests/test_risk_cooler_boot.py` |
+| R4 | Cooler starts about 2 s after boot (millis()) | CONFIRMED. The model gives 2.0 s of millis() (not "after power-on": boot/bootloader time is not counted), 1.5 s after `setup()` finishes its `delay(500)`; the min-OFF timer is skipped either way. The original headline "about 1 s" was wrong (see opus-fidelity-check.md, R4) | `tests/test_risk_cooler_boot.py` |
 
 Not confirmed: none of the four. One nuance in R4 (exact time, see below).
 
@@ -57,12 +57,12 @@ Plain-language impact
 - The part to watch: if only the CO2 sensor fails while CO2 is high, the fans run on humidity alone and stop as soon as the humidity is normal. The CO2 can stay high and nobody sees an alarm except `co2=ERR` in the summary line. The same silent fallback applies when the DHT22 drives both humidity and the primary temperature.
 - In MANUAL none of these cutoffs apply (R1).
 
-## R4. Cooler starts about 1 s after boot
+## R4. Cooler starts about 2 s (of millis()) after boot
 
 Evidence
 - Line 382: `coolChanged = now - COOLER_MIN_OFF_MS` makes the 3 min "off for at least" timer look expired at boot (uint32 wrap-around, `test_pre_aged_timer_is_a_wrapped_uint32`). Header line 28 promises min 3 min OFF.
 - Line 84: the first DS18B20 reading starts at once and completes 800 ms later. The DHT22 first read comes 2 s after `dhtBegin` (line 143, 149). Until then line 429 uses the DS18B20 average.
-- Model timing: `setup()` has `delay(500)` (line 481), the first control tick is at 1.0 s, the first valid temperature is at 1.3 s, so the cooler turns on at the next tick, 2.0 s after power-on (1.5 s after `setup()` starts the sensors). That is about 1 s to 2 s, so "about 1 s" is right in order of magnitude. The DHT22 is not even valid yet (`test_cooler_start_at_boot_uses_ds18b20_before_dht22_has_read`).
+- Model timing: `setup()` has `delay(500)` (line 481), the first control tick is at 1.0 s, the first valid temperature is at 1.3 s, so the cooler turns on at the next tick, 2.0 s after power-on (1.5 s after `setup()` starts the sensors). The corrected figure is about 2 s of `millis()` (the first tick at 1.0 s still sees no valid temperature); the earlier headline "about 1 s" was wrong, per `opus-fidelity-check.md` R4 and M1. If setup overhead after the delay is large, the real figure could be about 1.5 to 2.3 s. These are `millis()` values, not time after power-on. The DHT22 is not even valid yet (`test_cooler_start_at_boot_uses_ds18b20_before_dht22_has_read`).
 - With a reset every 60 s and T above 24 C (S6): six ON edges in 5 min, OFF gaps of about 2 s instead of 180 s (`test_reboot_loop_cycles_the_cooler_faster_than_three_minutes`). Without resets the min-OFF is honoured (`test_without_reset_min_off_time_is_honoured`).
 - Reset itself also drops the relay to OFF (line 375), so every reset is an immediate OFF/ON cycle for the Peltier supply.
 
@@ -72,4 +72,4 @@ Plain-language impact
 ## Summary of assumptions and limits
 - Model time step is 10 to 100 ms; the real `loop()` is much faster, so timings can differ by a few ms to tens of ms.
 - Sensors are modelled by value and answer/no answer, not by physics. The CO2 reply is assumed to arrive within one loop call.
-- The independent traceability check (WP1 step by Opus) is still to be done: see `docs/traceability.md`, all rows are marked "model author only".
+- The independent second read (Opus) is DONE: see `opus-fidelity-check.md` (no logic mismatch; R4 timing corrected; unmodelled behaviour M1-M10 listed). It is a second reader, not execution on hardware.

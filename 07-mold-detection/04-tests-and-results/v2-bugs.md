@@ -1,3 +1,5 @@
+> SUPERSEDED (review fix L6): bugs found in attempt 2; fixed in v2.1/v2.2 (`05-reports/fixes-v2.1.md`, `fixes-v2.2.md`; later bugs in `v2-bugs-v3.md`). Historical.
+
 # molddet2: issues found during the attempt-2 evaluation (17 Dec 2026)
 
 No code was edited. Items are ranked by how much they affect the detector. Evidence paths are under `04-tests-and-results/`; run folders hold the full logs.

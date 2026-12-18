@@ -1,3 +1,5 @@
+> SUPERSEDED (review fix L6): v1 `molddet` baseline kept only as the comparison row (3.7 false alarms per week). Not the current detector. Synthetic data.
+
 # Synthetic v2 evaluation
 
 Engine `molddet`; generated 2026-12-17 by `03-code/evaluate2.py`. Config `configs/synthetic.yaml`, SHA-256 `3f2814859c099a9660361b9187740eba02064e72c3173e4ffcc7a9a587d17172`. Delay is measured from the first frame whose true mold area reaches A_min = 600 mm2.

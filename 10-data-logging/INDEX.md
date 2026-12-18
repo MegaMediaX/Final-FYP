@@ -31,3 +31,6 @@ Save the Arduino IDE / terminal output to a text file first (with timestamps if 
 ## Status
 Tests 102 passed, coverage 98 %. Real matplotlib rendering is tested. No real board logs exist yet,
 so the formats are verified against the firmware source only.
+
+## Note on the demo (review fix M9, 2026-12-18)
+`sample/out/checks.txt` is produced from an IDEALISED synthetic log made by this tool. It passes `pump.boot_pulse` although the real firmware pulses the pump at boot after every reset (risk R2, `08-control-sim`, `09-firmware-review`). A passing demo therefore says nothing about the board. A fixture built from the 08 model's R2 scenario that must FAIL that check is still to be added; the checks are unvalidated on a real capture (see `../14-review-fixes/remaining-human-items.md`).

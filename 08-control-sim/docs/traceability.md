@@ -1,6 +1,6 @@
 # Traceability: model rule to .ino line
 
-Status of every row: written by the model author. Independent second read of the .ino still pending (WP1 owner: Opus).
+Status of every row: written by the model author. Independent second read of the .ino is DONE (Opus, 2026-12-17): see `opus-fidelity-check.md`. It found no logic mismatch and corrected the R4 timing to about 2 s of millis(). Still a read of the source text, not hardware.
 
 | Rule | .ino lines | Model | Test |
 |------|-----------|-------|------|

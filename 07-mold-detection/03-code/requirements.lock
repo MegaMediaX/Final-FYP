@@ -1,0 +1,21 @@
+# Pinned 2026-12-18 from the installed venv (review M5). Python 3.14.4. Not installed from the internet; read with importlib.metadata.
+# Full freeze of 03-code/.venv; also used by 06-integration. Install: pip install -r requirements.lock
+contourpy==1.4.0
+coverage==7.18.0
+cycler==0.12.1
+fonttools==4.69.1
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+Pygments==2.21.0
+pyparsing==3.3.4
+pytest==9.2.0
+pytest-cov==7.1.0
+python-dateutil==4.0.0
+PyYAML==6.0.5
+tzdata==2026.6

@@ -10,15 +10,19 @@ Part of 07-mold-detection. Host-side only. No serial port or board is ever opene
 | `tests/` | 48 pytest tests incl. end-to-end stream to `molddet.run` |
 
 ## Run
+Verified 2026-12-18 on a fake stream (scratch folders, paths below as written). Review fix L4: the earlier text used the v1 detector `molddet.run` with paths that pointed inside `03-code`. Current detector is `molddet2`; v1 is only used by the end-to-end test.
 ```
-source ../03-code/.venv/bin/activate
-python -m pytest -q --cov=frame_reader --cov=fake_stream --cov=status_export    # 48 pass, 99 %
-python fake_stream.py --out /tmp/s.bin --cycles 4 --cameras CAM1,CAM2
-python frame_reader.py --input /tmp/s.bin --photos photos --start 2026-12-20T08:00:00 --step 3600
-python -m molddet.run --frames photos --out mold_out          # from ../03-code
-python status_export.py --status mold_out/status.json --dest mold_out/status.js
+cd 07-mold-detection/06-integration
+PY=../03-code/.venv/bin/python
+$PY -m pytest -q --cov=frame_reader --cov=fake_stream --cov=status_export    # 48 pass, 99 %
+$PY fake_stream.py --out /tmp/s.bin --cycles 4 --cameras CAM1,CAM2
+$PY frame_reader.py --input /tmp/s.bin --photos photos --start 2026-12-20T08:00:00 --step 3600
+# detector: run from ../03-code WITHOUT python -I (the package is found through the current folder); paths point back here
+(cd ../03-code && .venv/bin/python -m molddet2.run --frames ../06-integration/photos --out ../06-integration/mold_out --config configs/tuned-cam1.yaml)
+$PY status_export.py --status mold_out/status.json --dest mold_out/status.js
 # open viewer/index.html?photos=../photos&out=../mold_out&cams=CAM1,CAM2  (paths relative to the viewer)
 ```
+`molddet2` without `--config` runs with no reference card (WATCH only) and processes only CAM1 unless the config lists more cameras. `configs/tuned-cam1.yaml` is the frozen synthetic-tuned config (card rectangles of the synthetic camera, not a real one).
 Live capture: let another tool write the board's bytes to a file or pipe (`--input -`); the reader refuses `/dev/tty*` and `COMn`.
 
 ## Wire protocol (from camerascode_controller.ino, save_photos.py, live_view.py)

@@ -18,7 +18,7 @@
 | CAM4 | 404 | [777, 3] | [555, 3] | (247,412,271,460) | 2 (no-mold) |
 | CAM5 | 505 | [777, 4] | [555, 4] | (252,422,276,470) | 2 (no-mold) |
 
-Seeds 101/202 (v2b) and 0 (v2) are not reused. Frames: 1 per hour, 640 x 480 JPEG (ESP32 quality), 1 px = 1.0625 mm, 1 px2 = 1.129 mm2. No-mold, cobweb and white-control runs are 408 frames (17 days). Green runs: 216 frames (10 mm/day, 9 days) or 312 frames (3 mm/day, 13 days), event from day 3. Total about 24,000 frames, roughly 1 GB.
+Seeds 101/202 (v2b) and 0 (v2) are not reused. Frames: 1 per hour, 640 x 480 JPEG (ESP32 quality), 1 px = 1.0625 mm, 1 px2 = 1.129 mm2. No-mold, cobweb and white-control runs are 408 frames (17 days). Green runs: 216 frames (10 mm/day, 9 days) or 312 frames (3 mm/day, 13 days), event from day 3. Total 25,272 frames (sum of `n_frames` in `manifest.csv`; corrected from "about 24,000", review M1), roughly 1 GB.
 
 ## Scenarios
 

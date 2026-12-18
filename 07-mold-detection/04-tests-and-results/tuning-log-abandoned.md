@@ -1,3 +1,5 @@
+> SUPERSEDED (review fix L6, 2026-12-18): abandoned run on the buggy engine; replaced by `tuning-log.md`. Never quote a number from this file. Kept in place for the audit trail.
+
 # CAM1 tuning log
 
 **ABANDONED: ran on buggy molddet2 before fixes; do not quote.**
