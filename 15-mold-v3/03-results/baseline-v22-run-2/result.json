@@ -1,0 +1,17 @@
+{
+ "D-ZEN|healthy": {
+  "CANNOT_JUDGE": 213
+ },
+ "D-ZEN|mold/disease": {
+  "CANNOT_JUDGE": 729
+ },
+ "D-MEND|healthy": {
+  "SUSPECT": 81,
+  "NORMAL": 10
+ },
+ "D-MEND|mold/disease": {
+  "SUSPECT": 127,
+  "NORMAL": 14,
+  "CANNOT_JUDGE": 2
+ }
+}

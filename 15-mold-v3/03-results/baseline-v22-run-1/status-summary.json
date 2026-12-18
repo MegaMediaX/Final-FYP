@@ -1,0 +1,14 @@
+{
+ "D-MEND|healthy": {
+  "UNPARSED": 91
+ },
+ "D-MEND|mold/disease": {
+  "UNPARSED": 143
+ },
+ "D-ZEN|healthy": {
+  "UNPARSED": 213
+ },
+ "D-ZEN|mold/disease": {
+  "UNPARSED": 729
+ }
+}

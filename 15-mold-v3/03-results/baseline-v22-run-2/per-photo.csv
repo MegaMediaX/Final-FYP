@@ -1,0 +1,1177 @@
+dataset,cluster,path,cls,verdict
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0001.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0001.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0005.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0005.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0007.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0007.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0009.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0009.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0015.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0015.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0017.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0017.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0017.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0263.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0017.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0617.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0020.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0020.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0021.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0021.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0037.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0037.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0037.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0109.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0041.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0041.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0048.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0048.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0048.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0126.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0051.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0051.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0051.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0181.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0051.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0436.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0051.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0528.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0053.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0053.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0058.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0058.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0059.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0059.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0062.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0062.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0062.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0536.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0066.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0066.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0066.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0072.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0070.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0070.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0071.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0071.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0071.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0288.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0073.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0073.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0074.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0074.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0079.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0079.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0079.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0261.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0079.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0411.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0081.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0081.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0081.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0346.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0084.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0084.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0088.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0088.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0092.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0092.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0093.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0093.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0104.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0104.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0110.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0110.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0110.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0240.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0110.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0474.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0110.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0561.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0114.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0114.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0114.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0211.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0114.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0378.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0115.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0115.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0117.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0117.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0117.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0523.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0123.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0123.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0123.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0394.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0123.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0431.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0125.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0125.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0128.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0128.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0135.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0135.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0138.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0138.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0143.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0143.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0146.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0146.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0147.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0147.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0166.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0166.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0166.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0199.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0166.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0644.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0167.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0167.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0170.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0170.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0171.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0171.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0178.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0178.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0180.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0180.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0180.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0453.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0182.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0182.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0183.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0183.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0184.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0184.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0184.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0276.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0184.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0323.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0185.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0185.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0188.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0188.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0188.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0218.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0192.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0192.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0196.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0196.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0198.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0198.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0200.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0200.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0210.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0210.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0220.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0220.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0221.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0221.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0221.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0476.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0223.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0223.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0225.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0225.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0227.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0227.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0227.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0417.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0227.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0484.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0227.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0497.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0227.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0638.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0231.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0231.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0236.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0236.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0238.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0238.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0239.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0239.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0241.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0241.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0241.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0516.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0244.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0244.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0248.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0248.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0252.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0252.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0255.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0255.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0260.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0260.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0266.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0266.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0272.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0272.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0275.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0275.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0275.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0682.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0278.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0278.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0279.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0279.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0280.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0280.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0284.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0284.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0287.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0287.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0289.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0289.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0294.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0294.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0295.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0295.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0295.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0317.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0301.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0301.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0305.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0305.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0311.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0311.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0311.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0674.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0313.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0313.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0315.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0315.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0319.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0319.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0322.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0322.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0329.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0329.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0330.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0330.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0334.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0334.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0338.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0338.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0340.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0340.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0340.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0496.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0342.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0342.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0343.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0343.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0347.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0347.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0349.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0349.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0349.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0352.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0353.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0353.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0354.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0354.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0356.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0356.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0357.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0357.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0369.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0369.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0369.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0448.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0387.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0387.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0388.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0388.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0389.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0389.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0391.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0391.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0391.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0400.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0391.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0554.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0403.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0403.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0403.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0564.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0406.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0406.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0413.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0413.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0416.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0416.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0418.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0418.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0418.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0724.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0421.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0421.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0428.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0428.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0435.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0435.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0438.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0438.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0451.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0451.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0463.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0463.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0467.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0467.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0468.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0468.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0475.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0475.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0479.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0479.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0482.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0482.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0498.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0498.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0500.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0500.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0502.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0502.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0507.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0507.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0509.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0509.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0512.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0512.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0517.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0517.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0521.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0521.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0526.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0526.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0529.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0529.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0529.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0691.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0534.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0534.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0542.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0542.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0549.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0549.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0549.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0680.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0560.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0560.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0565.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0565.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0566.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0566.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0569.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0569.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0570.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0570.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0571.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0571.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0572.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0572.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0577.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0577.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0579.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0579.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0579.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0673.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0580.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0580.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0597.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0597.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0616.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0616.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0618.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0618.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0621.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0621.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0623.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0623.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0624.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0624.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0630.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0630.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0635.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0635.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0660.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0660.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0676.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0676.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0686.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0686.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0696.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0696.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0698.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0698.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0702.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0702.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0707.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0707.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0708.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0708.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0711.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0711.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0715.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0715.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0723.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0723.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0729.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0729.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w0_hl/w0hl_0730.jpg,zenodo-agaricus/x/white/w0_hl/w0hl_0730.jpg,healthy,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0004.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0004.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0004.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0039.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0005.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0005.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0006.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0006.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0007.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0007.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0008.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0008.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0012.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0012.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0014.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0014.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0016.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0016.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0019.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0019.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0021.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0021.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0023.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0023.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0023.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0500.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0025.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0025.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0034.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0034.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0037.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0037.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0037.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0219.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0038.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0038.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0044.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0044.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0046.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0046.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0048.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0048.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0050.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0050.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0054.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0054.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0063.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0063.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0068.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0068.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0069.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0069.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0070.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0070.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0074.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0074.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0075.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0075.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0077.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0077.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0079.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0079.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0091.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0091.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0094.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0094.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0095.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0095.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0096.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0096.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0096.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0534.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0102.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0102.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0106.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0106.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0109.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0109.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0111.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0111.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0116.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0116.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0121.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0121.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0122.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0122.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0124.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0124.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0131.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0131.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0133.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0133.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0149.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0149.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0150.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0150.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0153.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0153.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0153.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0258.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0155.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0155.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0156.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0156.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0158.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0158.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0159.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0159.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0168.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0168.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0169.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0169.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0172.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0172.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0174.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0174.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0177.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0177.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0183.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0183.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0184.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0184.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0188.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0188.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0191.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0191.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0192.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0192.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0196.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0196.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0200.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0200.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0201.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0201.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0203.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0203.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0205.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0205.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0215.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0215.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0216.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0216.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0220.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0220.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0222.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0222.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0224.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0224.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0225.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0225.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0228.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0228.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0231.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0231.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0235.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0235.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0237.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0237.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0245.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0245.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0250.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0250.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0251.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0251.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0252.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0252.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0253.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0253.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0255.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0255.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0262.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0262.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0270.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0270.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0271.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0271.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0272.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0272.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0277.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0277.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0281.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0281.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0286.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0286.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0287.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0287.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0289.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0289.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0295.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0295.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0302.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0302.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0303.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0303.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0306.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0306.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0309.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0309.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0310.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0310.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0314.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0314.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0316.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0316.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0319.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0319.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0320.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0320.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0321.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0321.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0323.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0323.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0324.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0324.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0329.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0329.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0331.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0331.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0334.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0334.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0337.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0337.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0337.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0521.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0338.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0338.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0344.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0344.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0345.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0345.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0347.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0347.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0349.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0349.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0353.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0353.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0353.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0381.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0356.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0356.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0357.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0357.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0359.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0359.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0361.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0361.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0364.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0364.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0369.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0369.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0372.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0372.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0374.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0374.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0382.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0382.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0389.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0389.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0396.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0396.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0399.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0399.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0401.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0401.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0411.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0411.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0412.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0412.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0416.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0416.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0420.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0420.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0424.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0424.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0431.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0431.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0432.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0432.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0436.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0436.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0440.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0440.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0442.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0442.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0452.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0452.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0454.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0454.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0463.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0463.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0465.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0465.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0469.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0469.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0470.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0470.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0477.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0477.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0479.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0479.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0483.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0483.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0488.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0488.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0490.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0490.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0492.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0492.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0493.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0493.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0503.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0503.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0505.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0505.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0508.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0508.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0511.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0511.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0517.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0517.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0526.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0526.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0529.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0529.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0531.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0531.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0539.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0539.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0541.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0541.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0545.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0545.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0546.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0546.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0547.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0547.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0550.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0550.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0557.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0557.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0560.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0560.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0564.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0564.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0567.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0567.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_bb/w_bb_0572.jpg,zenodo-agaricus/x/white/w1_bb/w_bb_0572.jpg,bb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0002.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0002.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0005.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0005.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0006.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0006.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0007.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0007.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0007.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0025.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0014.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0014.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0020.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0020.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0020.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0633.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0021.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0021.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0021.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0447.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0022.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0022.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0023.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0023.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0024.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0024.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0043.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0043.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0044.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0044.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0046.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0046.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0047.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0047.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0048.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0048.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0049.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0049.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0055.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0055.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0063.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0063.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0065.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0065.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0065.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0137.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0067.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0067.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0070.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0070.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0070.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0424.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0070.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0662.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0073.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0073.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0075.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0075.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0077.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0077.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0077.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0260.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0078.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0078.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0078.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0138.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0078.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0392.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0079.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0079.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0083.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0083.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0086.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0086.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0087.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0087.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0087.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0410.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0089.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0089.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0092.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0092.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0099.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0099.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0101.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0101.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0102.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0102.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0108.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0108.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0111.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0111.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0114.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0114.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0119.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0119.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0125.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0125.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0127.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0127.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0128.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0128.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0133.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0133.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0136.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0136.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0136.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0303.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0139.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0139.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0143.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0143.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0145.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0145.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0166.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0166.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0171.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0171.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0174.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0174.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0174.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0240.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0179.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0179.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0180.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0180.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0183.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0183.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0183.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0604.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0186.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0186.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0187.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0187.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0195.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0195.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0195.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0205.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0197.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0197.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0208.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0208.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0211.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0211.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0213.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0213.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0216.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0216.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0216.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0518.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0218.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0218.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0220.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0220.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0226.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0226.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0227.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0227.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0228.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0228.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0232.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0232.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0235.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0235.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0237.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0237.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0241.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0241.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0243.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0243.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0249.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0249.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0250.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0250.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0252.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0252.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0259.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0259.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0259.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0367.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0263.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0263.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0271.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0271.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0271.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0496.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0282.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0282.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0283.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0283.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0288.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0288.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0293.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0293.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0296.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0296.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0297.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0297.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0297.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0654.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0302.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0302.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0302.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0475.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0305.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0305.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0307.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0307.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0308.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0308.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0310.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0310.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0310.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0649.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0324.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0324.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0329.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0329.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0329.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0494.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0331.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0331.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0334.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0334.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0337.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0337.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0341.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0341.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0345.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0345.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0345.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0595.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0346.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0346.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0347.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0347.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0350.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0350.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0352.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0352.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0361.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0361.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0374.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0374.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0377.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0377.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0378.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0378.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0383.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0383.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0399.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0399.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0400.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0400.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0423.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0423.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0423.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0454.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0427.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0427.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0431.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0431.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0435.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0435.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0436.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0436.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0440.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0440.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0446.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0446.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0450.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0450.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0453.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0453.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0455.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0455.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0455.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0501.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0456.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0456.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0464.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0464.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0467.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0467.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0468.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0468.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0472.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0472.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0478.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0478.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0479.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0479.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0480.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0480.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0482.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0482.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0484.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0484.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0486.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0486.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0487.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0487.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0488.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0488.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0488.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0620.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0495.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0495.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0498.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0498.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0503.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0503.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0506.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0506.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0507.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0507.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0508.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0508.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0509.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0509.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0509.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0535.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0513.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0513.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0514.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0514.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0519.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0519.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0521.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0521.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0527.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0527.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0528.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0528.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0529.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0529.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0531.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0531.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0531.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0548.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0533.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0533.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0537.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0537.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0539.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0539.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0540.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0540.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0542.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0542.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0545.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0545.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0547.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0547.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0561.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0561.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0562.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0562.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0563.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0563.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0572.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0572.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0575.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0575.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0578.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0578.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0579.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0579.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0589.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0589.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0593.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0593.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0610.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0610.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0621.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0621.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0622.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0622.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0638.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0638.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0642.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0642.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0645.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0645.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0650.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0650.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0651.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0651.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_kw/w_kw_0653.jpg,zenodo-agaricus/x/white/w1_kw/w_kw_0653.jpg,cw,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0002.jpg,zenodo-agaricus/x/white/w1_db/w_db_0002.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0007.jpg,zenodo-agaricus/x/white/w1_db/w_db_0007.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0010.jpg,zenodo-agaricus/x/white/w1_db/w_db_0010.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0011.jpg,zenodo-agaricus/x/white/w1_db/w_db_0011.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0016.jpg,zenodo-agaricus/x/white/w1_db/w_db_0016.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0017.jpg,zenodo-agaricus/x/white/w1_db/w_db_0017.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0022.jpg,zenodo-agaricus/x/white/w1_db/w_db_0022.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0023.jpg,zenodo-agaricus/x/white/w1_db/w_db_0023.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0025.jpg,zenodo-agaricus/x/white/w1_db/w_db_0025.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0029.jpg,zenodo-agaricus/x/white/w1_db/w_db_0029.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0031.jpg,zenodo-agaricus/x/white/w1_db/w_db_0031.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0039.jpg,zenodo-agaricus/x/white/w1_db/w_db_0039.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0039.jpg,zenodo-agaricus/x/white/w1_db/w_db_0416.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0040.jpg,zenodo-agaricus/x/white/w1_db/w_db_0040.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0042.jpg,zenodo-agaricus/x/white/w1_db/w_db_0042.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0044.jpg,zenodo-agaricus/x/white/w1_db/w_db_0044.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0047.jpg,zenodo-agaricus/x/white/w1_db/w_db_0047.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0047.jpg,zenodo-agaricus/x/white/w1_db/w_db_0473.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0049.jpg,zenodo-agaricus/x/white/w1_db/w_db_0049.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0049.jpg,zenodo-agaricus/x/white/w1_db/w_db_0349.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0053.jpg,zenodo-agaricus/x/white/w1_db/w_db_0053.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0054.jpg,zenodo-agaricus/x/white/w1_db/w_db_0054.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0058.jpg,zenodo-agaricus/x/white/w1_db/w_db_0058.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0059.jpg,zenodo-agaricus/x/white/w1_db/w_db_0059.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0060.jpg,zenodo-agaricus/x/white/w1_db/w_db_0060.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0060.jpg,zenodo-agaricus/x/white/w1_db/w_db_0075.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0060.jpg,zenodo-agaricus/x/white/w1_db/w_db_0272.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0062.jpg,zenodo-agaricus/x/white/w1_db/w_db_0062.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0066.jpg,zenodo-agaricus/x/white/w1_db/w_db_0066.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0069.jpg,zenodo-agaricus/x/white/w1_db/w_db_0069.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0071.jpg,zenodo-agaricus/x/white/w1_db/w_db_0071.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0072.jpg,zenodo-agaricus/x/white/w1_db/w_db_0072.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0072.jpg,zenodo-agaricus/x/white/w1_db/w_db_0301.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0073.jpg,zenodo-agaricus/x/white/w1_db/w_db_0073.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0080.jpg,zenodo-agaricus/x/white/w1_db/w_db_0080.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0081.jpg,zenodo-agaricus/x/white/w1_db/w_db_0081.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0082.jpg,zenodo-agaricus/x/white/w1_db/w_db_0082.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0087.jpg,zenodo-agaricus/x/white/w1_db/w_db_0087.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0093.jpg,zenodo-agaricus/x/white/w1_db/w_db_0093.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0095.jpg,zenodo-agaricus/x/white/w1_db/w_db_0095.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0099.jpg,zenodo-agaricus/x/white/w1_db/w_db_0099.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0104.jpg,zenodo-agaricus/x/white/w1_db/w_db_0104.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0106.jpg,zenodo-agaricus/x/white/w1_db/w_db_0106.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0115.jpg,zenodo-agaricus/x/white/w1_db/w_db_0115.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0120.jpg,zenodo-agaricus/x/white/w1_db/w_db_0120.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0120.jpg,zenodo-agaricus/x/white/w1_db/w_db_0329.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0125.jpg,zenodo-agaricus/x/white/w1_db/w_db_0125.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0130.jpg,zenodo-agaricus/x/white/w1_db/w_db_0130.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0133.jpg,zenodo-agaricus/x/white/w1_db/w_db_0133.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0140.jpg,zenodo-agaricus/x/white/w1_db/w_db_0140.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0141.jpg,zenodo-agaricus/x/white/w1_db/w_db_0141.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0144.jpg,zenodo-agaricus/x/white/w1_db/w_db_0144.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0145.jpg,zenodo-agaricus/x/white/w1_db/w_db_0145.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0147.jpg,zenodo-agaricus/x/white/w1_db/w_db_0147.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0149.jpg,zenodo-agaricus/x/white/w1_db/w_db_0149.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0150.jpg,zenodo-agaricus/x/white/w1_db/w_db_0150.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0153.jpg,zenodo-agaricus/x/white/w1_db/w_db_0153.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0154.jpg,zenodo-agaricus/x/white/w1_db/w_db_0154.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0155.jpg,zenodo-agaricus/x/white/w1_db/w_db_0155.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0161.jpg,zenodo-agaricus/x/white/w1_db/w_db_0161.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0163.jpg,zenodo-agaricus/x/white/w1_db/w_db_0163.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0173.jpg,zenodo-agaricus/x/white/w1_db/w_db_0173.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0173.jpg,zenodo-agaricus/x/white/w1_db/w_db_0187.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0180.jpg,zenodo-agaricus/x/white/w1_db/w_db_0180.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0186.jpg,zenodo-agaricus/x/white/w1_db/w_db_0186.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0189.jpg,zenodo-agaricus/x/white/w1_db/w_db_0189.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0191.jpg,zenodo-agaricus/x/white/w1_db/w_db_0191.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0193.jpg,zenodo-agaricus/x/white/w1_db/w_db_0193.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0194.jpg,zenodo-agaricus/x/white/w1_db/w_db_0194.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0198.jpg,zenodo-agaricus/x/white/w1_db/w_db_0198.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0200.jpg,zenodo-agaricus/x/white/w1_db/w_db_0200.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0202.jpg,zenodo-agaricus/x/white/w1_db/w_db_0202.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0203.jpg,zenodo-agaricus/x/white/w1_db/w_db_0203.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0207.jpg,zenodo-agaricus/x/white/w1_db/w_db_0207.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0214.jpg,zenodo-agaricus/x/white/w1_db/w_db_0214.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0216.jpg,zenodo-agaricus/x/white/w1_db/w_db_0216.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0218.jpg,zenodo-agaricus/x/white/w1_db/w_db_0218.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0219.jpg,zenodo-agaricus/x/white/w1_db/w_db_0219.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0220.jpg,zenodo-agaricus/x/white/w1_db/w_db_0220.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0227.jpg,zenodo-agaricus/x/white/w1_db/w_db_0227.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0237.jpg,zenodo-agaricus/x/white/w1_db/w_db_0237.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0239.jpg,zenodo-agaricus/x/white/w1_db/w_db_0239.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0241.jpg,zenodo-agaricus/x/white/w1_db/w_db_0241.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0242.jpg,zenodo-agaricus/x/white/w1_db/w_db_0242.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0252.jpg,zenodo-agaricus/x/white/w1_db/w_db_0252.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0259.jpg,zenodo-agaricus/x/white/w1_db/w_db_0259.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0263.jpg,zenodo-agaricus/x/white/w1_db/w_db_0263.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0266.jpg,zenodo-agaricus/x/white/w1_db/w_db_0266.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0269.jpg,zenodo-agaricus/x/white/w1_db/w_db_0269.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0271.jpg,zenodo-agaricus/x/white/w1_db/w_db_0271.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0273.jpg,zenodo-agaricus/x/white/w1_db/w_db_0273.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0277.jpg,zenodo-agaricus/x/white/w1_db/w_db_0277.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0277.jpg,zenodo-agaricus/x/white/w1_db/w_db_0541.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0277.jpg,zenodo-agaricus/x/white/w1_db/w_db_0633.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0279.jpg,zenodo-agaricus/x/white/w1_db/w_db_0279.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0280.jpg,zenodo-agaricus/x/white/w1_db/w_db_0280.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0281.jpg,zenodo-agaricus/x/white/w1_db/w_db_0281.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0284.jpg,zenodo-agaricus/x/white/w1_db/w_db_0284.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0288.jpg,zenodo-agaricus/x/white/w1_db/w_db_0288.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0289.jpg,zenodo-agaricus/x/white/w1_db/w_db_0289.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0293.jpg,zenodo-agaricus/x/white/w1_db/w_db_0293.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0295.jpg,zenodo-agaricus/x/white/w1_db/w_db_0295.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0300.jpg,zenodo-agaricus/x/white/w1_db/w_db_0300.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0300.jpg,zenodo-agaricus/x/white/w1_db/w_db_0440.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0302.jpg,zenodo-agaricus/x/white/w1_db/w_db_0302.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0304.jpg,zenodo-agaricus/x/white/w1_db/w_db_0304.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0307.jpg,zenodo-agaricus/x/white/w1_db/w_db_0307.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0314.jpg,zenodo-agaricus/x/white/w1_db/w_db_0314.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0319.jpg,zenodo-agaricus/x/white/w1_db/w_db_0319.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0320.jpg,zenodo-agaricus/x/white/w1_db/w_db_0320.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0322.jpg,zenodo-agaricus/x/white/w1_db/w_db_0322.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0322.jpg,zenodo-agaricus/x/white/w1_db/w_db_0664.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0330.jpg,zenodo-agaricus/x/white/w1_db/w_db_0330.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0330.jpg,zenodo-agaricus/x/white/w1_db/w_db_0508.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0340.jpg,zenodo-agaricus/x/white/w1_db/w_db_0340.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0358.jpg,zenodo-agaricus/x/white/w1_db/w_db_0358.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0361.jpg,zenodo-agaricus/x/white/w1_db/w_db_0361.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0362.jpg,zenodo-agaricus/x/white/w1_db/w_db_0362.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0370.jpg,zenodo-agaricus/x/white/w1_db/w_db_0370.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0372.jpg,zenodo-agaricus/x/white/w1_db/w_db_0372.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0385.jpg,zenodo-agaricus/x/white/w1_db/w_db_0385.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0387.jpg,zenodo-agaricus/x/white/w1_db/w_db_0387.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0389.jpg,zenodo-agaricus/x/white/w1_db/w_db_0389.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0390.jpg,zenodo-agaricus/x/white/w1_db/w_db_0390.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0393.jpg,zenodo-agaricus/x/white/w1_db/w_db_0393.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0398.jpg,zenodo-agaricus/x/white/w1_db/w_db_0398.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0402.jpg,zenodo-agaricus/x/white/w1_db/w_db_0402.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0402.jpg,zenodo-agaricus/x/white/w1_db/w_db_0581.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0410.jpg,zenodo-agaricus/x/white/w1_db/w_db_0410.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0413.jpg,zenodo-agaricus/x/white/w1_db/w_db_0413.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0419.jpg,zenodo-agaricus/x/white/w1_db/w_db_0419.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0421.jpg,zenodo-agaricus/x/white/w1_db/w_db_0421.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0426.jpg,zenodo-agaricus/x/white/w1_db/w_db_0426.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0429.jpg,zenodo-agaricus/x/white/w1_db/w_db_0429.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0432.jpg,zenodo-agaricus/x/white/w1_db/w_db_0432.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0439.jpg,zenodo-agaricus/x/white/w1_db/w_db_0439.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0442.jpg,zenodo-agaricus/x/white/w1_db/w_db_0442.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0449.jpg,zenodo-agaricus/x/white/w1_db/w_db_0449.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0453.jpg,zenodo-agaricus/x/white/w1_db/w_db_0453.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0458.jpg,zenodo-agaricus/x/white/w1_db/w_db_0458.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0462.jpg,zenodo-agaricus/x/white/w1_db/w_db_0462.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0465.jpg,zenodo-agaricus/x/white/w1_db/w_db_0465.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0466.jpg,zenodo-agaricus/x/white/w1_db/w_db_0466.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0468.jpg,zenodo-agaricus/x/white/w1_db/w_db_0468.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0476.jpg,zenodo-agaricus/x/white/w1_db/w_db_0476.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0477.jpg,zenodo-agaricus/x/white/w1_db/w_db_0477.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0480.jpg,zenodo-agaricus/x/white/w1_db/w_db_0480.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0482.jpg,zenodo-agaricus/x/white/w1_db/w_db_0482.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0484.jpg,zenodo-agaricus/x/white/w1_db/w_db_0484.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0490.jpg,zenodo-agaricus/x/white/w1_db/w_db_0490.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0491.jpg,zenodo-agaricus/x/white/w1_db/w_db_0491.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0496.jpg,zenodo-agaricus/x/white/w1_db/w_db_0496.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0499.jpg,zenodo-agaricus/x/white/w1_db/w_db_0499.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0499.jpg,zenodo-agaricus/x/white/w1_db/w_db_0510.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0500.jpg,zenodo-agaricus/x/white/w1_db/w_db_0500.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0502.jpg,zenodo-agaricus/x/white/w1_db/w_db_0502.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0505.jpg,zenodo-agaricus/x/white/w1_db/w_db_0505.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0506.jpg,zenodo-agaricus/x/white/w1_db/w_db_0506.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0512.jpg,zenodo-agaricus/x/white/w1_db/w_db_0512.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0513.jpg,zenodo-agaricus/x/white/w1_db/w_db_0513.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0516.jpg,zenodo-agaricus/x/white/w1_db/w_db_0516.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0521.jpg,zenodo-agaricus/x/white/w1_db/w_db_0521.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0523.jpg,zenodo-agaricus/x/white/w1_db/w_db_0523.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0524.jpg,zenodo-agaricus/x/white/w1_db/w_db_0524.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0526.jpg,zenodo-agaricus/x/white/w1_db/w_db_0526.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0530.jpg,zenodo-agaricus/x/white/w1_db/w_db_0530.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0536.jpg,zenodo-agaricus/x/white/w1_db/w_db_0536.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0542.jpg,zenodo-agaricus/x/white/w1_db/w_db_0542.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0547.jpg,zenodo-agaricus/x/white/w1_db/w_db_0547.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0554.jpg,zenodo-agaricus/x/white/w1_db/w_db_0554.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0555.jpg,zenodo-agaricus/x/white/w1_db/w_db_0555.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0558.jpg,zenodo-agaricus/x/white/w1_db/w_db_0558.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0559.jpg,zenodo-agaricus/x/white/w1_db/w_db_0559.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0561.jpg,zenodo-agaricus/x/white/w1_db/w_db_0561.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0562.jpg,zenodo-agaricus/x/white/w1_db/w_db_0562.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0562.jpg,zenodo-agaricus/x/white/w1_db/w_db_0661.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0564.jpg,zenodo-agaricus/x/white/w1_db/w_db_0564.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0566.jpg,zenodo-agaricus/x/white/w1_db/w_db_0566.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0590.jpg,zenodo-agaricus/x/white/w1_db/w_db_0590.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0591.jpg,zenodo-agaricus/x/white/w1_db/w_db_0591.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0594.jpg,zenodo-agaricus/x/white/w1_db/w_db_0594.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0605.jpg,zenodo-agaricus/x/white/w1_db/w_db_0605.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0609.jpg,zenodo-agaricus/x/white/w1_db/w_db_0609.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0621.jpg,zenodo-agaricus/x/white/w1_db/w_db_0621.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0622.jpg,zenodo-agaricus/x/white/w1_db/w_db_0622.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0623.jpg,zenodo-agaricus/x/white/w1_db/w_db_0623.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0627.jpg,zenodo-agaricus/x/white/w1_db/w_db_0627.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0628.jpg,zenodo-agaricus/x/white/w1_db/w_db_0628.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0634.jpg,zenodo-agaricus/x/white/w1_db/w_db_0634.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0640.jpg,zenodo-agaricus/x/white/w1_db/w_db_0640.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0647.jpg,zenodo-agaricus/x/white/w1_db/w_db_0647.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0648.jpg,zenodo-agaricus/x/white/w1_db/w_db_0648.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0649.jpg,zenodo-agaricus/x/white/w1_db/w_db_0649.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0650.jpg,zenodo-agaricus/x/white/w1_db/w_db_0650.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0651.jpg,zenodo-agaricus/x/white/w1_db/w_db_0651.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0653.jpg,zenodo-agaricus/x/white/w1_db/w_db_0653.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0655.jpg,zenodo-agaricus/x/white/w1_db/w_db_0655.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_db/w_db_0658.jpg,zenodo-agaricus/x/white/w1_db/w_db_0658.jpg,db,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0005.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0005.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0007.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0007.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0007.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0018.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0007.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0273.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0007.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0556.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0008.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0008.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0008.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0068.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0008.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0301.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0013.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0013.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0014.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0014.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0014.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0020.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0017.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0017.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0021.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0021.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0036.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0036.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0037.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0037.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0043.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0043.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0047.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0047.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0050.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0050.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0050.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0418.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0050.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0458.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0050.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0535.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0054.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0054.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0060.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0060.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0060.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0457.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0069.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0069.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0070.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0070.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0071.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0071.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0071.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0209.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0073.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0073.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0073.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0430.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0076.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0076.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0082.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0082.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0083.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0083.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0087.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0087.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0090.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0090.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0095.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0095.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0095.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0264.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0096.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0096.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0108.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0108.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0109.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0109.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0111.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0111.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0114.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0114.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0118.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0118.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0124.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0124.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0131.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0131.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0134.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0134.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0134.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0516.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0137.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0137.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0138.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0138.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0139.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0139.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0147.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0147.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0152.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0152.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0161.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0161.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0165.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0165.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0166.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0166.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0172.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0172.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0184.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0184.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0185.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0185.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0187.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0187.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0187.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0452.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0188.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0188.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0193.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0193.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0197.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0197.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0202.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0202.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0206.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0206.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0206.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0236.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0213.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0213.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0217.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0217.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0217.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0502.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0219.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0219.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0221.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0221.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0222.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0222.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0222.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0280.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0224.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0224.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0224.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0377.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0234.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0234.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0237.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0237.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0239.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0239.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0243.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0243.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0244.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0244.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0247.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0247.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0257.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0257.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0269.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0269.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0281.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0281.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0287.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0287.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0288.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0288.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0289.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0289.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0289.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0407.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0290.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0290.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0292.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0292.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0293.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0293.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0305.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0305.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0305.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0412.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0305.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0517.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0312.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0312.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0317.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0317.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0319.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0319.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0320.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0320.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0335.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0335.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0336.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0336.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0336.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0349.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0343.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0343.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0347.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0347.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0348.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0348.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0351.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0351.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0355.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0355.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0358.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0358.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0370.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0370.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0373.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0373.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0374.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0374.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0375.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0375.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0379.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0379.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0380.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0380.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0380.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0413.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0380.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0505.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0381.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0381.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0386.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0386.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0387.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0387.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0393.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0393.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0399.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0399.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0399.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0408.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0399.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0534.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0401.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0401.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0402.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0402.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0405.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0405.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0409.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0409.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0414.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0414.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0416.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0416.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0417.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0417.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0423.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0423.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0425.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0425.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0431.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0431.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0433.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0433.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0440.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0440.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0446.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0446.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0449.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0449.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0453.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0453.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0454.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0454.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0455.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0455.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0459.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0459.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0468.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0468.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0472.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0472.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0476.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0476.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0477.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0477.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0482.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0482.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0483.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0483.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0486.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0486.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0488.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0488.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0491.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0491.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0495.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0495.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0499.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0499.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0507.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0507.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0511.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0511.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0524.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0524.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0525.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0525.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0529.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0529.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0537.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0537.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0542.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0542.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0544.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0544.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0546.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0546.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0558.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0558.jpg,wb,CANNOT_JUDGE
+D-ZEN,zenodo-agaricus/x/white/w1_wb/w_wb_0559.jpg,zenodo-agaricus/x/white/w1_wb/w_wb_0559.jpg,wb,CANNOT_JUDGE
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3087.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3087.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3094.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3094.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3095.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3095.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3096.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3096.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3111.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3111.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3124.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3124.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3132.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3132.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3135.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3135.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3142.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3142.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3152 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3152 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3157 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3157 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3169 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3169 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3171 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3171 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3178 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3178 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3182 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3182 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3185 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3185 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3188 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3188 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3189 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3189 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3192 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3192 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3202 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3202 2.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3204 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3204 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3208 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3208 2.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3209 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3209 2.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3212 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3212 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3213 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3213 2.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3215 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3215 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3220 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3220 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3237 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3237 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3238 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3238 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3239 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3239 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3245 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3245 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3250 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3250 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3250 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3252 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3251 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3251 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3269 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3269 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3272 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3272 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3273 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3273 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3275 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3275 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3276 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3276 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3278 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3278 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3283 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3283 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3284 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3284 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3286 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3286 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3289 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3289 3.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3292 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3292 4.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3309 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3309 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3312 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3312 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3315 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3315 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3316 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3316 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3321 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3321 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3324 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3324 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3332 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3332 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3337 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3337 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3338 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3338 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3359.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3359.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3364.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3364.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3371.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3371.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3373.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3373.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3377.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3377.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3409.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3409.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3411.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3411.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3420.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3420.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3422.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3422.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3427 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3427 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3436 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3436 2.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3459 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3459 2.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3459 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3459 3.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3531.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3531.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3535.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3535.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3537.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3537.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3547.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3547.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3549.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3549.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3551.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3551.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3552.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3552.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3556.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3556.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3561.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3561.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3569.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3569.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3587.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3587.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3595.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3595.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3596.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3596.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3603.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3603.jpg",healthy,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3609.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3609.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3613.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3613.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3615.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3615.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3620.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3620.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3622.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3622.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3625.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3625.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3628.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3628.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3642.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3642.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3645.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3645.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3646.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3646.jpg",healthy,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3116.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3116.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3117.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3117.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3119.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3119.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3121.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3121.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3126.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3126.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3128.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3128.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3129.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3129.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3130.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3130.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3140.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3140.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3173 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3173 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3176 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3176 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3224 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3224 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3230 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3230 4.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3232 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3232 4.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3255 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3255 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3256 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3256 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3257 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3257 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3262 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3262 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3294 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3294 4.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3296 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3296 4.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3298 4.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3298 4.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3303 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3303 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3305 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3305 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3341.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3341.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3342.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3342.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3347.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3347.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3351.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3351.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3356.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3356.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3387.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3387.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3388.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3388.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3389.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3389.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3398.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3398.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3399.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3399.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3400.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3400.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3403.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3403.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3418.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3418.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3437 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3437 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3439 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3439 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3454 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3454 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3454 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3454 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3458 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3458 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3458 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3458 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3461 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3461 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3461 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3461 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3462 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3462 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3462 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3462 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3463 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3463 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3463 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3463 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3464 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3464 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3464 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3464 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3469 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3469 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3469 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3469.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3470 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3470 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3470 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3470.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3474 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3474 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3474 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3474.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3479 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3479 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3479 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3479.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3480 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3480 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3483 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3483 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3488 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3488 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3489 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3489 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3493 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3493 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3494 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3494 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3496 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3496 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3499 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3499 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3502 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3502 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3505.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3505.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3509.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3509.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3512.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3512.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3514.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3514.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3517.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3517.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3520.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3520.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3524.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3524.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3530.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3530.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3544.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3544.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3554.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3554.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3572.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3572.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3573.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3573.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3574.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3574.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3581.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3581.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3584.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3584.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3586.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3586.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3593.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3593.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3600.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3600.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3601.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3601.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3627.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3627.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3631.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3631.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3640.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3640.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3647.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3647.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3650.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3650.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3658.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3658.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3663.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3663.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3665 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3665 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3668 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3668 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_6380 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_6380 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_6415 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_6415 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3036 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3036 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3040 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3040 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3043 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3043 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3046 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3046 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3047 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3047 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3058 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3058 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3061 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3061 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3064 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3064 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3066 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3066 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3072 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3072 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3077 3.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3077 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3083.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3083.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3084.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3084.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3445 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3445 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3445 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3445 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3447 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3447 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3447 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3447 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3448 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3448 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3448 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3448 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3450 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3450 2.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3450 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3450 3.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3451 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3451 2.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3451 2.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3451 3.jpg",mold,NORMAL
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6371 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6371 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6374 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6374 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6381 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6381 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6382 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6382 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6383 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6383 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6387 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6387 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6390 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6390 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6391 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6391 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6394 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6394 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6405 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6405 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6407 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6407 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6412 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6412 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6416 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6416 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6417 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6417 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6426 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6426 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6430 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6430 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6431 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6431 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6436 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6436 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6439 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6439 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6440 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6440 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6441 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6441 8.jpg",mold,SUSPECT
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6446 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6446 8.jpg",mold,CANNOT_JUDGE
+D-MEND,"mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6448 8.jpg","mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6448 8.jpg",mold,CANNOT_JUDGE

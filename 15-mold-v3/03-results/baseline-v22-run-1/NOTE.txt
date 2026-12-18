@@ -1,0 +1,1 @@
+HARNESS NOTE: baseline_v22.py read a non-existent attribute (verdict instead of status), so per-photo.csv stores the full result repr. status-summary.json was parsed from those saved strings (status=...); no rerun, no model/threshold change. The v2.2 check is deterministic fixed code.

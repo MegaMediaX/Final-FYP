@@ -23,3 +23,9 @@ Protocol written and under independent Opus review; data downloading. No model t
 | search-repos | Haiku | Zenodo/Figshare/Kaggle/Roboflow search | .../02-repositories.md (found Zenodo 20260929) | done |
 | search-papers | Haiku | papers and GitHub | .../03-papers-github.md | done |
 | protocol review | Opus | adversarial review of PASS-CRITERIA before data is opened | 05-reviews/opus-protocol-review.md | running |
+
+
+## Status 2026-12-18 (final)
+- Locked test scored once: `03-results/locked-run-1`. Verdict: in-domain gates met, cross-domain FAIL, overall NOT PASSED. See `04-reports/FINAL-REPORT.md`.
+- Selection and training: `03-results/cv`, `SELECTION.json`, `FROZEN.txt`. Baseline v2.2: `03-results/baseline-v22-run-2` (run-1 was a disclosed harness failure).
+- Helpers used: Opus 1 (final audit pending), Sonnet 1, Haiku 3.
