@@ -20,8 +20,8 @@ An Opus review was done on the firmware proposals and the Wi-Fi design (`09-firm
 
 ## 2. Honest limits
 
-- **No real chamber data yet.** All mold results are on synthetic images or public photos with AI-made labels. They show the software runs, not that it detects mold: on public real photos it failed to discriminate. They do not show it detects mold in your box.
-- **Thresholds are guesses** for your camera, light and box. Only five values were tuned (on synthetic data).
+- **No real chamber data, and none is planned.** Marven decided (2026-12-18) that the mold work is a proof of concept on public data only; no chamber or box photo will be used. All mold results are on synthetic images or public photos (some with AI-made labels). They show the software runs and what a healthy-only detector can do on public data, not that it detects mold: v2.2 failed to discriminate on public real photos. Nothing says the detector works in your box, and it is not validated for it.
+- **Thresholds are guesses** for any real camera, light and box, and will stay so. Only five values were tuned (on synthetic data).
 - **Nothing was compiled, uploaded or run on any board.** The 12 diffs apply cleanly as text to a copy of your file; they are untested. The camera firmware was never run either.
 - **Single-photo check is weak.** On held-out public mold photos it flagged mold in only 2 of 57 green-mold photos (recall 3.5%, AI labels, other cameras). On 75 healthy Agaricus photos from a farm (M18K) it raised 0 false suspects, but those photos are not from your camera. On the held-out HF set the flag rate was higher on no-mold photos (10%, 4/40) than on green-mold photos (3.5%, 2/57), so the check does not discriminate. The old single-photo green rule fired on 65% of healthy photos, so it is not usable by itself. Treat photo-check as a prototype.
 - **Cobweb / white mold is watch-only.** Colour and shape alone cannot tell it from healthy white mycelium at this camera resolution.
@@ -30,11 +30,11 @@ An Opus review was done on the firmware proposals and the Wi-Fi design (`09-firm
 
 ## 3. What we need from you (checklist)
 
-- [ ] **Camera: lock white balance and exposure** (auto settings change colours between photos and break the colour rules). Recommendation only: you own the camera firmware.
+- [ ] **Camera: locking white balance and exposure** is a recommendation for your own use of the camera (auto settings change colours between photos); the mold part of the FYP does not depend on it. You own the camera firmware.
 - [ ] **Firmware fixes: read `09-firmware-review/README.md`**, then on a COPY of your file apply one proposal at a time, compile, bench-check it (each note says how), keep your current file as the fallback. There are 12 diffs (`01`..`12`); `all-fixes.diff` is a reading convenience, not a ready bundle. Bench checks that run the pump need it submerged with the outlet in a container; cooler checks need the hot-side fan on. Priority order is in the README table.
 - [ ] **Before enabling Wi-Fi:** apply proposals 02, 04 and 09 first (see `11-wifi-design/spec.md`).
-- [ ] **Real chamber photos:** healthy mushrooms and any mold you can safely photograph, same angle and same light, with a printed black/white reference card in view if you can. Later, a time-lapse (hourly is enough). Without these, no threshold means anything.
-- [ ] **Log casing and watering events** with times (`events.csv`), so the detector can ignore them.
+- [x] **Real chamber photos: not needed.** The mold part is now a public-data proof of concept (`15-mold-v3/04-reports/POC-REPORT.md`); we are not asking you for chamber photos, and the mold results must not be quoted as chamber results.
+- [ ] **Log casing and watering events** with times (`events.csv`) only if you run the box for your own checks; the FYP mold results do not need them.
 - [ ] **Repo access:** Marven needs your `Fyp-balamand` repo URL or username. We would push to a separate branch only, never main, never merge.
 - [ ] **Open decisions, as recommendations for you and Marven:** whether resets less than 3 min apart should stay silent (no cooling) and less than 10 min apart no watering (README note); log the reset reason at boot; CO2 bench check of the first 3 min (proposal 09); one probe out of the soil is still wrong (note 08); `save_photos.py` writes ERROR text into the JPEG when the camera stalls (the new reader handles it); the camera protocol choice (`CAPTURE` is the one carrying image bytes); `software.md` is older than your firmware.
 
@@ -42,13 +42,13 @@ An Opus review was done on the firmware proposals and the Wi-Fi design (`09-firm
 
 An independent reviewer marked the project as **major revisions**. Its main point: the software is well tested, but there is almost no evidence from the physical box. The parts that need you:
 
-- [ ] **Bench evidence is the biggest gap.** Run plan steps 2-6 and 8 with serial logging on, and give Marven the raw logs. Minimum: one multi-hour AUTO run (T / RH / CO2 in band), one pull-down curve, and photos from the real ESP32-CAM. `10-data-logging` turns a capture into a pass/fail table (`python -m fyplog --replay capture.txt --out out/`).
+- [ ] **Bench evidence for the control box is the biggest gap** (hardware, your decision; not related to mold). Run plan steps 2-6 and 8 with serial logging on, and give Marven the raw logs. Minimum: one multi-hour AUTO run (T / RH / CO2 in band) and one pull-down curve. `10-data-logging` turns a capture into a pass/fail table (`python -m fyplog --replay capture.txt --out out/`). Photos from the ESP32-CAM are no longer needed for the mold results.
 - [ ] **Compile check of the diffs.** Only with your OK: a compile-only check on a copy (no board), then the bench check in each proposal note. A Python model that shares the reader's mistakes is not proof.
-- [ ] **Three cheap camera facts** that remove guesses from the detector: one real CAM1 JPEG (quantisation tables), one photo of a printed calibration grid, one static-scene capture (noise).
+- [x] **Three camera facts** (real CAM1 JPEG, calibration grid photo, static-scene capture) were meant to remove guesses from the v2.2 detector. They are no longer requested: v2.2 stays an unvalidated prototype on assumed values.
 - [ ] **Design decision record.** The 4 Dec brief (1 ESP32, PTC heater, no Peltier) and the current build (2 boards, Peltier) are not reconciled anywhere. Please write one page: which design, when, why. Also pick one camera protocol and name who did which part (the examiner asks).
 - [ ] **Say which parts are yours.** Marven's report will carry an AI-use and contribution statement; tell him what you designed, wired, wrote and tested.
 
-Mold detection is described honestly as "designed and verified on synthetic data; not validated; weak on public real photos". Do not quote its numbers as real-world accuracy.
+Mold detection is described honestly as "v2.2: designed and verified on synthetic data, not validated, weak on public real photos; v3: a public-data proof of concept (healthy-only detector passes on one controlled Agaricus cabin data set with about 20 healthy photos, fails on bags, inconclusive or high false alarms elsewhere)". No real chamber was or will be tested. Do not quote its numbers as real-world or chamber accuracy.
 
 ## 4. What Marven will do
 

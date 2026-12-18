@@ -25,9 +25,17 @@ Eight candidates, 5-fold cluster CV on the variant A pool. Pooled cluster AUC 0.
 ## Honest limits and deviations
 - `00-protocol/DEVIATIONS.md` items 1 to 8, including: dHash unusable on Zenodo and M18K (duplicate control by specimen IDs and an embedding check; 13 of 1,302 test photos flagged, de-leaked rows are in result.json and change nothing); D-HF has 4 and 5 test clusters; Mendeley same-bag leakage inflates variant B only; the v2.2 baseline harness failed once (disclosed) and was rerun from fixed code (`baseline-v22-run-2`).
 - D-M18K labels are assumed healthy; D-HF labels are AI-made; D-HF licence Apache-2.0, Zenodo CC BY 4.0, Mendeley CC BY 4.0 as recorded, M18K image licence unconfirmed (local use only).
-- The in-domain data is a controlled enclosed cabin. It says little about open chamber beds.
+- The in-domain data is a controlled enclosed cabin. It says nothing about chamber beds, which are out of scope.
 
 - DEVIATIONS.md was edited after scoring (item 8 appended); its frozen version is commit 27d76cc, so its hash in FROZEN.txt no longer matches the file. Baseline run-1 left a second output folder (`baseline-v22-run-1`, unusable). D-ZEN clusters are mostly single photos (2,351 of 2,729) and sequential frames can sit in TRAIN and TEST; near-frame leakage is checked only by the embedding test. Source shortcuts (cabin, lighting, session) are not excluded. P4 macro-F1 not computed. The Opus audit is `05-reviews/opus-final-audit.md`.
 
-## What still needs real chamber photos
-Human-labelled photos from the real chamber camera (healthy and each disease, several beds, several days and lighting conditions, split by bed or day). Without them the system cannot be called good enough for the chamber. With them, fine-tune the existing model on a TRAIN part and test on held-out beds. The cross-domain failure is the argument for collecting them.
+## Proof of concept on public data (decision 2026-12-18: no real chamber will ever be tested)
+This FYP is a proof of concept on public data only. After the cross-domain FAIL above, a healthy-only detector (bank from N healthy photos of a dataset, threshold from that dataset's VAL, each dataset treated as a "new site") was scored once (`07-proof-of-concept/locked-run-1`). Full table, controls and caveats: `POC-REPORT.md`.
+- D-ZEN PASS: cluster AUC 0.996 / 0.997 / 0.999 for N = 20 / 50 / all, recall 0.99 to 1.00, false alarm 0.04 to 0.06; sufficient N = 20 or fewer.
+- D-MEND FAIL: AUC 0.646 / 0.713 / 0.782, recall 0.12 to 0.19; N curve not reached.
+- D-HF INCONCLUSIVE (4 and 5 clusters). D-M18K: 78 % of healthy photos alarm at N = all, 2 of 3 blocks; the false-alarm level is not met.
+- Controls: a ZEN bank on MEND scores AUC 0.43 (no better than chance); a MEND bank on ZEN scores 0.82.
+- What it shows: on one controlled cabin data set, 20 healthy photos of the same site were enough. What it does not show: anything about a real chamber, beds, drift or another camera. The approach was chosen after the v3 test results had been seen (not blind); timestamps are self-asserted.
+
+## What this work does not claim
+No real chamber photo was or will be used. The system is not validated for any real chamber, and nothing above may be quoted as chamber accuracy. The cross-domain failure and the same-site MEND failure show that a model or bank from public photos does not carry over to another site; this is stated as a limit of the proof of concept, not as a plan to collect chamber photos.
