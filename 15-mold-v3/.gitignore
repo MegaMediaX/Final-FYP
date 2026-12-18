@@ -1,0 +1,5 @@
+.venv/
+01-data/raw/
+*.pt
+*.pth
+__pycache__/
