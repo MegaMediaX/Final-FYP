@@ -16,3 +16,8 @@ Request (Marven, verbatim): "Search for a better way". Scope: approaches that wo
 | research/R4-sensors-farms.md | gas/VOC/CO2/humidity, existing mushroom-farm systems |
 | prototype/ | healthy-only anomaly prototype and results (VAL only) |
 | RANKING.md | final ranked recommendation (Opus) |
+
+## Status 2026-12-18 (done)
+- All research and the prototype are in; Opus synthesis (Opus 3 of 5 used) wrote RANKING.md. Budget used overall: Opus 3, Sonnet 6, Haiku 3.
+- Corrections from the synthesis to the prototype report: its 0.78 is a same-domain VAL score and is NOT comparable to the 0.625 cross-domain TEST score (fair comparison is supervised variant B at 0.893 on the same domain); D-ZEN has 482 photos in 411 clusters, not one photo per cluster; 'greedy coreset better' is weakly supported; 150-200 photos is an extrapolation from one run.
+- The v3 locked TEST was not touched.
