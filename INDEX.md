@@ -23,7 +23,7 @@ Last updated: 2026-12-17
 | `03-status-and-progress/` | Where the project stands now. |
 | `04-remaining-work/` | What is left, prioritised. |
 | `05-research-findings/` | Raw helper-agent reports, one file per source or topic. |
-| `06-deliverables/` | DRAFT report skeleton with literature review, 35 checked references, AI-use statement and design-decision drafts for Marven to edit. Slides/poster not started. |
+| `06-deliverables/` | DRAFT report skeleton with literature review, 35 references (15 content-checked, 20 by record only), AI-use statement and design-decision drafts for Marven to edit. Slides/poster not started. |
 | `07-mold-detection/` | Mold detection: design v1/v2, code, synthetic tests, real-photo labels, reports. Has its own INDEX.md. |
 | `08-control-sim/` | Python model of Ameer's control sketch; reproduces 4 review risks (85 tests, 99.8%). Opus fidelity check in docs/. |
 | `09-firmware-review/` | 12 fix proposals for Ameer as uncompiled .diff files, patched model with 200 tests, doc corrections, forwardable README. Nothing applied to his files. |

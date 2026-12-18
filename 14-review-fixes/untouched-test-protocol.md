@@ -39,7 +39,7 @@ For reference: on the HF held-out scenes the frozen check had scene recall 3/8 (
 3. Run once: `07-mold-detection/03-code/.venv/bin/python 14-review-fixes/analysis/untouched_score.py MANIFEST.csv OUT_DIR` (it checks hashes, refuses a second run in the same OUT_DIR; a different OUT_DIR is a protocol violation unless the first run crashed before writing result.json, and must then be explained).
 4. Report `result.json` and `per-photo.csv` unedited, with the verdict, in the report. A FAIL is not re-run after a code or config change; any later change creates a NEW protocol and a NEW untouched set (U1/U2 are then burned).
 5. If the detector changes (new thresholds, white-balance card), it needs a new, never-seen set; U1 and U2 may be used only once per frozen version.
-Commit id of this protocol: ______ (filled by lead). Commit time: ______.
+Commit id of this protocol: `fb17042066c88240184640b360a9fb703974705b` (committed 2026-12-18T13:27:09+02:00). Amendment 1 and the scorer change: `a998b2d`. Both were pushed to `MegaMediaX/Final-FYP` main on 2026-12-18 (`fe0374d..a998b2d`), so GitHub's push record is the external timestamp for the amendment; `fb17042` was authored locally before that push.
 
 ## 7. Known limits that remain
 No physical chamber and no human labels exist today (see remaining-human-items.md). U1 is from other farms/cameras (domain shift); U2 does not exist yet. The M18K sample is a development/evaluation set (single farm, healthy only) and is NOT untouched.
@@ -60,5 +60,5 @@ Reason: the examiner's re-review (12-academic-review/review-2.md, N1 and N2) fou
 | 14-review-fixes/analysis/untouched_score.py (scorer, AMENDED 2026-12-18; supersedes the 85ea127d... row in section 4) | 0dd8e61fd14a952114ace4b30a319bb04a344d6134fd7cd123ad3842c8e8373d |
 
 The five frozen detector files and configs in section 4 are unchanged (hashes re-checked, see CHANGELOG).
-6. **Timestamp caveat.** The commit of this protocol (`fb17042`) and any commit of this amendment exist only in the local repository: they have not been pushed (`main` was ahead of `origin/main`), so the commit time is self-asserted and could be rewritten until the commit is pushed or its hash is sent to the supervisor. The commit id and time fields in section 6 are still blank. Scoring must wait until the amendment is committed and pushed (or its hash sent to the supervisor) and the section 6 fields are filled.
+6. **Timestamp caveat.** The commit of this protocol (`fb17042`) and any commit of this amendment exist only in the local repository: they have not been pushed (`main` was ahead of `origin/main`), so the commit time is self-asserted and could be rewritten until the commit is pushed or its hash is sent to the supervisor. The commit id and time fields in section 6 were filled after the push (see section 6). Scoring must wait until the amendment is committed and pushed (or its hash sent to the supervisor) and the section 6 fields are filled.
 7. The protocol and this amendment were written by the same AI lead session that wrote the scorer. This is acceptable only because no untouched data has been reachable.
