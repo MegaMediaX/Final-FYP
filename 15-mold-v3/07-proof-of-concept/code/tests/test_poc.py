@@ -116,10 +116,10 @@ def test_m18k_report():
 # ---- hashes
 def test_hash_file(tmp_path):
     poc = tmp_path / "poc"; (poc / "code").mkdir(parents=True); v3 = tmp_path / "v3"; (v3 / "01-data/manifests").mkdir(parents=True)
-    files = {"PROTOCOL.md": poc, "code/poc_score.py": poc, "code/poc_lib.py": poc, "code/poc_bank.py": poc,
-             "01-data/manifests/split.csv": v3, "01-data/manifests/leakflags.csv": v3}
+    files = {n: (v3 if n[0].isdigit() else poc) for n in P.REQUIRED_HASHED if not n.startswith("WEIGHTS:")}
     lines = []
     for n, base in files.items():
+        (base / n).parent.mkdir(parents=True, exist_ok=True)
         (base / n).write_text(n); lines.append(f"{P.sha256_file(base / n)}  {n}")
     w = tmp_path / "w.bin"; w.write_text("w"); lines.append(f"{P.sha256_file(w)}  WEIGHTS:resnet50.a1_in1k")
     h = tmp_path / "h.txt"; h.write_text("\n".join(lines))
@@ -155,3 +155,82 @@ def test_greedy_spreads():
     X = torch.cat([torch.zeros(50, 4), torch.ones(1, 4) * 100])
     out = B.greedy(X, 2, 0, "cpu")
     assert (out[:, 0] > 50).any() and (out[:, 0] < 50).any()
+
+
+# ---- review fixes
+def test_threshold_rank_text_matches_code():
+    zen = [((("D", f"c{i}")), 0, float(i)) for i in range(84)]       # n=84: floor(4.2)=4 -> 5th largest = 79
+    assert P.threshold_for(zen)[0] == 79.0
+    mend = [((("D", f"c{i}")), 0, float(i)) for i in range(44)]      # n=44: floor(2.2)=2 -> 3rd largest = 41
+    assert P.threshold_for(mend)[0] == 41.0
+
+
+def _run(rows, sc, deleaked_rows, deleaked_sc, seed):
+    t = 1.0
+    return dict(all=P.metrics(rows, sc, t), deleaked=P.metrics(deleaked_rows, deleaked_sc, t) if deleaked_rows else None,
+                n_bank_photos=20, bank_patches=1, seed=seed)
+
+
+def test_summarize_deleak_one_side_empty_does_not_raise():
+    import poc_score as S
+    rows = [mk("D", f"h{i}", "healthy") for i in range(12)] + [mk("D", f"m{i}", "mold") for i in range(12)]
+    sc = [0.1] * 12 + [5.0] * 12
+    only_healthy = rows[:12]                                           # every positive cluster de-leaked
+    runs = [_run(rows, sc, only_healthy, sc[:12], sd) for sd in range(5)]
+    dom = {"D-X": dict(n_train_healthy_photos=30, banks_all=None,
+                       configs={"20": runs, "50": [], "all": runs[:1]})}
+    out = S.summarize(dom)["D-X"]
+    assert out["per_N"]["20"]["summary_deleaked"] == P.DELEAK_EMPTY_SIDE
+    assert "summary_all" in out["per_N"]["20"]
+    assert out["verdict"]["deleaked"]["verdict"] == P.DELEAK_EMPTY_SIDE
+    only_pos = rows[12:]                                               # every healthy cluster de-leaked
+    runs2 = [_run(rows, sc, only_pos, sc[12:], sd) for sd in range(5)]
+    dom["D-X"]["configs"] = {"20": runs2, "50": [], "all": runs2[:1]}
+    assert S.summarize(dom)["D-X"]["per_N"]["20"]["summary_deleaked"] == P.DELEAK_EMPTY_SIDE
+    both = [_run(rows, sc, rows, sc, sd) for sd in range(5)]           # normal case still summarised
+    dom["D-X"]["configs"] = {"20": both, "50": [], "all": both[:1]}
+    assert isinstance(S.summarize(dom)["D-X"]["per_N"]["20"]["summary_deleaked"], dict)
+
+
+def test_has_both_sides():
+    assert not P.has_both_sides(None)
+    assert not P.has_both_sides(dict(n_pos_clusters=0, n_neg_clusters=3))
+    assert P.has_both_sides(dict(n_pos_clusters=1, n_neg_clusters=1))
+
+
+def test_locked_run_guard(tmp_path):
+    poc = tmp_path
+    assert P.locked_run_guard(poc, poc / "locked-run-1") is None
+    assert "no locked-run" in P.locked_run_guard(poc, poc / "locked-run-1", "locked-run-1")
+    (poc / "locked-run-1").mkdir()
+    assert "already exists" in P.locked_run_guard(poc, poc / "locked-run-1")
+    assert "already exist" in P.locked_run_guard(poc, poc / "locked-run-1b")          # a second folder name is refused
+    assert P.locked_run_guard(poc, poc / "locked-run-2", "locked-run-1") is None     # crash rerun, no result.json
+    (poc / "locked-run-1" / "result.json").write_text("{}")
+    assert "is the run" in P.locked_run_guard(poc, poc / "locked-run-2", "locked-run-1")
+    assert "not an existing" in P.locked_run_guard(poc, poc / "locked-run-2", "locked-run-9")
+
+
+def test_write_order_result_before_photo_csv(tmp_path, monkeypatch):
+    import poc_score as S
+    order = []
+    real = S.os.replace
+    monkeypatch.setattr(S.os, "replace", lambda a, b: (order.append("result"), real(a, b))[1])
+    orig_open = open
+    def spy(f, *a, **k):
+        if str(f).endswith("per-photo.csv"): order.append("csv")
+        return orig_open(f, *a, **k)
+    monkeypatch.setattr("builtins.open", spy)
+    S.write_outputs(tmp_path, {"x": 1}, [])
+    assert order == ["result", "csv"]
+
+
+def test_m18k_s2_line_and_class_testable():
+    rows = [mk("D-M18K", "b1", "healthy") for _ in range(4)] + [mk("D-M18K", "b2", "healthy") for _ in range(4)]
+    r = P.m18k_report(rows, [1] * 8, 5.0)
+    assert r["v3_S2_photo_false_alarm_le_0.15"].startswith("met")
+    r2 = P.m18k_report(rows, [9, 9, 9, 9, 1, 1, 1, 1], 5.0)
+    assert r2["v3_S2_photo_false_alarm_le_0.15"].startswith("not met")
+    rows = [mk("D", f"h{i}", "healthy") for i in range(20)] + [mk("D", f"m{i}", "mold") for i in range(3)]
+    m = P.metrics(rows, [0.0] * 20 + [5.0] * 3, 1.0)
+    assert m["per_class_testable"] == {"mold": False}

@@ -19,6 +19,12 @@ RAW = V3 / "01-data" / "raw"
 CURVE_NS = ("20", "50", "all")
 
 
+def versions():
+    import platform, torch, timm
+    return dict(python=platform.python_version(), torch=torch.__version__, timm=timm.__version__,
+                cuda=torch.version.cuda, gpu=(torch.cuda.get_device_name(0) if torch.cuda.is_available() else None))
+
+
 def clean(o):
     if isinstance(o, dict): return {str(k): clean(v) for k, v in o.items()}
     if isinstance(o, (list, tuple)): return [clean(v) for v in o]
@@ -110,17 +116,21 @@ def summarize(domains):
         for key, runs in res["configs"].items():
             if not runs:
                 d["per_N"][key] = "SKIPPED (fewer healthy TRAIN photos than N)"; continue
-            has_both = all(r["all"]["n_pos_clusters"] and r["all"]["n_neg_clusters"] for r in runs)
+            has_both = all(P.has_both_sides(r["all"]) for r in runs)
             ent = dict(seeds={r["seed"]: dict(all=r["all"], deleaked=r["deleaked"], n_bank_photos=r["n_bank_photos"],
                                               bank_patches=r["bank_patches"]) for r in runs})
             if has_both:
                 ent["summary_all"] = P.summarize_seeds([r["all"] for r in runs])
-                if all(r["deleaked"] for r in runs):
+                if all(P.has_both_sides(r["deleaked"]) for r in runs):
                     ent["summary_deleaked"] = P.summarize_seeds([r["deleaked"] for r in runs])
+                else:
+                    ent["summary_deleaked"] = P.DELEAK_EMPTY_SIDE
             d["per_N"][key] = ent
         full = res["configs"]["all"][0]
         v, why = P.gate_verdict(full["all"]); d["verdict"]["all"] = dict(verdict=v, failed_or_reason=why)
-        if full["deleaked"]:
+        if full["deleaked"] and not P.has_both_sides(full["deleaked"]):
+            d["verdict"]["deleaked"] = dict(verdict=P.DELEAK_EMPTY_SIDE, failed_or_reason=["one side empty after de-leak"])
+        elif full["deleaked"]:
             v2, why2 = P.gate_verdict(full["deleaked"]); d["verdict"]["deleaked"] = dict(verdict=v2, failed_or_reason=why2)
         if v in ("PASS", "FAIL"):
             d["curve"] = P.read_n_curve({k: [r["all"] for r in res["configs"][k]] for k in CURVE_NS if res["configs"].get(k)})
@@ -129,12 +139,13 @@ def summarize(domains):
 
 
 def write_outputs(outdir, result, photo_rows):
-    with open(outdir / "per-photo.csv", "w", newline="") as fh:
-        w = csv.writer(fh); w.writerow(["domain_or_control", "N", "seed", "split", "path", "cluster_key", "cls", "score"])
-        w.writerows(photo_rows)
+    """result.json first (tmp + rename), then per-photo.csv: a folder without result.json holds no score file (M2)."""
     tmp = outdir / "result.json.tmp"
     tmp.write_text(json.dumps(clean(result), indent=1, allow_nan=False))
     os.replace(tmp, outdir / "result.json")
+    with open(outdir / "per-photo.csv", "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["domain_or_control", "N", "seed", "split", "path", "cluster_key", "cls", "score"])
+        w.writerows(photo_rows)
 
 
 def main():
@@ -142,13 +153,15 @@ def main():
     g = ap.add_mutually_exclusive_group()
     g.add_argument("--dry-run", action="store_true"); g.add_argument("--locked", action="store_true")
     g.add_argument("--print-hashes", action="store_true", help="print sha256 lines for the lead to put in PRETRAIN-HASHES.txt")
-    ap.add_argument("--outdir"); ap.add_argument("--hashes", default=str(POC / "PRETRAIN-HASHES.txt"))
+    ap.add_argument("--outdir"); ap.add_argument("--crash-rerun-of", help="locked-run-* folder that crashed before writing result.json")
+    ap.add_argument("--hashes", default=str(POC / "PRETRAIN-HASHES.txt"))
     a = ap.parse_args()
     if a.print_hashes:
         from poc_bank import Extractor
-        for n in ("PROTOCOL.md", "code/poc_score.py", "code/poc_lib.py", "code/poc_bank.py"):
+        for n in ("PROTOCOL.md", "code/poc_score.py", "code/poc_lib.py", "code/poc_bank.py", "code/tests/test_poc.py", "requirements.lock"):
             print(P.sha256_file(POC / n), "", n)
-        for n in ("01-data/manifests/split.csv", "01-data/manifests/leakflags.csv", "02-code/v3lib.py"):
+        for n in ("01-data/manifests/split.csv", "01-data/manifests/leakflags.csv", "02-code/v3lib.py",
+                  "03-results/locked-run-1/result.json", "03-results/baseline-v22-run-2/result.json"):
             print(P.sha256_file(V3 / n), "", n)
         print(P.sha256_file(Extractor.weight_path()), "", "WEIGHTS:resnet50.a1_in1k")
         return
@@ -158,8 +171,9 @@ def main():
     outdir = pathlib.Path(a.outdir)
     if not outdir.is_absolute(): outdir = POC / outdir
     if mode == "locked":
-        if outdir.exists():
-            sys.exit(f"REFUSED: {outdir} already exists (one run per folder; see PROTOCOL section 9)")
+        msg = P.locked_run_guard(POC, outdir, a.crash_rerun_of)
+        if msg:
+            sys.exit(msg)
         from poc_bank import Extractor
         P.check_hash_file(a.hashes, POC, V3, Extractor.weight_path())
         if "02-code/v3lib.py" not in {l.split(None, 1)[1].strip() for l in open(a.hashes) if l.strip() and not l.startswith("#")}:
@@ -188,16 +202,20 @@ def main():
         meta=dict(mode=mode, eval_split=R.eval_split, backbone=R.B.BACKBONE, img=R.B.IMG, coreset_frac=R.B.FRAC, seeds=list(P.SUBSET_SEEDS),
                   boot_B=P.BOOT_B, boot_seed=P.SEED_BOOT, gate=P.GATE, seconds=time.time() - t0,
                   warning=("DRY RUN: VAL only, in-sample threshold, not a result" if mode == "dry" else "LOCKED RUN"),
-                  weight_sha256=P.sha256_file(R.ex.weight_path())),
+                  versions=versions(), weight_sha256=P.sha256_file(R.ex.weight_path())),
         domains=summary, controls=controls, m18k=m18k)
     if mode == "locked":
         cmp_ = {}
         l1 = json.load(open(V3 / "03-results" / "locked-run-1" / "result.json"))
         cmp_["v3_supervised_variantA_D-ZEN"] = l1["A"]["D-ZEN"]; cmp_["v3_supervised_variantB_D-MEND_seen_domain"] = l1["B"]["D-MEND"]
-        cmp_["v3_supervised_variantA_D-MEND_cross_domain_reference"] = l1["A"]["D-MEND"]
         cmp_["v22_baseline_run2"] = json.load(open(V3 / "03-results" / "baseline-v22-run-2" / "result.json"))
-        cmp_["caveat"] = "Reused verbatim, not rescored. v3 supervised models were trained with labelled mold; the healthy-only detector never saw a mold photo."
+        cmp_["caveat"] = ("Reused verbatim, not rescored. v3 supervised models were trained with labelled mold/disease photos; "
+                          "the healthy-only detector never saw a diseased or mold photo (D-ZEN: disease, D-MEND: mold).")
         result["comparison"] = cmp_
+        result["cross_domain_context"] = dict(
+            note="Not part of the in-domain comparison. Both rows are a bank or model built in another domain, scored on D-MEND TEST.",
+            C1_healthy_only_ZEN_bank_on_MEND=controls["ZEN_bank_on_MEND"],
+            v3_supervised_variantA_on_D_MEND=l1["A"]["D-MEND"])
     write_outputs(outdir, result, R.photo_rows)
     log(f"done in {time.time() - t0:.0f}s; wrote result.json, per-photo.csv, run.log")
     if mode == "dry":

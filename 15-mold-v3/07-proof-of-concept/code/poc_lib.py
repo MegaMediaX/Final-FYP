@@ -14,7 +14,9 @@ BOOT_B = 4000
 FA_TARGET = 0.05
 SUBSET_SEEDS = (0, 1, 2, 3, 4)
 SUBSET_SIZES = (20, 50)            # plus "all"
+S2_PHOTO_FA = 0.15                  # old v3 S2 line, reported for D-M18K only, not a gate here (M4)
 GATE = dict(auc=0.85, auc_lo=0.75, recall=0.75, fa=0.20)
+MIN_CLASS_CLUSTERS = 5              # per-class recall with fewer clusters is labelled "not testable" (L5)
 MIN_CLUSTERS_PER_SIDE = 10          # v3 X1 rule: fewer than 10 positive or 10 negative clusters => INCONCLUSIVE
 ALLOWED = {"dry": ("TRAIN", "VAL"), "locked": ("TRAIN", "VAL", "TEST")}
 DOMAINS = ("D-ZEN", "D-MEND", "D-HF", "D-M18K")
@@ -102,6 +104,7 @@ def metrics(rows, scores, t, boot=True):
     for cl in sorted({c[3] for c in pos}):
         sub = [c for c in pos if c[3] == cl]; per[cl] = _rate(sum(c[2] > t for c in sub), len(sub))
     out["per_class_recall"] = per
+    out["per_class_testable"] = {cl: sum(1 for c in pos if c[3] == cl) >= MIN_CLASS_CLUSTERS for cl in per}
     s = np.asarray(scores, float); y = np.asarray([r["pos"] for r in rows])
     ph = dict(n_photos=len(rows))
     ph["auc"] = float(L.auc_mw(s[y == 1], s[y == 0])) if (y == 1).any() and (y == 0).any() else float("nan")
@@ -125,6 +128,14 @@ def leak_clusters_from_csv(path, mode):
             if r["flagged"].strip().lower() == "true":
                 out.add((r["dataset"], r["cluster_key"]))
     return out
+
+
+def has_both_sides(m):
+    """True when a metrics dict (or None) has at least one positive and one healthy cluster."""
+    return bool(m) and bool(m["n_pos_clusters"]) and bool(m["n_neg_clusters"])
+
+
+DELEAK_EMPTY_SIDE = "NOT_APPLICABLE (one side empty after de-leak)"
 
 
 # ---------------------------------------------------------------- gate and curve
@@ -185,9 +196,12 @@ def m18k_report(rows, scores, t):
         blocks.append(dict(block=k[1], n_photos=n, block_score=s, block_alarm=bool(s > t), photo_alarms=int(sum(p > t for p in ps)),
                            photo_alarm_rate=float(np.mean([p > t for p in ps]))))
     s = np.asarray(scores, float)
-    return dict(threshold=t, per_block=blocks, per_day="NOT POSSIBLE: no EXIF, no timestamp in file names; block-to-day mapping unknown",
+    pfa = _rate(int((s > t).sum()), len(s))
+    s2 = "met" if pfa["rate"] <= S2_PHOTO_FA else "not met"
+    return {"v3_S2_photo_false_alarm_le_0.15": f"{s2} (not a gate here; photo-level, photos treated as independent)",
+            **dict(threshold=t, per_block=blocks, per_day="NOT POSSIBLE: no EXIF, no timestamp in file names; block-to-day mapping unknown",
                 block_false_alarm=_rate(sum(b["block_alarm"] for b in blocks), len(blocks)),
-                photo_false_alarm=_rate(int((s > t).sum()), len(s)))
+                photo_false_alarm=pfa)}
 
 
 # ---------------------------------------------------------------- hashes
@@ -199,8 +213,35 @@ def sha256_file(p):
     return h.hexdigest()
 
 
-REQUIRED_HASHED = ("PROTOCOL.md", "code/poc_score.py", "code/poc_lib.py", "code/poc_bank.py",
-                   "01-data/manifests/split.csv", "01-data/manifests/leakflags.csv", "WEIGHTS:resnet50.a1_in1k")
+REQUIRED_HASHED = ("PROTOCOL.md", "code/poc_score.py", "code/poc_lib.py", "code/poc_bank.py", "code/tests/test_poc.py",
+                   "requirements.lock", "02-code/v3lib.py",
+                   "01-data/manifests/split.csv", "01-data/manifests/leakflags.csv",
+                   "03-results/locked-run-1/result.json", "03-results/baseline-v22-run-2/result.json",
+                   "WEIGHTS:resnet50.a1_in1k")
+
+
+def locked_run_guard(poc_root, outdir, crash_rerun_of=None):
+    """One locked run only (M1). Refuse if outdir exists or any locked-run-* folder exists under poc_root, except a
+    declared crash rerun: crash_rerun_of names an existing locked-run-* folder that has no result.json.
+    Returns None when allowed, else the refusal message."""
+    poc_root, outdir = pathlib.Path(poc_root), pathlib.Path(outdir)
+    if outdir.exists():
+        return f"REFUSED: {outdir} already exists (one run per folder; see PROTOCOL section 9)"
+    existing = sorted(p for p in poc_root.glob("locked-run-*") if p.is_dir())
+    if not existing:
+        if crash_rerun_of:
+            return "REFUSED: --crash-rerun-of given but no locked-run-* folder exists"
+        return None
+    if not crash_rerun_of:
+        return f"REFUSED: locked-run folder(s) already exist: {[p.name for p in existing]}; only a declared crash rerun is allowed"
+    crashed = poc_root / crash_rerun_of
+    if crashed not in existing:
+        return f"REFUSED: --crash-rerun-of {crash_rerun_of} is not an existing locked-run-* folder"
+    if (crashed / "result.json").exists():
+        return f"REFUSED: {crash_rerun_of} has result.json, so it is the run, not a crash"
+    if len(existing) > 1:
+        return f"REFUSED: more than one locked-run folder exists: {[p.name for p in existing]}"
+    return None
 
 
 def check_hash_file(hash_file, poc_root, v3root, weight_path):
