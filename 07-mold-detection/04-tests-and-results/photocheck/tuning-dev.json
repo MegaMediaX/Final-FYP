@@ -1,0 +1,578 @@
+[
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8266666666666667,
+  "fs_hf": 0.9,
+  "recall": 0.9788359788359788,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8266666666666667,
+  "fs_hf": 0.8,
+  "recall": 0.9249922191098662,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.2,
+  "fs_hf": 0.5,
+  "recall": 0.6704014939309058,
+  "cj_healthy": 0.2
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.2,
+  "fs_hf": 0.5,
+  "recall": 0.6704014939309058,
+  "cj_healthy": 0.2
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8266666666666667,
+  "fs_hf": 0.9,
+  "recall": 0.9693432928727047,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.775,
+  "recall": 0.8050108932461874,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.013333333333333334,
+  "fs_hf": 0.425,
+  "recall": 0.33644568938686586,
+  "cj_healthy": 0.38666666666666666
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.013333333333333334,
+  "fs_hf": 0.425,
+  "recall": 0.33644568938686586,
+  "cj_healthy": 0.38666666666666666
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8266666666666667,
+  "fs_hf": 0.9,
+  "recall": 0.9693432928727047,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.75,
+  "recall": 0.713507625272331,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.013333333333333334,
+  "fs_hf": 0.35,
+  "recall": 0.08107687519452224,
+  "cj_healthy": 0.24
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.013333333333333334,
+  "fs_hf": 0.35,
+  "recall": 0.08107687519452224,
+  "cj_healthy": 0.24
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8266666666666667,
+  "fs_hf": 0.9,
+  "recall": 0.9461562402738873,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.65,
+  "recall": 0.6671335200746966,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.013333333333333334,
+  "fs_hf": 0.225,
+  "recall": 0.029411764705882353,
+  "cj_healthy": 0.09333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.08,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.013333333333333334,
+  "fs_hf": 0.225,
+  "recall": 0.029411764705882353,
+  "cj_healthy": 0.09333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8266666666666667,
+  "fs_hf": 0.9,
+  "recall": 0.97463429816371,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.75,
+  "recall": 0.8219732337379396,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.05333333333333334,
+  "fs_hf": 0.4,
+  "recall": 0.5326797385620915,
+  "cj_healthy": 0.10666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.05333333333333334,
+  "fs_hf": 0.4,
+  "recall": 0.5326797385620915,
+  "cj_healthy": 0.10666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.9,
+  "recall": 0.9640522875816994,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8,
+  "fs_hf": 0.675,
+  "recall": 0.7807345160286336,
+  "cj_healthy": 0.04
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.325,
+  "recall": 0.30796763149704326,
+  "cj_healthy": 0.16
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.325,
+  "recall": 0.30796763149704326,
+  "cj_healthy": 0.16
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.9,
+  "recall": 0.9598506069094305,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8,
+  "fs_hf": 0.675,
+  "recall": 0.6956115779645192,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.275,
+  "recall": 0.06318082788671024,
+  "cj_healthy": 0.13333333333333333
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.275,
+  "recall": 0.06318082788671024,
+  "cj_healthy": 0.13333333333333333
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.9,
+  "recall": 0.9461562402738873,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8,
+  "fs_hf": 0.65,
+  "recall": 0.6629318394024276,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.175,
+  "recall": 0.025210084033613446,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.1,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.175,
+  "recall": 0.025210084033613446,
+  "cj_healthy": 0.013333333333333334
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.9,
+  "recall": 0.9598506069094305,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8,
+  "fs_hf": 0.7,
+  "recall": 0.7009025832555243,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.325,
+  "recall": 0.2673513849984438,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.005,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.325,
+  "recall": 0.2673513849984438,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.9,
+  "recall": 0.9503579209461562,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8,
+  "fs_hf": 0.675,
+  "recall": 0.6713352007469655,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.2,
+  "recall": 0.037815126050420166,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.01,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.2,
+  "recall": 0.037815126050420166,
+  "cj_healthy": 0.02666666666666667
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.9,
+  "recall": 0.9419545596016184,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8,
+  "fs_hf": 0.65,
+  "recall": 0.6587301587301587,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.125,
+  "recall": 0.01680672268907563,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.015,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.125,
+  "recall": 0.01680672268907563,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.8133333333333334,
+  "fs_hf": 0.9,
+  "recall": 0.9377528789293496,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "suspect",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.8,
+  "fs_hf": 0.65,
+  "recall": 0.6503267973856209,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.04
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.075,
+  "recall": 0.008403361344537815,
+  "cj_healthy": 0.0
+ },
+ {
+  "values": {
+   "evidence.s_min": 0.15,
+   "decision.suspect_frac": 0.03,
+   "dark.policy": "watch",
+   "dark.min_area_frac": 0.08
+  },
+  "fs_m18k": 0.0,
+  "fs_hf": 0.075,
+  "recall": 0.008403361344537815,
+  "cj_healthy": 0.0
+ }
+]

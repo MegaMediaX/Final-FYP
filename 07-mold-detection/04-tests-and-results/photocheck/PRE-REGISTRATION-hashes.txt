@@ -1,0 +1,4 @@
+6afe293c214b170f0795226c22dd739f5dd2907c004784c27dd639ef851e8647  03-code/molddet2/photocheck.yaml
+cd25bbc04c2e9c94e9b652461cc518b635cfe80c4fa43f83e3d2687e3a507756  03-code/molddet2/photocheck.py
+c19526dfc043ea515bdccd20c7505c9ce50ef1c7672740094c8edc83d912b7e5  03-code/photocheck_eval.py
+bd4647bb71204afdbd8131e875151a5ab9cef037b26cc97f4a1bff6e1f5d2a0d  03-code/configs/tuned-cam1.yaml

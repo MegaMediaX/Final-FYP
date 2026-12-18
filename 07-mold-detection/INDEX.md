@@ -26,6 +26,9 @@ Design v1 was built and evaluated (`molddet`), then an Opus critic judged the de
 - v2.2 regression re-score on the same CAM3-5 (NOT independent): all 3 fixed; PAUSED share still about 40% of healthy frames (relabel of suppression). 304 tests pass.
 - Cobweb by colour/shape alone is not realistic at this resolution: reported as a known limit, WATCH-only 'white anomaly'.
 
+## Photo check (single photo, added 2026-12-18)
+NORMAL / SUSPECT / CANNOT_JUDGE from one photo, regions drawn, never an alarm: `python -m molddet2.photocheck PHOTO --out DIR` (03-code/molddet2/photocheck.py, README in 03-code). Report `05-reports/photo-check-report.md`, results `04-tests-and-results/photocheck/`. Held-out: healthy Agaricus (M18K sample) 0/75 false-SUSPECT (CI 0-4.8 %), but green-mold recall only 2/57 photos (1 of 6 scenes): prototype, poor recall. Old single-photo green rule fired on 49/75 healthy. 338 tests pass.
+
 ## Labels (04-tests-and-results/hf-labels/)
 `labels-01..10.csv` (Haiku first pass), `labels-merged.csv`, `spotcheck-*.md` (Opus), `recheck-1..5.csv` (Sonnet), `labels-clean.csv` + `labels-clean-summary.md` (final, with dup groups). Status of every label: AI-labelled, unverified by a human.
 

@@ -28,7 +28,9 @@ Last updated: 2026-12-17
 | `08-control-sim/` | Python model of Ameer's control sketch; reproduces 4 review risks (85 tests, 99.8%). Opus fidelity check in docs/. |
 | `09-firmware-review/` | 12 fix proposals for Ameer as uncompiled .diff files, patched model with 198 tests, doc corrections, forwardable README. Nothing applied to his files. |
 | `10-data-logging/` | Serial ALL/CTRL log parser, CSV, plots, 21 pass/fail checks for plan steps 2-6, 8 (102 tests, 98%). Never opens a serial port. |
-| `11-wifi-design/` | Recommended read-only Wi-Fi status design for Ameer, JSON schema, localhost mock server (99 tests, 99%). |
+| `11-wifi-design/` | Recommended read-only Wi-Fi status design for Ameer, JSON schema, localhost mock server (127 tests, 99%). |
+| `12-academic-review/` | Independent examiner-style review of all the work (verdict, ranked issues, fixes). Report only. |
+| `HANDOFF-AMEER.md` | Plain handoff for Ameer: what was built, honest limits, checklist, how to run tests. NOT sent. |
 | `99-archive/` | Superseded material. |
 
 ## Autonomous run (started 2026-12-17 19:06 UTC, deadline 2026-12-18 19:06 UTC)

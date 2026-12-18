@@ -1,0 +1,190 @@
+set,scene,split,file,status,reasons,kinds,flagged_frac,watch,old_green_rule
+hf_no_mold,G001,held,IMG20230519140627_01.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 5.0%), watch only;dark brown patch 12.2%, watch only;dark brown patch 6.9%, watch only",False
+hf_no_mold,G001,held,IMG20230519140629_01.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 2.3%), watch only;dark black patch 13.8%, watch only;dark brown patch 8.9%, watch only",True
+hf_mold_green,G003,held,IMG20230519140905.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 3.8%), watch only",True
+hf_mold_green,G003,held,IMG20230519140907.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 3.4%), watch only",True
+hf_mold_green,G003,held,IMG20230519140911.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 3.7%), watch only",True
+hf_mold_green,G003,held,IMG20230519140917.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 5.3%), watch only;dark black patch 7.9%, watch only",True
+hf_mold_green,G003,held,IMG20230519140925.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 2.8%), watch only",True
+hf_mold_green,G004,held,IMG20230519141043.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.009397786458333333,,True
+hf_mold_green,G004,held,IMG20230519141047.jpg,NORMAL,,,0,"dark black patch 4.8%, watch only",True
+hf_mold_green,G004,held,IMG20230519141054.jpg,NORMAL,,,0,"dark black patch 7.7%, watch only",True
+hf_mold_green,G004,held,IMG20230519141057.jpg,NORMAL,,,0,,True
+hf_no_mold,G006,held,IMG20230519141432.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 15.3%), watch only;dark black patch 9.1%, watch only",False
+hf_no_mold,G006,held,IMG20230519141433.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 19.6%), watch only",False
+hf_no_mold,G006,held,IMG20230519141440.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 20.0%), watch only;dark black patch 5.4%, watch only",False
+hf_no_mold,G006,held,IMG20230519141455.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.5%), watch only;dark black patch 27.9%, watch only",False
+hf_no_mold,G007,held,IMG20230519141501.jpg,NORMAL,,,0,"dark brown patch 12.9%, watch only;dark black patch 4.4%, watch only",True
+hf_no_mold,G007,held,IMG20230519141502.jpg,NORMAL,,,0,"dark brown patch 14.7%, watch only;dark black patch 9.1%, watch only",True
+hf_no_mold,G007,held,IMG20230519141504.jpg,NORMAL,,,0,"dark black patch 11.6%, watch only;dark brown patch 7.4%, watch only;dark black patch 4.4%, watch only",True
+hf_mold_green,G007,held,IMG20230519141508.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 7.5%), watch only;dark black patch 8.8%, watch only",True
+hf_mold_green,G007,held,IMG20230519141510.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 10.2%), watch only;dark black patch 4.2%, watch only",True
+hf_mold_green,G007,held,IMG20230519141511.jpg,CANNOT_JUDGE,borderline_evidence,teal;green,0.006700280414150129,"white anomaly (pale fuzzy area 6.0%), watch only;dark black patch 9.2%, watch only",True
+hf_mold_green,G007,held,IMG20230519141512.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.5%), watch only;dark black patch 6.3%, watch only;dark black patch 5.8%, watch only",True
+hf_mold_green,G007,held,IMG20230519141513.jpg,NORMAL,,,0.003096578891708968,"white anomaly (pale fuzzy area 7.8%), watch only;dark black patch 9.1%, watch only;dark black patch 5.9%, watch only",True
+hf_mold_green,G007,held,IMG20230519141514.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 7.2%), watch only;dark black patch 11.4%, watch only;dark black patch 4.5%, watch only",True
+hf_mold_green,G007,held,IMG20230519141515.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.005926498323554065,"dark black patch 9.8%, watch only",True
+hf_mold_green,G007,held,IMG20230519141516.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.011744900627615063,"dark black patch 18.6%, watch only",True
+hf_mold_green,G007,held,IMG20230519141517.jpg,SUSPECT,,teal;teal;green,0.015844414893617022,"white anomaly (pale fuzzy area 4.9%), watch only;dark black patch 6.6%, watch only;dark black patch 5.0%, watch only",True
+hf_mold_green,G007,held,IMG20230519141519.jpg,NORMAL,,,0.0030293367346938774,"white anomaly (pale fuzzy area 5.6%), watch only;dark black patch 5.4%, watch only;dark black patch 4.1%, watch only",True
+hf_mold_green,G007,held,IMG20230519141520.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 7.5%), watch only;dark black patch 11.0%, watch only;dark black patch 4.1%, watch only",True
+hf_mold_green,G007,held,IMG20230519141521.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.00797801906779661,"white anomaly (pale fuzzy area 4.3%), watch only;dark black patch 14.5%, watch only;dark black patch 4.5%, watch only",True
+hf_mold_green,G007,held,IMG20230519141523.jpg,SUSPECT,,teal;teal,0.021808451641526175,"white anomaly (pale fuzzy area 9.5%), watch only;dark black patch 8.4%, watch only;dark black patch 6.4%, watch only",True
+hf_mold_green,G007,held,IMG20230519141524.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.004674234807864165,"white anomaly (pale fuzzy area 5.4%), watch only;dark black patch 13.9%, watch only;dark black patch 8.6%, watch only;dark black patch 4.2%, watch only",True
+hf_mold_green,G007,held,IMG20230519141524_01.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 5.0%), watch only;dark black patch 10.3%, watch only;dark black patch 9.7%, watch only",True
+hf_mold_green,G007,held,IMG20230519141526.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 10.2%), watch only;dark black patch 12.8%, watch only;dark black patch 8.1%, watch only",True
+hf_mold_green,G007,held,IMG20230519141526_01.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 11.9%), watch only;dark black patch 4.8%, watch only",True
+hf_mold_green,G007,held,IMG20230519141529.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 9.8%), watch only;dark black patch 10.9%, watch only;dark black patch 8.6%, watch only",True
+hf_mold_green,G007,held,IMG20230519141529_01.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 9.3%), watch only;dark black patch 12.4%, watch only;dark black patch 9.3%, watch only",True
+hf_mold_green,G007,held,IMG20230519141530.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 5.4%), watch only;dark black patch 12.3%, watch only;dark black patch 7.3%, watch only",True
+hf_no_mold,G007,held,IMG20230519141545.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 10.8%), watch only;dark black patch 12.7%, watch only",False
+hf_no_mold,G007,held,IMG20230519141548.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 2.6%), watch only;dark black patch 13.3%, watch only",False
+hf_mold_green,G007,held,IMG20230519141549.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 2.5%), watch only;dark black patch 12.3%, watch only",False
+hf_mold_green,G007,held,IMG20230519141550.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 7.6%), watch only;dark black patch 14.1%, watch only",False
+hf_mold_green,G009,held,IMG20230519141701.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.013522392767031119,"white anomaly (pale fuzzy area 8.1%), watch only;dark brown patch 8.9%, watch only",True
+hf_mold_green,G009,held,IMG20230519141713.jpg,NORMAL,,,0,"dark black patch 16.5%, watch only",True
+hf_mold_green,G009,held,IMG20230519141716.jpg,NORMAL,,,0,"dark black patch 13.6%, watch only",True
+hf_mold_green,G009,held,IMG20230519141720.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 9.1%), watch only;dark black patch 13.3%, watch only",True
+hf_mold_green,G009,held,IMG20230519141722.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.0065983952702702705,"white anomaly (pale fuzzy area 15.7%), watch only;dark black patch 6.0%, watch only",True
+hf_mold_green,G009,held,IMG20230519141725.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.009154240693739425,"white anomaly (pale fuzzy area 8.8%), watch only;dark black patch 8.9%, watch only",True
+hf_mold_green,G009,held,IMG20230519141727.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.0066819158976510066,"white anomaly (pale fuzzy area 8.0%), watch only;dark black patch 8.2%, watch only",True
+hf_mold_green,G009,held,IMG20230519141732.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.009954531118587047,"white anomaly (pale fuzzy area 7.6%), watch only;dark black patch 7.0%, watch only",True
+hf_mold_green,G009,held,IMG20230519141750.jpg,NORMAL,,,0,,True
+hf_mold_green,G009,held,IMG20230519141752.jpg,NORMAL,,,0.003281380862646566,,True
+hf_mold_green,G009,held,IMG20230519141755.jpg,NORMAL,,,0,,True
+hf_mold_green,G013,held,IMG20230519142302.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 2.6%), watch only",True
+hf_mold_green,G013,held,IMG20230519142307.jpg,NORMAL,,,0,"dark black patch 6.8%, watch only",False
+hf_mold_green,G013,held,IMG20230519142309.jpg,NORMAL,,,0,"dark black patch 7.2%, watch only",False
+hf_mold_green,G013,held,IMG20230519142311.jpg,NORMAL,,,0,"dark black patch 18.6%, watch only",True
+hf_mold_green,G013,held,IMG20230519142317.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 2.5%), watch only;dark black patch 10.3%, watch only;dark black patch 9.5%, watch only",True
+hf_mold_green,G013,held,IMG20230519142326.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 12.7%), watch only",True
+hf_mold_green,G013,held,IMG20230519142328.jpg,NORMAL,,,0,"dark black patch 9.6%, watch only;dark black patch 6.4%, watch only",True
+hf_mold_green,G013,held,IMG20230519142330.jpg,NORMAL,,,0,,True
+hf_mold_green,G013,held,IMG20230519142331.jpg,NORMAL,,,0.0031321854096989965,"dark brown patch 5.8%, watch only",True
+hf_mold_green,G013,held,IMG20230519142333.jpg,NORMAL,,,0,"dark brown patch 5.2%, watch only",True
+hf_mold_green,G013,held,IMG20230519142334.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.007925052966101695,"dark brown patch 5.0%, watch only;dark black patch 5.0%, watch only;dark black patch 4.4%, watch only;dark black patch 4.2%, watch only",True
+hf_mold_green,G013,held,IMG20230519142340.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.0038865546218487396,"dark brown patch 4.7%, watch only",True
+hf_mold_green,G013,held,IMG20230519142341.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.004310569699499165,,True
+hf_mold_green,G013,held,IMG20230519142348.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.009114583333333334,"dark black patch 6.7%, watch only",True
+hf_no_mold,G016,held,IMG20230519142600.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 3.8%), watch only;dark black patch 9.8%, watch only",False
+hf_no_mold,G016,held,IMG20230519142604.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 10.8%), watch only;dark black patch 13.6%, watch only",True
+hf_no_mold,G016,held,IMG20230519142609.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 5.7%), watch only;dark black patch 20.9%, watch only",True
+hf_no_mold,G016,held,IMG20230519142614.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.008108927065767284,"white anomaly (pale fuzzy area 4.1%), watch only;dark black patch 7.1%, watch only;dark black patch 6.4%, watch only",True
+hf_no_mold,G016,held,IMG20230519142640.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 7.3%), watch only;dark black patch 5.6%, watch only;dark black patch 5.6%, watch only",True
+hf_no_mold,G016,held,IMG20230519142641.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 7.3%), watch only;dark black patch 5.0%, watch only",True
+hf_no_mold,G016,held,IMG20230519142643.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.2%), watch only;dark black patch 5.4%, watch only;dark black patch 4.8%, watch only",True
+hf_no_mold,G016,held,IMG20230519142659.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 5.8%), watch only;dark black patch 5.6%, watch only",True
+hf_no_mold,G018,held,IMG20230519142838.jpg,SUSPECT,,teal;teal,0.016224701132550336,"white anomaly (pale fuzzy area 12.4%), watch only;dark black patch 13.3%, watch only;dark brown patch 5.4%, watch only",True
+hf_no_mold,G018,held,IMG20230519142843.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.0060222725358045496,"dark black patch 22.0%, watch only;dark black patch 4.8%, watch only",True
+hf_mold_green,G019,held,IMG20230519143023.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.9%), watch only;dark black patch 15.1%, watch only",False
+hf_no_mold,G022,held,IMG20230519172215.jpg,SUSPECT,,teal;teal,0.032527620623398805,"white anomaly (pale fuzzy area 6.7%), watch only;dark black patch 19.3%, watch only",True
+hf_no_mold,G022,held,IMG20230519172217.jpg,SUSPECT,,teal;teal,0.024276204564666105,"white anomaly (pale fuzzy area 4.6%), watch only;dark black patch 19.9%, watch only",True
+hf_no_mold,G023,held,IMG20230519172350.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.0%), watch only;dark black patch 13.1%, watch only;dark brown patch 7.2%, watch only",True
+hf_no_mold,G023,held,IMG20230519172353.jpg,NORMAL,,,0,"dark black patch 5.9%, watch only;dark black patch 5.2%, watch only",True
+hf_no_mold,G023,held,IMG20230519172357.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.9%), watch only;dark black patch 10.4%, watch only;dark black patch 7.8%, watch only",False
+hf_no_mold,G024,held,IMG20230519172400.jpg,NORMAL,,,0,"dark black patch 18.2%, watch only;dark black patch 13.4%, watch only",True
+hf_no_mold,G024,held,IMG20230519172403.jpg,NORMAL,,,0,"dark black patch 30.6%, watch only",True
+hf_no_mold,G024,held,IMG20230519172434.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.010940972222222222,"dark black patch 21.3%, watch only;dark black patch 8.3%, watch only",True
+hf_no_mold,G024,held,IMG20230519172437.jpg,SUSPECT,,teal,0.015250997340425532,"dark black patch 22.3%, watch only;dark black patch 9.2%, watch only",True
+hf_no_mold,G024,held,IMG20230519172442.jpg,NORMAL,,,0,"dark black patch 28.0%, watch only;dark black patch 7.1%, watch only",True
+hf_mold_dark,G024,held,IMG20230519172454.jpg,SUSPECT,,teal;teal,0.06294588414634146,"dark black patch 6.4%, watch only;dark black patch 5.7%, watch only;dark black patch 5.7%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172502.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.005429082401032702,"dark black patch 28.1%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172509.jpg,SUSPECT,,teal;teal;teal;green,0.02298210816062176,"dark black patch 16.9%, watch only;dark black patch 9.0%, watch only;dark black patch 4.8%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172526.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 2.0%), watch only;dark black patch 32.8%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172531.jpg,NORMAL,,,0,"dark black patch 29.7%, watch only;dark black patch 6.1%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172531_01.jpg,NORMAL,,,0,"dark black patch 28.7%, watch only;dark black patch 6.6%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172533.jpg,CANNOT_JUDGE,too_dark,,,,True
+hf_mold_dark,G025,held,IMG20230519172534.jpg,NORMAL,,,0,"dark black patch 39.6%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172537.jpg,NORMAL,,,0,"dark black patch 32.6%, watch only;dark black patch 12.6%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172539.jpg,CANNOT_JUDGE,borderline_evidence,teal;teal,0.012626515324794144,"dark black patch 43.8%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172540.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.7%), watch only;dark black patch 44.0%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172545.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 6.4%), watch only;dark black patch 10.5%, watch only;dark black patch 8.2%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172547.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.0077172256097560975,"dark black patch 41.3%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172548.jpg,CANNOT_JUDGE,borderline_evidence,teal,0.007219624596340151,"dark black patch 37.2%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172551.jpg,SUSPECT,,teal;teal;teal,0.027262292654028436,"dark black patch 8.3%, watch only;dark black patch 6.2%, watch only",True
+hf_mold_dark,G025,held,IMG20230519172552.jpg,CANNOT_JUDGE,too_dark,,,,True
+hf_mold_dark,G025,held,IMG20230519172559.jpg,SUSPECT,,teal;teal,0.020351855573419078,"dark black patch 39.2%, watch only",True
+hf_no_mold,G026,held,IMG20230519172635.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.3%), watch only;dark black patch 7.3%, watch only;dark black patch 6.2%, watch only",False
+hf_no_mold,G026,held,IMG20230519172636.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 3.1%), watch only;dark black patch 11.8%, watch only;dark black patch 6.7%, watch only",False
+hf_no_mold,G026,held,IMG20230519172644.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 4.8%), watch only;dark black patch 9.8%, watch only;dark black patch 9.6%, watch only",True
+hf_no_mold,G026,held,IMG20230519172653.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 14.0%), watch only;dark black patch 16.8%, watch only;dark black patch 10.4%, watch only",False
+hf_no_mold,G027,held,IMG20230519172701.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 11.6%), watch only;dark black patch 15.4%, watch only;dark black patch 9.1%, watch only",False
+hf_no_mold,G027,held,IMG20230519172709.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 19.6%), watch only;dark black patch 11.2%, watch only;dark black patch 10.7%, watch only;dark black patch 8.9%, watch only",False
+hf_no_mold,G027,held,IMG20230519172742.jpg,NORMAL,,,0,"dark black patch 10.3%, watch only",True
+hf_no_mold,G028,held,IMG20230519172809.jpg,NORMAL,,,0,"dark black patch 13.6%, watch only;dark black patch 11.0%, watch only;dark black patch 9.9%, watch only;dark black patch 7.2%, watch only;dark black patch 6.1%, watch only;dark black patch 5.8%, watch only",False
+hf_no_mold,G028,held,IMG20230519172919.jpg,NORMAL,,,0,"white anomaly (pale fuzzy area 18.8%), watch only",False
+m18k_healthy,M18K,held,DSCF0259.JPG,NORMAL,,,0,"dark black patch 38.1%, watch only;dark black patch 29.7%, watch only",True
+m18k_healthy,M18K,held,DSCF0273.JPG,NORMAL,,,0,"dark black patch 70.1%, watch only",True
+m18k_healthy,M18K,held,DSCF0287.JPG,NORMAL,,,0,"dark black patch 38.9%, watch only;dark black patch 31.7%, watch only",False
+m18k_healthy,M18K,held,DSCF0301.JPG,NORMAL,,,0,"dark black patch 38.6%, watch only;dark black patch 31.9%, watch only",True
+m18k_healthy,M18K,held,DSCF0315.JPG,NORMAL,,,0,"dark black patch 70.5%, watch only",True
+m18k_healthy,M18K,held,DSCF0329.JPG,NORMAL,,,0,"dark black patch 39.5%, watch only;dark black patch 31.9%, watch only",True
+m18k_healthy,M18K,held,DSCF0343.JPG,NORMAL,,,0,"dark black patch 38.7%, watch only;dark black patch 32.4%, watch only",True
+m18k_healthy,M18K,held,DSCF0358.JPG,NORMAL,,,0,"dark black patch 38.3%, watch only;dark black patch 32.4%, watch only",False
+m18k_healthy,M18K,held,DSCF0372.JPG,NORMAL,,,0,"dark black patch 70.8%, watch only",False
+m18k_healthy,M18K,held,DSCF0386.JPG,NORMAL,,,0,"dark black patch 70.0%, watch only",True
+m18k_healthy,M18K,held,DSCF0400.JPG,NORMAL,,,0,"dark black patch 35.4%, watch only;dark black patch 35.1%, watch only",False
+m18k_healthy,M18K,held,DSCF0414.JPG,NORMAL,,,0,"dark black patch 34.4%, watch only;dark black patch 32.3%, watch only",False
+m18k_healthy,M18K,held,DSCF0428.JPG,NORMAL,,,0,"dark black patch 34.8%, watch only;dark black patch 31.6%, watch only",True
+m18k_healthy,M18K,held,DSCF0442.JPG,NORMAL,,,0,"dark black patch 34.8%, watch only;dark black patch 31.7%, watch only",False
+m18k_healthy,M18K,held,DSCF0457.JPG,NORMAL,,,0,"dark black patch 31.2%, watch only",False
+m18k_healthy,M18K,held,DSCF0683.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 7.4%), watch only;dark black patch 23.3%, watch only;dark black patch 14.5%, watch only",True
+m18k_healthy,M18K,held,DSCF0697.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 7.9%), watch only;dark black patch 23.0%, watch only;dark black patch 14.0%, watch only",True
+m18k_healthy,M18K,held,DSCF0711.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 3.3%), watch only;dark black patch 27.9%, watch only;dark black patch 21.1%, watch only",True
+m18k_healthy,M18K,held,DSCF0725.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.6%), watch only;dark black patch 27.4%, watch only;dark black patch 22.4%, watch only",True
+m18k_healthy,M18K,held,DSCF0739.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.6%), watch only;dark black patch 26.1%, watch only;dark black patch 18.0%, watch only",True
+m18k_healthy,M18K,held,DSCF0754.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 3.6%), watch only;dark black patch 25.8%, watch only;dark black patch 16.4%, watch only",True
+m18k_healthy,M18K,held,DSCF0768.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 3.5%), watch only;dark black patch 26.8%, watch only;dark black patch 15.6%, watch only",True
+m18k_healthy,M18K,held,DSCF0782.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 3.9%), watch only;dark black patch 26.0%, watch only;dark black patch 13.2%, watch only",True
+m18k_healthy,M18K,held,DSCF0796.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.0%), watch only;dark black patch 25.9%, watch only;dark black patch 12.5%, watch only",True
+m18k_healthy,M18K,held,DSCF0810.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.5%), watch only;dark black patch 25.1%, watch only;dark black patch 12.1%, watch only",True
+m18k_healthy,M18K,held,DSCF0824.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 5.3%), watch only;dark black patch 25.3%, watch only;dark black patch 11.5%, watch only",True
+m18k_healthy,M18K,held,DSCF0838.JPG,NORMAL,,,0,"dark black patch 33.1%, watch only",True
+m18k_healthy,M18K,held,DSCF0852.JPG,NORMAL,,,0,"dark black patch 33.3%, watch only",True
+m18k_healthy,M18K,held,DSCF0867.JPG,NORMAL,,,0,"dark black patch 33.9%, watch only;dark black patch 22.7%, watch only",True
+m18k_healthy,M18K,held,DSCF0881.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 2.1%), watch only;dark black patch 33.6%, watch only",True
+m18k_healthy,M18K,held,DSCF1107.JPG,NORMAL,,,0,"dark black patch 30.2%, watch only",True
+m18k_healthy,M18K,held,DSCF1121.JPG,NORMAL,,,0,"dark black patch 32.2%, watch only",False
+m18k_healthy,M18K,held,DSCF1135.JPG,NORMAL,,,0,"dark black patch 34.3%, watch only;dark black patch 33.5%, watch only",False
+m18k_healthy,M18K,held,DSCF1149.JPG,NORMAL,,,0,"dark black patch 39.5%, watch only;dark black patch 32.5%, watch only",False
+m18k_healthy,M18K,held,DSCF1164.JPG,NORMAL,,,0,"dark black patch 37.5%, watch only;dark black patch 34.2%, watch only",False
+m18k_healthy,M18K,held,DSCF1178.JPG,NORMAL,,,0,"dark black patch 69.9%, watch only",False
+m18k_healthy,M18K,held,DSCF1192.JPG,NORMAL,,,0,"dark black patch 70.7%, watch only",True
+m18k_healthy,M18K,held,DSCF1206.JPG,NORMAL,,,0,"dark black patch 68.0%, watch only",True
+m18k_healthy,M18K,held,DSCF1220.JPG,NORMAL,,,0,"dark black patch 68.0%, watch only",False
+m18k_healthy,M18K,held,DSCF1234.JPG,NORMAL,,,0,"dark black patch 39.4%, watch only;dark black patch 27.8%, watch only",False
+m18k_healthy,M18K,held,DSCF1248.JPG,NORMAL,,,0,"dark black patch 39.6%, watch only;dark black patch 26.9%, watch only",True
+m18k_healthy,M18K,held,DSCF1263.JPG,NORMAL,,,0,"dark black patch 39.0%, watch only;dark black patch 26.3%, watch only",False
+m18k_healthy,M18K,held,DSCF1277.JPG,NORMAL,,,0,"dark black patch 39.0%, watch only;dark black patch 26.2%, watch only",False
+m18k_healthy,M18K,held,DSCF1291.JPG,NORMAL,,,0,"dark black patch 37.6%, watch only;dark black patch 26.1%, watch only",True
+m18k_healthy,M18K,held,DSCF1305.JPG,NORMAL,,,0,"dark black patch 39.7%, watch only;dark black patch 25.7%, watch only",True
+m18k_healthy,M18K,held,DSCF1531.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.9%), watch only",True
+m18k_healthy,M18K,held,DSCF1545.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.7%), watch only",True
+m18k_healthy,M18K,held,DSCF1559.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.8%), watch only",True
+m18k_healthy,M18K,held,DSCF1574.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.9%), watch only",True
+m18k_healthy,M18K,held,DSCF1588.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 5.1%), watch only",True
+m18k_healthy,M18K,held,DSCF1602.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 5.5%), watch only",True
+m18k_healthy,M18K,held,DSCF1616.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.7%), watch only;dark black patch 5.1%, watch only",True
+m18k_healthy,M18K,held,DSCF1630.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.5%), watch only",True
+m18k_healthy,M18K,held,DSCF1644.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.6%), watch only",True
+m18k_healthy,M18K,held,DSCF1658.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 5.2%), watch only",True
+m18k_healthy,M18K,held,DSCF1673.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.5%), watch only",True
+m18k_healthy,M18K,held,DSCF1687.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 3.8%), watch only;dark black patch 4.3%, watch only",True
+m18k_healthy,M18K,held,DSCF1701.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 4.1%), watch only",False
+m18k_healthy,M18K,held,DSCF1715.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 3.0%), watch only",True
+m18k_healthy,M18K,held,DSCF1729.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 2.6%), watch only",True
+m18k_healthy,M18K,held,DSCF1955.JPG,NORMAL,,,0,,False
+m18k_healthy,M18K,held,DSCF1970.JPG,NORMAL,,,0,,False
+m18k_healthy,M18K,held,DSCF1984.JPG,NORMAL,,,0,,False
+m18k_healthy,M18K,held,DSCF1998.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 9.7%), watch only",True
+m18k_healthy,M18K,held,DSCF2012.JPG,NORMAL,,,0,,False
+m18k_healthy,M18K,held,DSCF2026.JPG,NORMAL,,,0,,True
+m18k_healthy,M18K,held,DSCF2040.JPG,NORMAL,,,0,,True
+m18k_healthy,M18K,held,DSCF2054.JPG,NORMAL,,,0,"dark black patch 31.4%, watch only",True
+m18k_healthy,M18K,held,DSCF2069.JPG,NORMAL,,,0,,True
+m18k_healthy,M18K,held,DSCF2083.JPG,NORMAL,,,0,,False
+m18k_healthy,M18K,held,DSCF2097.JPG,NORMAL,,,0,"dark black patch 35.1%, watch only",False
+m18k_healthy,M18K,held,DSCF2111.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 2.0%), watch only",False
+m18k_healthy,M18K,held,DSCF2125.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 2.7%), watch only;dark black patch 33.4%, watch only",False
+m18k_healthy,M18K,held,DSCF2139.JPG,NORMAL,,,0,"white anomaly (pale fuzzy area 3.1%), watch only",True
+m18k_healthy,M18K,held,DSCF2153.JPG,NORMAL,,,0,"dark black patch 35.3%, watch only",False

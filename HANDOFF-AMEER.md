@@ -1,0 +1,98 @@
+# Handoff for Ameer (hardware / firmware owner)
+
+From Marven's software helpers. Date: 2026-12-18. **Nothing here touched your repo, your boards or your firmware.** Everything below is files on Marven's laptop and in the private `Final-FYP` repo. The firmware is yours; every item is a recommendation.
+
+## 1. What was built, and where
+
+All paths are inside `Final-FYP/`. Test counts were run on the Nitro laptop.
+
+| Package | What it is | Tests |
+|---|---|---|
+| `07-mold-detection/03-code/molddet2/` (v2.2) | Laptop-side mold detector: compares photos over time on an 8x6 grid, growth rate as the main signal, watering/fog/lighting gates, white anomaly = WATCH only. Chapter draft: `07-mold-detection/05-reports/mold-detection-report.md`. | 338 pass (304 detector + 34 photo-check) |
+| `07-mold-detection/03-code/molddet2/photocheck.py` | One photo in -> NORMAL / SUSPECT / CANNOT_JUDGE, suspect regions drawn on the picture, never a hard alarm. Report: `05-reports/photo-check-report.md`. | included above |
+| `07-mold-detection/06-integration/` | Reads the camera board's serial stream, saves photos, feeds the detector, and a browser viewer. | 48 pass |
+| `08-control-sim/` | Python model of your `automatic_control_code.ino` used to find unusual-situation behaviour. | 85 pass |
+| `09-firmware-review/` | 12 fix proposals (`proposals/NN-*.md` + `.diff`), `all-fixes.diff`, doc corrections, and a patched Python model. Start with `09-firmware-review/README.md`. | 200 pass (model only) |
+| `10-data-logging/` | Parses serial logs and runs 21 pass/fail checks for the plan steps. | 102 pass |
+| `11-wifi-design/` | Design for a read-only status page + JSON (`GET /`, `GET /status`), farm Wi-Fi with a WPA2 AP fallback, plus a mock server on localhost. Spec: `11-wifi-design/spec.md`. | 127 pass |
+
+An Opus review was done on the firmware proposals and the Wi-Fi design (`09-firmware-review/opus-review.md`, `11-wifi-design/opus-review.md`) and its findings are already folded in.
+
+## 2. Honest limits
+
+- **No real chamber data yet.** All mold results are on synthetic images or public photos with AI-made labels. They show the software pipeline works, not that it detects mold in your box.
+- **Thresholds are guesses** for your camera, light and box. Only five values were tuned (on synthetic data).
+- **Nothing was compiled, uploaded or run on any board.** The 12 diffs apply cleanly as text to a copy of your file; they are untested. The camera firmware was never run either.
+- **Single-photo check is weak.** On held-out public mold photos it flagged mold in only 2 of 57 green-mold photos (recall 3.5%, AI labels, other cameras). On 75 healthy Agaricus photos from a farm (M18K) it raised 0 false suspects, but those photos are not from your camera. The old single-photo green rule fired on 65% of healthy photos, so it is not usable by itself. Treat photo-check as a prototype.
+- **Cobweb / white mold is watch-only.** Colour and shape alone cannot tell it from healthy white mycelium at this camera resolution.
+- **Time-lapse results are synthetic:** 0 false alarms in 41 simulated camera-weeks, green/teal mold found 18/18 (median 4 h). The detector is paused during watering, about 40% of healthy frames in watered runs.
+- Millimetre areas rest on a guessed lens scale; timestamps use the laptop's receive time; the JPEG assumptions (libjpeg q80) are not verified.
+
+## 3. What we need from you (checklist)
+
+- [ ] **Camera: lock white balance and exposure** (auto settings change colours between photos and break the colour rules). Recommendation only: you own the camera firmware.
+- [ ] **Firmware fixes: read `09-firmware-review/README.md`**, then on a COPY of your file apply one proposal at a time, compile, bench-check it (each note says how), keep your current file as the fallback. There are 12 diffs (`01`..`12`); `all-fixes.diff` is a reading convenience, not a ready bundle. Bench checks that run the pump need it submerged with the outlet in a container; cooler checks need the hot-side fan on. Priority order is in the README table.
+- [ ] **Before enabling Wi-Fi:** apply proposals 02, 04 and 09 first (see `11-wifi-design/spec.md`).
+- [ ] **Real chamber photos:** healthy mushrooms and any mold you can safely photograph, same angle and same light, with a printed black/white reference card in view if you can. Later, a time-lapse (hourly is enough). Without these, no threshold means anything.
+- [ ] **Log casing and watering events** with times (`events.csv`), so the detector can ignore them.
+- [ ] **Repo access:** Marven needs your `Fyp-balamand` repo URL or username. We would push to a separate branch only, never main, never merge.
+- [ ] **Open decisions, as recommendations for you and Marven:** whether resets less than 3 min apart should stay silent (no cooling) and less than 10 min apart no watering (README note); log the reset reason at boot; CO2 bench check of the first 3 min (proposal 09); one probe out of the soil is still wrong (note 08); `save_photos.py` writes ERROR text into the JPEG when the camera stalls (the new reader handles it); the camera protocol choice (`CAPTURE` is the one carrying image bytes); `software.md` is older than your firmware.
+
+### From the independent examiner review (`12-academic-review/review.md`)
+
+An independent reviewer marked the project as **major revisions**. Its main point: the software is well tested, but there is almost no evidence from the physical box. The parts that need you:
+
+- [ ] **Bench evidence is the biggest gap.** Run plan steps 2-6 and 8 with serial logging on, and give Marven the raw logs. Minimum: one multi-hour AUTO run (T / RH / CO2 in band), one pull-down curve, and photos from the real ESP32-CAM. `10-data-logging` turns a capture into a pass/fail table (`python -m fyplog --replay capture.txt --out out/`).
+- [ ] **Compile check of the diffs.** Only with your OK: a compile-only check on a copy (no board), then the bench check in each proposal note. A Python model that shares the reader's mistakes is not proof.
+- [ ] **Three cheap camera facts** that remove guesses from the detector: one real CAM1 JPEG (quantisation tables), one photo of a printed calibration grid, one static-scene capture (noise).
+- [ ] **Design decision record.** The 4 Dec brief (1 ESP32, PTC heater, no Peltier) and the current build (2 boards, Peltier) are not reconciled anywhere. Please write one page: which design, when, why. Also pick one camera protocol and name who did which part (the examiner asks).
+- [ ] **Say which parts are yours.** Marven's report will carry an AI-use and contribution statement; tell him what you designed, wired, wrote and tested.
+
+Mold detection is described honestly as "designed and verified on synthetic data; not validated; weak on public real photos". Do not quote its numbers as real-world accuracy.
+
+## 4. What Marven will do
+
+- Spot-check the AI-made labels of the public mold-photo test split by hand.
+- Download the Mendeley mushroom-disease zip himself (the server was too slow for the helpers) so healthy-photo tests can use it.
+- Decide whether the README for you says an AI helper wrote it, and what gets pushed where.
+
+## 5. How to run each package's tests on a laptop
+
+Python 3.10+ with `pytest`. Each package has its own virtual environment; create it once, then run from that folder.
+
+```bash
+# Mold detector + photo-check
+cd Final-FYP/07-mold-detection/03-code
+python -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pytest tests -q            # 338 pass
+
+# Integration (serial stream reader, viewer data); needs pillow, pytest
+cd Final-FYP/07-mold-detection/06-integration
+python -m pytest -q                            # 48 pass
+
+# Control simulator
+cd Final-FYP/08-control-sim
+python -m pytest -q                            # 85 pass
+
+# Firmware proposals (Python model of your code, not the firmware)
+cd Final-FYP/09-firmware-review/model-patched
+python -I -m pytest -q                         # 200 pass
+
+# Data logging
+cd Final-FYP/10-data-logging
+python -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pytest -q                  # 102 pass
+
+# Wi-Fi mock (needs pytest and jsonschema)
+cd Final-FYP/11-wifi-design
+python -m pytest -q                            # 127 pass
+```
+
+If a folder's `INDEX.md` gives a different command, follow that one. None of these tests touches a board or the network beyond localhost.
+
+## Where to look first
+
+1. `09-firmware-review/README.md` (your firmware, ranked).
+2. `11-wifi-design/spec.md` (Wi-Fi design and open questions).
+3. `07-mold-detection/INDEX.md` (detector, results, limits).
+4. `INDEX.md` (everything else).

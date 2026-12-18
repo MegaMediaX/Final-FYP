@@ -1,0 +1,36 @@
+# FROZEN photo-check config v1 (tuned on the dev split only)
+size:
+- 640
+- 480
+gates:
+  dark_luma: 0.1
+  clip_frac: 0.25
+  blur_lapvar: 15.0
+  cast_ratio: 8.0
+  min_valid_frac: 0.6
+  green_dominated: 0.35
+evidence:
+  s_max: 0.6
+  gain_cap: 4.0
+  open_px: 3
+  close_px: 9
+  min_region_frac: 0.003
+  teal_hue_from: 150
+  s_min: 0.15
+dark:
+  policy: watch
+  rel: 0.45
+  window: 101
+  black_v_max: 0.2
+  brown_s_min: 0.3
+  brown_hue_lo: 10
+  brown_hue_hi: 50
+  min_area_frac: 0.04
+decision:
+  suspect_frac: 0.015
+  normal_frac: 0.00375
+white:
+  v_min: 0.7
+  s_max: 0.12
+  texture_min: 6.0
+  watch_frac: 0.02

@@ -1,0 +1,386 @@
+{
+ "frozen_sha256": "584ccbf76931177933a25e7285cc3e383cf5c36b1e611dfd618d0b6fe0367393",
+ "held": {
+  "hf_mold_dark": {
+   "n": 17,
+   "NORMAL": {
+    "k": 7,
+    "n": 17,
+    "rate": 0.4117647058823529,
+    "ci": [
+     0.184,
+     0.671
+    ]
+   },
+   "SUSPECT": {
+    "k": 4,
+    "n": 17,
+    "rate": 0.23529411764705882,
+    "ci": [
+     0.068,
+     0.499
+    ]
+   },
+   "CANNOT_JUDGE": {
+    "k": 6,
+    "n": 17,
+    "rate": 0.35294117647058826,
+    "ci": [
+     0.142,
+     0.617
+    ]
+   },
+   "scenes": {
+    "G024": {
+     "n": 1,
+     "suspect": 1,
+     "cannot_judge": 0,
+     "recall": 1.0
+    },
+    "G025": {
+     "n": 16,
+     "suspect": 3,
+     "cannot_judge": 6,
+     "recall": 0.1875
+    }
+   },
+   "mean_scene_recall": 0.59375,
+   "scenes_with_any_suspect": 2
+  },
+  "hf_mold_green": {
+   "n": 57,
+   "NORMAL": {
+    "k": 40,
+    "n": 57,
+    "rate": 0.7017543859649122,
+    "ci": [
+     0.566,
+     0.816
+    ]
+   },
+   "SUSPECT": {
+    "k": 2,
+    "n": 57,
+    "rate": 0.03508771929824561,
+    "ci": [
+     0.004,
+     0.121
+    ]
+   },
+   "CANNOT_JUDGE": {
+    "k": 15,
+    "n": 57,
+    "rate": 0.2631578947368421,
+    "ci": [
+     0.155,
+     0.397
+    ]
+   },
+   "scenes": {
+    "G003": {
+     "n": 5,
+     "suspect": 0,
+     "cannot_judge": 0,
+     "recall": 0.0
+    },
+    "G004": {
+     "n": 4,
+     "suspect": 0,
+     "cannot_judge": 1,
+     "recall": 0.0
+    },
+    "G007": {
+     "n": 22,
+     "suspect": 2,
+     "cannot_judge": 5,
+     "recall": 0.09090909090909091
+    },
+    "G009": {
+     "n": 11,
+     "suspect": 0,
+     "cannot_judge": 5,
+     "recall": 0.0
+    },
+    "G013": {
+     "n": 14,
+     "suspect": 0,
+     "cannot_judge": 4,
+     "recall": 0.0
+    },
+    "G019": {
+     "n": 1,
+     "suspect": 0,
+     "cannot_judge": 0,
+     "recall": 0.0
+    }
+   },
+   "mean_scene_recall": 0.015151515151515152,
+   "scenes_with_any_suspect": 1
+  },
+  "hf_no_mold": {
+   "n": 40,
+   "NORMAL": {
+    "k": 33,
+    "n": 40,
+    "rate": 0.825,
+    "ci": [
+     0.672,
+     0.927
+    ]
+   },
+   "SUSPECT": {
+    "k": 4,
+    "n": 40,
+    "rate": 0.1,
+    "ci": [
+     0.028,
+     0.237
+    ]
+   },
+   "CANNOT_JUDGE": {
+    "k": 3,
+    "n": 40,
+    "rate": 0.075,
+    "ci": [
+     0.016,
+     0.204
+    ]
+   }
+  },
+  "m18k_healthy": {
+   "n": 75,
+   "NORMAL": {
+    "k": 75,
+    "n": 75,
+    "rate": 1.0,
+    "ci": [
+     0.952,
+     1.0
+    ]
+   },
+   "SUSPECT": {
+    "k": 0,
+    "n": 75,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.048
+    ]
+   },
+   "CANNOT_JUDGE": {
+    "k": 0,
+    "n": 75,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.048
+    ]
+   }
+  },
+  "old_green_rule_fired": {
+   "hf_mold_dark": {
+    "k": 17,
+    "n": 17,
+    "rate": 1.0,
+    "ci": [
+     0.805,
+     1.0
+    ]
+   },
+   "hf_no_mold": {
+    "k": 24,
+    "n": 40,
+    "rate": 0.6,
+    "ci": [
+     0.433,
+     0.751
+    ]
+   },
+   "m18k_healthy": {
+    "k": 49,
+    "n": 75,
+    "rate": 0.6533333333333333,
+    "ci": [
+     0.535,
+     0.76
+    ]
+   },
+   "hf_mold_green": {
+    "k": 52,
+    "n": 57,
+    "rate": 0.9122807017543859,
+    "ci": [
+     0.807,
+     0.971
+    ]
+   }
+  }
+ },
+ "dev": {
+  "hf_mold_green": {
+   "n": 86,
+   "NORMAL": {
+    "k": 59,
+    "n": 86,
+    "rate": 0.686046511627907,
+    "ci": [
+     0.577,
+     0.782
+    ]
+   },
+   "SUSPECT": {
+    "k": 4,
+    "n": 86,
+    "rate": 0.046511627906976744,
+    "ci": [
+     0.013,
+     0.115
+    ]
+   },
+   "CANNOT_JUDGE": {
+    "k": 23,
+    "n": 86,
+    "rate": 0.26744186046511625,
+    "ci": [
+     0.178,
+     0.374
+    ]
+   },
+   "scenes": {
+    "G002": {
+     "n": 2,
+     "suspect": 0,
+     "cannot_judge": 0,
+     "recall": 0.0
+    },
+    "G005": {
+     "n": 34,
+     "suspect": 4,
+     "cannot_judge": 13,
+     "recall": 0.11764705882352941
+    },
+    "G010": {
+     "n": 27,
+     "suspect": 0,
+     "cannot_judge": 7,
+     "recall": 0.0
+    },
+    "G011": {
+     "n": 17,
+     "suspect": 0,
+     "cannot_judge": 0,
+     "recall": 0.0
+    },
+    "G012": {
+     "n": 2,
+     "suspect": 0,
+     "cannot_judge": 1,
+     "recall": 0.0
+    },
+    "G014": {
+     "n": 1,
+     "suspect": 0,
+     "cannot_judge": 1,
+     "recall": 0.0
+    },
+    "G020": {
+     "n": 3,
+     "suspect": 0,
+     "cannot_judge": 1,
+     "recall": 0.0
+    }
+   },
+   "mean_scene_recall": 0.01680672268907563,
+   "scenes_with_any_suspect": 1
+  },
+  "hf_no_mold": {
+   "n": 40,
+   "NORMAL": {
+    "k": 26,
+    "n": 40,
+    "rate": 0.65,
+    "ci": [
+     0.483,
+     0.794
+    ]
+   },
+   "SUSPECT": {
+    "k": 5,
+    "n": 40,
+    "rate": 0.125,
+    "ci": [
+     0.042,
+     0.268
+    ]
+   },
+   "CANNOT_JUDGE": {
+    "k": 9,
+    "n": 40,
+    "rate": 0.225,
+    "ci": [
+     0.108,
+     0.385
+    ]
+   }
+  },
+  "m18k_healthy": {
+   "n": 75,
+   "NORMAL": {
+    "k": 75,
+    "n": 75,
+    "rate": 1.0,
+    "ci": [
+     0.952,
+     1.0
+    ]
+   },
+   "SUSPECT": {
+    "k": 0,
+    "n": 75,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.048
+    ]
+   },
+   "CANNOT_JUDGE": {
+    "k": 0,
+    "n": 75,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.048
+    ]
+   }
+  },
+  "old_green_rule_fired": {
+   "hf_no_mold": {
+    "k": 27,
+    "n": 40,
+    "rate": 0.675,
+    "ci": [
+     0.509,
+     0.814
+    ]
+   },
+   "m18k_healthy": {
+    "k": 62,
+    "n": 75,
+    "rate": 0.8266666666666667,
+    "ci": [
+     0.722,
+     0.904
+    ]
+   },
+   "hf_mold_green": {
+    "k": 75,
+    "n": 86,
+    "rate": 0.872093023255814,
+    "ci": [
+     0.783,
+     0.934
+    ]
+   }
+  }
+ }
+}

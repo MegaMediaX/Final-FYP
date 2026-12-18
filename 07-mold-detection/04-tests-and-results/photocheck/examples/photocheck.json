@@ -1,0 +1,238 @@
+[
+ {
+  "file": "IMG20230519141517.jpg",
+  "status": "SUSPECT",
+  "reasons": [],
+  "regions": [
+   {
+    "kind": "teal",
+    "area_frac": 0.00855,
+    "bbox": [
+     227,
+     379,
+     363,
+     438
+    ]
+   },
+   {
+    "kind": "teal",
+    "area_frac": 0.00421,
+    "bbox": [
+     161,
+     321,
+     263,
+     347
+    ]
+   },
+   {
+    "kind": "green",
+    "area_frac": 0.00309,
+    "bbox": [
+     0,
+     61,
+     19,
+     164
+    ]
+   }
+  ],
+  "watch": [
+   "white anomaly (pale fuzzy area 4.9%), watch only",
+   "dark black patch 6.6%, watch only",
+   "dark black patch 5.0%, watch only"
+  ],
+  "metrics": {
+   "median_luma": 0.3098,
+   "clip_frac": 0.00475,
+   "blur_lapvar": 587.46691,
+   "cast_ratio": 1.39615,
+   "valid_frac": 0.97917,
+   "green_frac": 0.02727,
+   "raw_green_frac": 0.01919,
+   "flagged_frac": 0.01584
+  }
+ },
+ {
+  "file": "IMG20230519141043.jpg",
+  "status": "CANNOT_JUDGE",
+  "reasons": [
+   "borderline_evidence"
+  ],
+  "regions": [
+   {
+    "kind": "teal",
+    "area_frac": 0.00528,
+    "bbox": [
+     597,
+     195,
+     640,
+     251
+    ]
+   },
+   {
+    "kind": "teal",
+    "area_frac": 0.00412,
+    "bbox": [
+     442,
+     312,
+     497,
+     363
+    ]
+   }
+  ],
+  "watch": [],
+  "metrics": {
+   "median_luma": 0.41961,
+   "clip_frac": 0.0,
+   "blur_lapvar": 218.23275,
+   "cast_ratio": 1.66301,
+   "valid_frac": 1.0,
+   "green_frac": 0.01163,
+   "raw_green_frac": 0.00185,
+   "flagged_frac": 0.0094
+  }
+ },
+ {
+  "file": "IMG20230519140905.jpg",
+  "status": "NORMAL",
+  "reasons": [],
+  "regions": [],
+  "watch": [
+   "white anomaly (pale fuzzy area 3.8%), watch only"
+  ],
+  "metrics": {
+   "median_luma": 0.4,
+   "clip_frac": 0.00239,
+   "blur_lapvar": 418.79697,
+   "cast_ratio": 1.56497,
+   "valid_frac": 0.9875,
+   "green_frac": 0.00057,
+   "raw_green_frac": 0.00126,
+   "flagged_frac": 0.0
+  }
+ },
+ {
+  "file": "IMG20230519142838.jpg",
+  "status": "SUSPECT",
+  "reasons": [],
+  "regions": [
+   {
+    "kind": "teal",
+    "area_frac": 0.00929,
+    "bbox": [
+     156,
+     0,
+     347,
+     49
+    ]
+   },
+   {
+    "kind": "teal",
+    "area_frac": 0.00693,
+    "bbox": [
+     407,
+     0,
+     519,
+     41
+    ]
+   }
+  ],
+  "watch": [
+   "white anomaly (pale fuzzy area 12.4%), watch only",
+   "dark black patch 13.3%, watch only",
+   "dark brown patch 5.4%, watch only"
+  ],
+  "metrics": {
+   "median_luma": 0.28627,
+   "clip_frac": 0.00089,
+   "blur_lapvar": 485.94542,
+   "cast_ratio": 1.0636,
+   "valid_frac": 0.99333,
+   "green_frac": 0.02678,
+   "raw_green_frac": 0.02664,
+   "flagged_frac": 0.01622
+  }
+ },
+ {
+  "file": "IMG20230519140627_01.jpg",
+  "status": "NORMAL",
+  "reasons": [],
+  "regions": [],
+  "watch": [
+   "white anomaly (pale fuzzy area 5.0%), watch only",
+   "dark brown patch 12.2%, watch only",
+   "dark brown patch 6.9%, watch only"
+  ],
+  "metrics": {
+   "median_luma": 0.29412,
+   "clip_frac": 0.00012,
+   "blur_lapvar": 470.48645,
+   "cast_ratio": 1.49963,
+   "valid_frac": 1.0,
+   "green_frac": 3e-05,
+   "raw_green_frac": 0.00051,
+   "flagged_frac": 0.0
+  }
+ },
+ {
+  "file": "DSCF0259.JPG",
+  "status": "NORMAL",
+  "reasons": [],
+  "regions": [],
+  "watch": [
+   "dark black patch 38.1%, watch only",
+   "dark black patch 29.7%, watch only"
+  ],
+  "metrics": {
+   "median_luma": 0.29412,
+   "clip_frac": 0.05167,
+   "blur_lapvar": 3506.80099,
+   "cast_ratio": 1.05431,
+   "valid_frac": 0.68083,
+   "green_frac": 0.00045,
+   "raw_green_frac": 0.00755,
+   "flagged_frac": 0.0
+  }
+ },
+ {
+  "file": "IMG20230519172454.jpg",
+  "status": "SUSPECT",
+  "reasons": [],
+  "regions": [
+   {
+    "kind": "teal",
+    "area_frac": 0.04972,
+    "bbox": [
+     291,
+     0,
+     640,
+     199
+    ]
+   },
+   {
+    "kind": "teal",
+    "area_frac": 0.01322,
+    "bbox": [
+     286,
+     283,
+     318,
+     480
+    ]
+   }
+  ],
+  "watch": [
+   "dark black patch 6.4%, watch only",
+   "dark black patch 5.7%, watch only",
+   "dark black patch 5.7%, watch only"
+  ],
+  "metrics": {
+   "median_luma": 0.22353,
+   "clip_frac": 0.00231,
+   "blur_lapvar": 478.29226,
+   "cast_ratio": 1.27298,
+   "valid_frac": 0.85417,
+   "green_frac": 0.06519,
+   "raw_green_frac": 0.04697,
+   "flagged_frac": 0.06295
+  }
+ }
+]

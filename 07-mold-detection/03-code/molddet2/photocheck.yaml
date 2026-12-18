@@ -1,0 +1,40 @@
+# Photo check (single photo) thresholds. Every value is a GUESS for the real chamber camera (no real mold time-lapse exists).
+# Defined before any scoring (see 05-reports/photo-check-report.md); only the keys marked [DEV] may be tuned, on the development split.
+size: [640, 480]                 # photo is resized to this before analysis (same as the detector)
+
+gates:                           # any failing gate -> CANNOT_JUDGE
+  dark_luma: 0.10                # median grey / 255 below this: too_dark
+  clip_frac: 0.25                # share of pixels with any channel >= pixel.clip_level: overexposed
+  blur_lapvar: 15.0              # variance of Laplacian of grey at 640x480 below this: blurry
+  cast_ratio: 8.0                # max/min grey-world gain above this: colour_cast (brown beds legitimately give about 3)
+  min_valid_frac: 0.60           # share of valid 16 px sub-cells below this: too_few_valid
+  green_dominated: 0.35          # share of valid image that is green/teal above this: green_dominated (white balance not trusted)
+
+evidence:
+  s_max: 0.60                    # pixels more saturated than this are vivid objects (labels, plastic), not mold
+  gain_cap: 4.0                  # grey-world gains are limited to [1/cap, cap]
+  open_px: 3                     # morphological opening of pixel masks
+  close_px: 9                    # morphological closing of pixel masks
+  min_region_frac: 0.003         # a region smaller than this share of the valid image is ignored
+  teal_hue_from: 150             # degrees; green hue below, teal / blue-green at or above (green rule covers 80-200)
+  s_min: 0.10                    # [DEV] green pixel saturation floor (default 0.10 as molddet2)
+
+dark:                            # brown / black patches that are much darker than their surroundings
+  policy: suspect                # [DEV] suspect: counts toward SUSPECT; watch: reported only
+  rel: 0.45                      # pixel luma below this fraction of its 101 px neighbourhood mean
+  window: 101
+  black_v_max: 0.20              # re-encoded value below this and saturation < brown_s_min: black
+  brown_s_min: 0.30
+  brown_hue_lo: 10
+  brown_hue_hi: 50
+  min_area_frac: 0.04            # [DEV] share of valid image
+
+decision:
+  suspect_frac: 0.015            # [DEV] flagged area / valid area at or above: SUSPECT
+  normal_frac: 0.004             # flagged area below this: NORMAL; between the two: CANNOT_JUDGE borderline_evidence
+
+white:                           # white anomaly: WATCH note only, never changes the status
+  v_min: 0.70
+  s_max: 0.12
+  texture_min: 6.0               # mean |Laplacian| of grey in a 16 px cell
+  watch_frac: 0.02               # share of valid image

@@ -1,0 +1,2 @@
+584ccbf76931177933a25e7285cc3e383cf5c36b1e611dfd618d0b6fe0367393  photocheck-v1.yaml
+chosen: {"values": {"evidence.s_min": 0.15, "decision.suspect_frac": 0.015, "dark.policy": "watch", "dark.min_area_frac": 0.04}, "fs_m18k": 0.0, "fs_hf": 0.125, "recall": 0.01680672268907563, "cj_healthy": 0.0}
