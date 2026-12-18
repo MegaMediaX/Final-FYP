@@ -3,3 +3,7 @@
 *.pt
 *.pth
 __pycache__/
+*.npy
+03-results/cache/
+03-results/features/
+03-results/models/

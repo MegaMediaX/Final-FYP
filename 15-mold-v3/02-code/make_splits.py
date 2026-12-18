@@ -13,18 +13,21 @@ def split_for(dataset, cls, keys):
     for i, k in enumerate(order):
         out[k] = "TRAIN" if i < n_train else ("VAL" if i < n_train + n_val else "TEST")
     return out
+def grp(r):
+    # optional `cls_split` column (D-MEND three-folder stratification); absent/empty -> plain cls, unchanged behaviour
+    return r.get("cls_split") or r["cls"]
 def main(clusters_csv, outdir):
     rows = list(csv.DictReader(open(clusters_csv)))
     by = collections.defaultdict(set)
-    for r in rows: by[(r["dataset"], r["cls"])].add(r["cluster_key"])
+    for r in rows: by[(r["dataset"], grp(r))].add(r["cluster_key"])
     assign = {}
     for (ds, cls), keys in by.items():
         for k, s in split_for(ds, cls, keys).items(): assign[(ds, cls, k)] = s
     outdir = pathlib.Path(outdir); outdir.mkdir(parents=True, exist_ok=True)
     with open(outdir / "split.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["dataset", "cluster_key", "cls", "path", "split"])
-        for r in rows: w.writerow([r["dataset"], r["cluster_key"], r["cls"], r["path"], assign[(r["dataset"], r["cls"], r["cluster_key"])]])
-    test = sorted(f'{r["dataset"]}|{r["path"]}' for r in rows if assign[(r["dataset"], r["cls"], r["cluster_key"])] == "TEST")
+        for r in rows: w.writerow([r["dataset"], r["cluster_key"], r["cls"], r["path"], assign[(r["dataset"], grp(r), r["cluster_key"])]])
+    test = sorted(f'{r["dataset"]}|{r["path"]}' for r in rows if assign[(r["dataset"], grp(r), r["cluster_key"])] == "TEST")
     h = hashlib.sha256("\n".join(test).encode()).hexdigest()
     (outdir / "SPLIT-HASHES.txt").write_text(f"sha256 of sorted TEST path list ({len(test)} photos): {h}\n")
     cnt = collections.Counter((ds, cls, s) for (ds, cls, k), s in assign.items())
