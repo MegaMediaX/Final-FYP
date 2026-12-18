@@ -89,7 +89,11 @@ def main(manifest, outdir):
         "auc_lower_gt_0.5": lo > MIN_AUC_LOWER,
         "cannot_judge_le_max": cj <= MAX_CANNOT_JUDGE,
     }
-    verdict = "PASS" if all(checks.values()) else "FAIL"
+    # Protocol criterion 1 / amendment 2026-12-18: too few clusters (including zero mold clusters) = INCONCLUSIVE, not FAIL.
+    if not checks["enough_clusters"]:
+        verdict = "INCONCLUSIVE"
+    else:
+        verdict = "PASS" if all(checks.values()) else "FAIL"
     out = {"verdict": verdict, "checks": checks, "mold_clusters": len(mold), "no_mold_clusters": len(nom),
            "scene_recall": scene_recall, "nomold_cluster_false_suspect": nom_cluster_fp,
            "nomold_photo_false_suspect": nom_photo_fp, "auc": point, "auc_boot95_lower": lo,

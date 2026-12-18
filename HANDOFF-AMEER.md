@@ -20,10 +20,10 @@ An Opus review was done on the firmware proposals and the Wi-Fi design (`09-firm
 
 ## 2. Honest limits
 
-- **No real chamber data yet.** All mold results are on synthetic images or public photos with AI-made labels. They show the software pipeline works, not that it detects mold in your box.
+- **No real chamber data yet.** All mold results are on synthetic images or public photos with AI-made labels. They show the software runs, not that it detects mold: on public real photos it failed to discriminate. They do not show it detects mold in your box.
 - **Thresholds are guesses** for your camera, light and box. Only five values were tuned (on synthetic data).
 - **Nothing was compiled, uploaded or run on any board.** The 12 diffs apply cleanly as text to a copy of your file; they are untested. The camera firmware was never run either.
-- **Single-photo check is weak.** On held-out public mold photos it flagged mold in only 2 of 57 green-mold photos (recall 3.5%, AI labels, other cameras). On 75 healthy Agaricus photos from a farm (M18K) it raised 0 false suspects, but those photos are not from your camera. The old single-photo green rule fired on 65% of healthy photos, so it is not usable by itself. Treat photo-check as a prototype.
+- **Single-photo check is weak.** On held-out public mold photos it flagged mold in only 2 of 57 green-mold photos (recall 3.5%, AI labels, other cameras). On 75 healthy Agaricus photos from a farm (M18K) it raised 0 false suspects, but those photos are not from your camera. On the held-out HF set the flag rate was higher on no-mold photos (10%, 4/40) than on green-mold photos (3.5%, 2/57), so the check does not discriminate. The old single-photo green rule fired on 65% of healthy photos, so it is not usable by itself. Treat photo-check as a prototype.
 - **Cobweb / white mold is watch-only.** Colour and shape alone cannot tell it from healthy white mycelium at this camera resolution.
 - **Time-lapse results are synthetic:** 0 false alarms in 41 simulated camera-weeks, green/teal mold found 18/18 (median 4 h). The detector is paused during watering, about 40% of healthy frames in watered runs.
 - Millimetre areas rest on a guessed lens scale; timestamps use the laptop's receive time; the JPEG assumptions (libjpeg q80) are not verified.

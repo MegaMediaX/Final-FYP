@@ -1,6 +1,6 @@
 # Change log, review-fix pass (2026-12-18)
 
-Rule kept: no frozen code or config edited (hashes verified identical afterwards); no git commit; `00-inbox-raw`, `12-academic-review`, `06-deliverables`, `13-iot-architecture`, top-level `INDEX.md` untouched.
+Rule kept: no frozen code or config edited (hashes verified identical afterwards); the helpers that wrote this folder did not run git; the lead then committed these files locally (`fb17042` and `45f54f4`, not pushed, so `main` is ahead of `origin/main`). `00-inbox-raw`, `12-academic-review`, `06-deliverables` and `13-iot-architecture` were untouched by the fix helpers; the top-level `INDEX.md` was not edited by them but was edited by the lead (6 lines in `45f54f4`, see the next line).
 
 ## New files (14-review-fixes/)
 | File | Why |
@@ -9,6 +9,7 @@ Rule kept: no frozen code or config edited (hashes verified identical afterwards
 | results-register.md | M1: single table of every headline number |
 | analysis/scene_analysis.py, scene-analysis.json, scene-analysis.md | C3, H4, H5: within-HF comparison, scene-level exact intervals, scene-cluster bootstrap, ROC/AUC, M18K per block. Reads the committed CSVs only; numpy only; sorted-key JSON |
 | analysis/untouched_score.py | H2: one-shot scorer with hash checks and fixed PASS/FAIL thresholds |
+| analysis/untouched_score.py (2026-12-18, examiner N1/N2) | verdict INCONCLUSIVE when criterion 1 (cluster counts) is not met, per AMENDMENT 1 in untouched-test-protocol.md; new sha256 0dd8e61f...; local only, not pushed |
 | untouched-test-protocol.md | H1, H2: untouched sets, minimum recall, maximum false-SUSPECT, FAIL conditions, hashes |
 | reproduce/reproduce.sh, reproduce/rescore_photocheck.py | M5, L7: one-command tests, re-score, analysis and hash checks |
 | licences.md | M8: dataset licences quoted |
@@ -34,7 +35,7 @@ Rule kept: no frozen code or config edited (hashes verified identical afterwards
 - 07 INDEX "fired on 11/11 green": correct is 10/11 (fixed).
 - v3 frames "about 24,000": actual 25,272 (fixed in README; evaluation's "25,000" is rounded).
 - findings.md R4 "about 1 s ... after power-on": about 2 s of millis() (fixed).
-- Top-level INDEX.md (NOT edited, for the lead): 09 "198 tests" -> 200; 07 status "Real photos ... 11/11" if present -> 10/11; Mendeley "to be dropped in" -> incomplete download; mold detection described only as "synthetic or AI-labelled" -> add "not validated, fails to discriminate on public real photos".
+- Top-level INDEX.md (not edited by the fix helpers; the lead edited it in `45f54f4`, and a further 304-tests correction was applied on 2026-12-18 after the examiner re-review). Original list for the lead: 09 "198 tests" -> 200; 07 status "Real photos ... 11/11" if present -> 10/11; Mendeley "to be dropped in" -> incomplete download; mold detection described only as "synthetic or AI-labelled" -> add "not validated, fails to discriminate on public real photos".
 - Checked and consistent: 06 48, 08 85, 09 200, 10 102, 11 127 (all re-run), 07 338 (see below).
 
 ## Verification after edits

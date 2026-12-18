@@ -6,6 +6,7 @@ Independent, sceptical examiner-style review of everything in Final-FYP (2026-12
 |---|---|
 | `INDEX.md` | This file: what is here and the verdict summary |
 | `review.md` | Full review: verdict and mark band, 28 severity-ranked issues with evidence and fixes, top 10 fixes, strengths, claims-vs-evidence table, things not to claim in the viva |
+| `review-2.md` | Re-review after the fix pass (commits fb17042, 45f54f4): still major revisions, band 50-58 %, integrity hold stays; 28 issues = 9 FIXED, 12 PARTLY, 7 NOT FIXED; 11 new issues (3 Medium: Mendeley untouched set unscorable as specified, pre-registration commit not pushed, literature review misreads [14]); reproduce.sh passes in scratch; 26 references checked |
 
 ## Verdict summary
 **Major revisions. Provisional band 45-55 % as evidenced now; 60-68 % reachable with fixes 1-6. Integrity hold until an AI-use and personal-contribution statement exists.**

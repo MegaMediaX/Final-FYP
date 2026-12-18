@@ -4,7 +4,7 @@ Hard rules: no compiling, uploading or touching any Arduino/ESP32 board. Receive
 Last updated: 2026-12-17 (autonomous run, deadline Fri 2026-12-18 19:06 UTC).
 
 ## Status in one paragraph
-**Mold detection is designed and verified on synthetic data; it is NOT validated and fails to discriminate on public real photos** (held-out HF: SUSPECT 4/40 no-mold vs 2/57 green-mold and 6/74 pooled mold; AUC about 0.6, interval spans 0.5). All numbers: `../14-review-fixes/results-register.md`.
+**The v2 time-lapse detector (molddet2) is designed and verified on synthetic data only. The photo check was tuned and evaluated on public real photos only (negative result, never verified on synthetic data). Neither is validated, and the photo check fails to discriminate on public real photos** (held-out HF: SUSPECT 4/40 no-mold vs 2/57 green-mold and 6/74 pooled mold; AUC about 0.6, interval spans 0.5). All numbers: `../14-review-fixes/results-register.md`.
 
 Design v1 was built and evaluated (`molddet`), then an Opus critic judged the design not ready (3 Critical). Design v2 fixes the five main points; `molddet2` implements it (v2.2 after an Opus code review and a pre-registered CAM3 test). All labels on the real photos are AI-made with small independent spot checks. Real-chamber accuracy is NOT proven: nothing here uses a real mold time-lapse.
 

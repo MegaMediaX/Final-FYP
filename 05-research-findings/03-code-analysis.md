@@ -49,7 +49,7 @@ Cooler control temperature is the DHT22 air temperature, with the DS18B20 averag
 ### 2.3 Boot behaviour
 - Relay pins are set to OFF level and made outputs first thing in `setup()` (372-378, 479). Relays off at boot: YES (matches plan.md:246 item "relays off at boot" as already done in code, though not hardware-verified).
 - `manualMode = false` (359). AUTO is the default at boot: YES (software.md:94 correct; status.md:30 corroborates).
-- Interval timers are pre-aged (380-381) so there is NO start-up delay: the humidifier, fans and cooler can switch on at the first control tick (about 1 s after boot, cooler on immediately if DHT22 reads > 24 C).
+- Interval timers are pre-aged (380-381) so there is NO start-up delay: the humidifier, fans and cooler can switch on at the first control tick (first control tick at about 1 s of `millis()`; the cooler itself starts at about 2 s of `millis()`, because no valid temperature exists at the first tick: corrected from "about 1 s", see 08-control-sim/docs/findings.md R4).
 - Pump: `pumpEverRun` false at boot (366, 436), so the first valid soil reading (taken about 150 ms after boot, 216-225) triggers a 5 s pulse in AUTO if soil < 60 %. The lockout is RAM only and resets on every reboot (brown-out, USB reconnect, upload). With probes in air (status.md sample shows soil1=11, soil2=0) the pump pulses after every reset and every 10 min.
 
 ### 2.4 Sensor ERR behaviour (what actually happens)

@@ -43,3 +43,22 @@ Commit id of this protocol: ______ (filled by lead). Commit time: ______.
 
 ## 7. Known limits that remain
 No physical chamber and no human labels exist today (see remaining-human-items.md). U1 is from other farms/cameras (domain shift); U2 does not exist yet. The M18K sample is a development/evaluation set (single farm, healthy only) and is NOT untouched.
+
+---
+
+## AMENDMENT 1, dated 2026-12-18 (written after the original commit `fb17042`, before any untouched data was opened or scored)
+Reason: the examiner's re-review (12-academic-review/review-2.md, N1 and N2) found that section 2 cannot be applied to U1 as written. The original text above is kept unchanged; where this amendment differs, the amendment governs. No MANIFEST.csv, result.json or untouched image exists at the time of writing, and the scorer has never been run on untouched data.
+
+1. **What U1 really contains.** The Mendeley set (DOI 10.17632/jrbx34k77g.2, checked against the DataCite record on 2026-12-18) has three classes: healthy (299 images), single-infected (147) and mixed-infected (315), 761 in all. Infection means green mold, black mold, or a combination. No class is "green mold only". The images are mushroom cultivation bags photographed with an iPhone 11 Pro Max in Savar, Dhaka, Bangladesh, probably not Agaricus bisporus (species not stated in the record).
+2. **Class mapping, fixed now.** mold = any infected class (single-infected and mixed-infected); no_mold = healthy. The unit is the scene cluster of section 3, so the mapping is applied at scene level: a cluster is a mold cluster if its images come from infected-class folders, and a no-mold cluster if from the healthy folder. A cluster that mixes classes is left out and listed in the manifest. This is a pooled mold label (green and black); the frozen check treats black mold as WATCH, so a low recall on black mold is expected and is reported, not excused.
+3. **A U1 result is NOT evidence for Agaricus.** U1 can only say whether the frozen check discriminates on another species, camera and farm. A PASS on U1 would not show that the check works on Agaricus beds in the project box; a FAIL would count against the check as a general method. Neither is a validation for the project. U2 (real chamber photos, human labels) is still needed for that.
+4. **INCONCLUSIVE by construction if the mapping gives no mold clusters.** If the mapping above yields fewer than 10 mold clusters or fewer than 10 no-mold clusters (including zero mold clusters), the verdict is INCONCLUSIVE (not validated), never PASS and never FAIL, as criterion 1 already says.
+5. **Scorer aligned with the protocol.** `analysis/untouched_score.py` previously returned FAIL when criterion 1 was not met (with zero mold clusters the recall is undefined and compared as FAIL). It now returns INCONCLUSIVE in that case and PASS or FAIL otherwise. Only the verdict assignment changed; thresholds, hash checks and statistics are as before. Checked in a scratch folder on one synthetic no-mold image (verdict INCONCLUSIVE, no write to the project). New scorer hash:
+
+| Item | sha256 |
+|---|---|
+| 14-review-fixes/analysis/untouched_score.py (scorer, AMENDED 2026-12-18; supersedes the 85ea127d... row in section 4) | 0dd8e61fd14a952114ace4b30a319bb04a344d6134fd7cd123ad3842c8e8373d |
+
+The five frozen detector files and configs in section 4 are unchanged (hashes re-checked, see CHANGELOG).
+6. **Timestamp caveat.** The commit of this protocol (`fb17042`) and any commit of this amendment exist only in the local repository: they have not been pushed (`main` was ahead of `origin/main`), so the commit time is self-asserted and could be rewritten until the commit is pushed or its hash is sent to the supervisor. The commit id and time fields in section 6 are still blank. Scoring must wait until the amendment is committed and pushed (or its hash sent to the supervisor) and the section 6 fields are filled.
+7. The protocol and this amendment were written by the same AI lead session that wrote the scorer. This is acceptable only because no untouched data has been reachable.
