@@ -35,7 +35,7 @@ This FYP is a proof of concept on public data only. After the cross-domain FAIL 
 - D-MEND FAIL: AUC 0.646 / 0.713 / 0.782, recall 0.12 to 0.19; N curve not reached.
 - D-HF INCONCLUSIVE (4 and 5 clusters). D-M18K: 78 % of healthy photos alarm at N = all, 2 of 3 blocks; the false-alarm level is not met.
 - Controls: a ZEN bank on MEND scores AUC 0.43 (no better than chance); a MEND bank on ZEN scores 0.82.
-- What it shows: on one controlled cabin data set, 20 healthy photos of the same site were enough. What it does not show: anything about a real chamber, beds, drift or another camera. The approach was chosen after the v3 test results had been seen (not blind); timestamps are self-asserted.
+- What it shows: on one controlled cabin data set, 20 healthy photos of the same site were enough. What it does not show: anything about a real chamber, beds, drift or another camera. The approach was chosen after the v3 test results had been seen (not blind; a VAL dry run of the same code was seen before the protocol was frozen); timestamps are self-asserted.
 
 ## What this work does not claim
-No real chamber photo was or will be used. The system is not validated for any real chamber, and nothing above may be quoted as chamber accuracy. The cross-domain failure and the same-site MEND failure show that a model or bank from public photos does not carry over to another site; this is stated as a limit of the proof of concept, not as a plan to collect chamber photos.
+No real chamber photo was or will be used. The system is not validated for any real chamber, and nothing above may be quoted as chamber accuracy. The cross-domain failure shows that a model from one public data set does not carry over to another, and the same-site Mendeley failure shows that even a bank built at the target site was not enough there; this is stated as a limit of the proof of concept, not as a plan to collect chamber photos.

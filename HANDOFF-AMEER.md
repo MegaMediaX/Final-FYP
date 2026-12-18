@@ -1,6 +1,6 @@
 # Handoff for Ameer (hardware / firmware owner)
 
-From Marven's software helpers. Date: 2026-12-18. **Nothing here touched your repo, your boards or your firmware.** Everything below is files on Marven's laptop and in the private `Final-FYP` repo. The firmware is yours; every item is a recommendation.
+From Marven's software helpers. Date: 2026-12-19. **Nothing here touched your repo, your boards or your firmware.** Everything below is files on Marven's laptop and in the private `Final-FYP` repo. The firmware is yours; every item is a recommendation.
 
 ## 1. What was built, and where
 
@@ -11,6 +11,7 @@ All paths are inside `Final-FYP/`. Test counts were run on the Nitro laptop.
 | `07-mold-detection/03-code/molddet2/` (v2.2) | Laptop-side mold detector: compares photos over time on an 8x6 grid, growth rate as the main signal, watering/fog/lighting gates, white anomaly = WATCH only. Chapter draft: `07-mold-detection/05-reports/mold-detection-report.md`. | 338 pass (304 detector + 34 photo-check) |
 | `07-mold-detection/03-code/molddet2/photocheck.py` | One photo in -> NORMAL / SUSPECT / CANNOT_JUDGE, suspect regions drawn on the picture, never a hard alarm. Report: `05-reports/photo-check-report.md`. | included above |
 | `07-mold-detection/06-integration/` | Reads the camera board's serial stream, saves photos, feeds the detector, and a browser viewer. | 48 pass |
+| `15-mold-v3/` | Public-data mold studies: supervised v3 (overall NOT PASSED) and the healthy-only proof of concept. Start at `15-mold-v3/INDEX.md`; reports in `04-reports/`. | see reports |
 | `08-control-sim/` | Python model of your `automatic_control_code.ino` used to find unusual-situation behaviour. | 85 pass |
 | `09-firmware-review/` | 12 fix proposals (`proposals/NN-*.md` + `.diff`), `all-fixes.diff`, doc corrections, and a patched Python model. Start with `09-firmware-review/README.md`. | 200 pass (model only) |
 | `10-data-logging/` | Parses serial logs and runs 21 pass/fail checks for the plan steps. | 102 pass |
@@ -48,12 +49,12 @@ An independent reviewer marked the project as **major revisions**. Its main poin
 - [ ] **Design decision record.** The 4 Dec brief (1 ESP32, PTC heater, no Peltier) and the current build (2 boards, Peltier) are not reconciled anywhere. Please write one page: which design, when, why. Also pick one camera protocol and name who did which part (the examiner asks).
 - [ ] **Say which parts are yours.** Marven's report will carry an AI-use and contribution statement; tell him what you designed, wired, wrote and tested.
 
-Mold detection is described honestly as "v2.2: designed and verified on synthetic data, not validated, weak on public real photos; v3: a public-data proof of concept (healthy-only detector passes on one controlled Agaricus cabin data set with about 20 healthy photos, fails on bags, inconclusive or high false alarms elsewhere)". No real chamber was or will be tested. Do not quote its numbers as real-world or chamber accuracy.
+Mold detection is described honestly as "v2.2: designed and verified on synthetic data, not validated, weak on public real photos; v3 supervised: in-domain near-perfect, cross-domain FAIL, overall NOT PASSED; healthy-only proof of concept: meets its gates on one controlled Agaricus cabin data set with about 20 healthy photos (approach chosen after the v3 results were seen), fails on bags, inconclusive or high false alarms elsewhere". No real chamber was or will be tested. Do not quote its numbers as real-world or chamber accuracy.
 
 ## 4. What Marven will do
 
 - Spot-check the AI-made labels of the public mold-photo test split by hand.
-- Download the Mendeley mushroom-disease zip himself (the server was too slow for the helpers) so healthy-photo tests can use it.
+- (Done: the Mendeley set was downloaded and used in the public-data proof of concept.)
 - Decide whether the README for you says an AI helper wrote it, and what gets pushed where.
 
 ## 5. How to run each package's tests on a laptop
