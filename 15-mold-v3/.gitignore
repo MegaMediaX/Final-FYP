@@ -7,3 +7,5 @@ __pycache__/
 03-results/cache/
 03-results/features/
 03-results/models/
+__pycache__/
+*.pyc

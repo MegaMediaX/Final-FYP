@@ -1,0 +1,61 @@
+[23:52:48] DRY RUN: VAL ONLY. Threshold set on VAL and evaluated on VAL (in-sample). Not a result. No TEST row is loaded.
+[23:53:00] D-ZEN N=20 seed=0 bank_photos=20 patches=2048 8.2s
+[23:53:02] D-ZEN N=20 seed=1 bank_photos=20 patches=2048 2.6s
+[23:53:05] D-ZEN N=20 seed=2 bank_photos=20 patches=2048 2.6s
+[23:53:07] D-ZEN N=20 seed=3 bank_photos=20 patches=2048 2.6s
+[23:53:10] D-ZEN N=20 seed=4 bank_photos=20 patches=2048 2.5s
+[23:53:16] D-ZEN N=50 seed=0 bank_photos=50 patches=5120 6.3s
+[23:53:23] D-ZEN N=50 seed=1 bank_photos=50 patches=5120 6.3s
+[23:53:29] D-ZEN N=50 seed=2 bank_photos=50 patches=5120 6.2s
+[23:53:35] D-ZEN N=50 seed=3 bank_photos=50 patches=5120 6.2s
+[23:53:41] D-ZEN N=50 seed=4 bank_photos=50 patches=5120 6.2s
+[23:57:57] D-ZEN N=all seed=0 bank_photos=410 patches=41984 255.7s
+[23:58:15] D-MEND N=20 seed=0 bank_photos=20 patches=2048 17.9s
+[23:58:18] D-MEND N=20 seed=1 bank_photos=20 patches=2048 3.6s
+[23:58:22] D-MEND N=20 seed=2 bank_photos=20 patches=2048 3.3s
+[23:58:24] D-MEND N=20 seed=3 bank_photos=20 patches=2048 2.9s
+[23:58:27] D-MEND N=20 seed=4 bank_photos=20 patches=2048 2.9s
+[23:58:34] D-MEND N=50 seed=0 bank_photos=50 patches=5120 7.0s
+[23:58:41] D-MEND N=50 seed=1 bank_photos=50 patches=5120 6.2s
+[23:58:46] D-MEND N=50 seed=2 bank_photos=50 patches=5120 5.6s
+[23:58:52] D-MEND N=50 seed=3 bank_photos=50 patches=5120 5.7s
+[23:58:57] D-MEND N=50 seed=4 bank_photos=50 patches=5120 5.5s
+[23:59:42] D-MEND N=all seed=0 bank_photos=164 patches=16793 44.4s
+[23:59:47] D-HF N=20 seed=0 bank_photos=20 patches=2048 5.2s
+[23:59:49] D-HF N=20 seed=1 bank_photos=20 patches=2048 1.8s
+[23:59:50] D-HF N=20 seed=2 bank_photos=20 patches=2048 1.4s
+[23:59:51] D-HF N=20 seed=3 bank_photos=20 patches=2048 1.0s
+[23:59:52] D-HF N=20 seed=4 bank_photos=20 patches=2048 0.9s
+[23:59:52] D-HF N=50: SKIPPED, only 37 healthy TRAIN photos
+[23:59:55] D-HF N=all seed=0 bank_photos=37 patches=3788 2.4s
+[23:59:56] D-M18K N=20 seed=0 bank_photos=20 patches=2048 1.5s
+[23:59:57] D-M18K N=20 seed=1 bank_photos=20 patches=2048 0.9s
+[23:59:58] D-M18K N=20 seed=2 bank_photos=20 patches=2048 1.0s
+[23:59:59] D-M18K N=20 seed=3 bank_photos=20 patches=2048 0.9s
+[00:00:00] D-M18K N=20 seed=4 bank_photos=20 patches=2048 0.8s
+[00:00:04] D-M18K N=50 seed=0 bank_photos=50 patches=5120 4.2s
+[00:00:08] D-M18K N=50 seed=1 bank_photos=50 patches=5120 4.1s
+[00:00:12] D-M18K N=50 seed=2 bank_photos=50 patches=5120 4.0s
+[00:00:16] D-M18K N=50 seed=3 bank_photos=50 patches=5120 4.0s
+[00:00:20] D-M18K N=50 seed=4 bank_photos=50 patches=5120 4.0s
+[00:00:29] D-M18K N=all seed=0 bank_photos=75 patches=7680 8.8s
+[00:00:31] control D-ZEN bank -> D-MEND done
+[00:00:34] control D-MEND bank -> D-ZEN done
+[00:00:34] done in 466s; wrote result.json, per-photo.csv, run.log
+[00:00:34] [VAL, in-sample thr] D-ZEN N=20: AUC mean 0.996 [0.994,0.997] recall 0.97 FA 0.05
+[00:00:34] [VAL, in-sample thr] D-ZEN N=50: AUC mean 0.997 [0.995,0.998] recall 0.98 FA 0.05
+[00:00:34] [VAL, in-sample thr] D-ZEN N=all: AUC mean 0.998 [0.998,0.998] recall 0.99 FA 0.05
+[00:00:34] [VAL] D-ZEN verdict(all)=PASS curve=20
+[00:00:34] [VAL, in-sample thr] D-MEND N=20: AUC mean 0.617 [0.566,0.647] recall 0.12 FA 0.05
+[00:00:34] [VAL, in-sample thr] D-MEND N=50: AUC mean 0.685 [0.651,0.733] recall 0.14 FA 0.05
+[00:00:34] [VAL, in-sample thr] D-MEND N=all: AUC mean 0.781 [0.781,0.781] recall 0.12 FA 0.05
+[00:00:34] [VAL] D-MEND verdict(all)=FAIL curve=not reached
+[00:00:34] [VAL, in-sample thr] D-HF N=20: AUC mean 0.367 [0.333,0.500] recall 0.10 FA 0.00
+[00:00:34] [VAL, in-sample thr] D-HF N=all: AUC mean 0.333 [0.333,0.333] recall 0.00 FA 0.00
+[00:00:34] [VAL] D-HF verdict(all)=INCONCLUSIVE curve=n/a
+[00:00:34] [VAL] D-M18K verdict(all)=NOT_APPLICABLE curve=n/a
+[00:00:34] [VAL] control ZEN_bank_on_MEND: AUC 0.377 (0.266-0.480)
+[00:00:34] [VAL] control MEND_bank_on_ZEN: AUC 0.859 (0.823-0.892)
+[00:00:34] [VAL] M18K N=20 seed0: block FA 0/2, photo FA 9/30
+[00:00:34] [VAL] M18K N=50 seed0: block FA 0/2, photo FA 8/30
+[00:00:34] [VAL] M18K N=all seed0: block FA 0/2, photo FA 9/30
