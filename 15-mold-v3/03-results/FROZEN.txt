@@ -1,0 +1,16 @@
+# FROZEN 2026-12-18 (timestamp self-asserted, not externally anchored). Paths relative to 15-mold-v3/. Written before any TEST image was scored.
+ce85ef3b175608b3695574d8079f0928e82faa90da6f3801fb2996d1cdb2acd5  03-results/models/A/net.pt
+b2f69fbeeb7308f6121dd5bab7b61eaead7799cd231db4a977c249a077e8ac9c  03-results/models/A/config.json
+0cb03378847c02558f044cb662abc3046f29bc83c4d96705849acdd7065e1559  03-results/models/B/net.pt
+c106428ac89a9dcea86dc83613ac2a81c79ef6289409c25b1d1bcb396c73d152  03-results/models/B/config.json
+c523ee01a0cd64009ea5bf6d46f262603028e3b69fdb2e004b96f1cb8a044944  03-results/SELECTION.json
+575dd0084909a9bff8e5a8fff7723136588486ce54f38b976f9f5b70b6cc9978  03-results/weights-hashes.txt
+76b65e3e51fb3f2a59de7dacc48588d922ca09a5a6af26f19da42d9cfd9aeadc  02-code/score_locked.py
+d40bcdb15e26fd9516eb73a6175ff8db2fc0d1f808cfccf6b376d3404331926a  02-code/v3lib.py
+66f60ca952671459b4fad2a1cc37b40a9301055bbf164e951c4a309f197ab0d6  02-code/v3model.py
+3b03d32587a20ccdbfe9b136a9905d29afd0bbdcfe6a30b27b5965d019a2e9a2  02-code/final_train.py
+06f4f1b39d3699a6ebde83d4db8a1f26605d9f8f6f0969646c53ea69e86e9544  01-data/manifests/split.csv
+02f6d95e91e7c3fe33e057e83076e213428e4176280e6165a73ed1410f039219  01-data/manifests/SPLIT-HASHES.txt
+1e00afde5e17037082aa87baef80dbfdb9111f2f9fd495e40e23e5ea4aa76fc0  01-data/manifests/leakflags.csv
+bf55cd11faa504e9cd59e070b8cc0c616bd4842c4341d74404c4d95dd80ac0bc  00-protocol/PASS-CRITERIA.md
+4c9ad8cf69fba6a9bc8a453715e09e85aa977323d95fb9392f43876d66c867b3  00-protocol/DEVIATIONS.md

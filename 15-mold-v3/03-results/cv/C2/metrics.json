@@ -1,0 +1,31 @@
+{
+ "pooled": {
+  "clusters": 1941,
+  "pos": 1531,
+  "auc": 0.9996335887591403,
+  "lo": 0.9990998629940577,
+  "hi": 0.9999729572573322
+ },
+ "D-ZEN": {
+  "clusters": 1910,
+  "pos": 1520,
+  "auc": 0.9999730094466937,
+  "lo": 0.9999224021592442,
+  "hi": 1.0
+ },
+ "D-HF": {
+  "clusters": 24,
+  "pos": 11,
+  "auc": 0.8181818181818182,
+  "lo": 0.6153846153846154,
+  "hi": 1.0
+ },
+ "zen_macro_recall_4disease": 0.9627053576754778,
+ "zen_acc": 0.9711495783399912,
+ "candidate": "C2",
+ "seconds": 156,
+ "weights": [
+  "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841  facebook/dinov2-base/model.safetensors",
+  "014965d9e330e7f4bff8ddcbee9df5e4f2ca032b2f5180942a6edb454783e75d  facebook/dinov2-base/pytorch_model.bin"
+ ]
+}

@@ -1,0 +1,25 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+ "candidate": "C5",
+ "variant": "B",
+ "datasets": [
+  "D-HF",
+  "D-M18K",
+  "D-MEND",
+  "D-ZEN"
+ ],
+ "train_n": 2397,
+ "seconds": 124,
+ "classes": [
+  "healthy",
+  "bb",
+  "cw",
+  "db",
+  "wb",
+  "mold"
+ ],
+ "threshold": 0.8024191856384277,
+ "threshold_dataset": "D-MEND VAL",
+ "val_healthy_clusters": 44,
+ "rule": "alarm if cluster-mean score > t; t = (floor(0.05*n)+1)-th largest healthy VAL cluster score"
+}

@@ -1,0 +1,31 @@
+{
+ "pooled": {
+  "clusters": 1941,
+  "pos": 1531,
+  "auc": 0.9991333577607494,
+  "lo": 0.9977070621783944,
+  "hi": 0.9999952207229453
+ },
+ "D-ZEN": {
+  "clusters": 1910,
+  "pos": 1520,
+  "auc": 0.999994939271255,
+  "lo": 0.9999746963562753,
+  "hi": 1.0
+ },
+ "D-HF": {
+  "clusters": 24,
+  "pos": 11,
+  "auc": 0.7832167832167832,
+  "lo": 0.5592657342657343,
+  "hi": 1.0
+ },
+ "zen_macro_recall_4disease": 0.9525727729624783,
+ "zen_acc": 0.9618286728806036,
+ "candidate": "C6",
+ "seconds": 428,
+ "weights": [
+  "79c03c635cdfd798a364a9d8c4e5c0b7255b975ea2c9616046d4f77ab01435aa  timm/vit_small_patch16_224.augreg_in21k_ft_in1k/model.safetensors",
+  "ce9fa8810cf4519ba5b3935853c5a22d67a5ea291e2c64f213610ac0afb5d632  timm/vit_small_patch16_224.augreg_in21k_ft_in1k/pytorch_model.bin"
+ ]
+}
