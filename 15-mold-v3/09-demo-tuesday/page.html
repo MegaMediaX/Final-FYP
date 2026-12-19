@@ -1,0 +1,59 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Mushroom change detector</title>
+<style>
+body{font:17px/1.4 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1320px;background:#f4f4f2;color:#1c1c1c}
+#banner{padding:14px 18px;border-radius:10px;font-size:28px;font-weight:600;color:#fff;background:#666}
+main{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin-top:16px;align-items:start}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+section{background:#fff;border-radius:10px;padding:14px;box-shadow:0 1px 4px #0002}
+h2{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:#666}
+img{width:100%;max-height:58vh;object-fit:contain;border-radius:6px;display:block}#flagged{max-height:30vh}img[hidden]{display:none}
+#verdict{font-size:44px;font-weight:700;margin:10px 0 4px;color:#666}
+#reason{font-size:21px;margin:0 0 8px}
+#warn{color:#a35c00}small{color:#666}
+</style>
+<div id=banner>starting</div>
+<main>
+<section id=live><h2>Step 1 &middot; Change detector (runs on this laptop)</h2>
+<img id=frame alt="latest photo with heat overlay" hidden><p id=score></p><p id=warn></p></section>
+<section id=second><h2>Step 2 &middot; Second opinion (Claude Opus)</h2>
+<img id=flagged alt="the photo sent for the second opinion" title="The photo as sent, without the heat map" hidden><div id=verdict></div><p id=reason></p><p><small id=meta></small></p>
+<p><small>A second opinion from a general AI model on the flagged photo. Not a diagnosis, not validated, and not part
+of the project's test results.</small></p></section>
+</main>
+<p><small>Proof of concept, not validated. An alarm means "looks unlike the healthy photos", not "mold".
+Light changes or movement can also raise it.</small></p>
+<script>
+let seq=-1,asked=-1;
+const $=id=>document.getElementById(id);
+const VERDICTS={mold:['MOLD','#b00020'],not_mold:['NOT MOLD','#1b7a2f'],unsure:['UNSURE','#a35c00']};
+function show(s,alarm){
+  let v='',c='#666',why='',meta='';
+  if(s.status==='off'){v='Second opinion off';why=s.message||'No API key set. No photo leaves this laptop.'}
+  else if(s.status==='idle'){v='Waiting';why='Asked only when a photo raises the alarm.'}
+  else if(s.status==='asking'){v='Asking Opus\u2026';why='The flagged photo and reference photos were sent.'}
+  else if(s.status==='error'){v='No answer';why=s.message}
+  else{[v,c]=VERDICTS[s.verdict];why=s.reason;
+    meta=s.model+' \u00b7 '+s.seconds+' s'+(s.cost==null?'':s.cost===0?' \u00b7 saved answer, no cost':' \u00b7 about $'+s.cost.toFixed(3))}
+  if(s.note&&s.status!=='off')meta+=(meta?' \u00b7 ':'')+s.note;
+  if(s.id>0&&!alarm)meta+=(meta?' \u00b7 ':'')+'for the last alarm, now cleared';
+  $('verdict').textContent=v;$('verdict').style.color=c;$('reason').textContent=why;$('meta').textContent=meta;
+  if(s.id!==asked){asked=s.id;$('flagged').hidden=!(s.id>0);if(s.id>0)$('flagged').src='/flagged.jpg?'+s.id}
+}
+async function tick(){
+  try{
+    const r=await(await fetch('/state.json',{cache:'no-store'})).json();
+    let t=r.alarm?'ALARM: persistent change':(r.above?'above threshold, waiting for persistence':'looks like the healthy photos');
+    let c=r.alarm?'#b00020':(r.above?'#c66a00':'#1b7a2f');
+    if(r.seq<1){t='waiting for the first photo';c='#666'}
+    if(r.error||r.age>r.stale_after){t='NO NEW PHOTO ('+Math.round(r.age)+' s) '+(r.error||'');c='#666'}
+    $('banner').textContent=t;$('banner').style.background=c;
+    $('score').textContent=r.seq<1?'':'score '+r.score.toFixed(3)+' / threshold '+r.threshold.toFixed(3)+'   streak '+r.streak+'   '+r.note;
+    $('warn').textContent=r.light_warning||'';
+    if(r.seq!==seq&&r.seq>0){seq=r.seq;$('frame').hidden=false;$('frame').src='/frame.jpg?'+seq}
+    show(r.second,r.alarm);
+  }catch(e){$('banner').textContent='demo program stopped';$('banner').style.background='#666'}
+  setTimeout(tick,500)
+}
+tick();
+</script>

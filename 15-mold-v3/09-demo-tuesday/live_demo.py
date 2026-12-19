@@ -1,7 +1,8 @@
 """Live scoring page on http://127.0.0.1:8765 (localhost only).
   python -I -B live_demo.py --webcam 0                 (needs data/bank.pt)
   python -I -B live_demo.py --replay                   (public VAL photos, no camera, never TEST)
-  python -I -B live_demo.py --replay --once            (no page: run the playlist and write a report)"""
+  python -I -B live_demo.py --replay --once            (no page: run the playlist and write a report)
+With an API key (see second_opinion.py) each new alarm also gets an Opus second opinion on the page."""
 import argparse
 import http.server
 import io
@@ -16,31 +17,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import demo_lib as D  # noqa: E402
 import sources as S  # noqa: E402
 import build_bank  # noqa: E402
+import second_opinion as O  # noqa: E402
 
 HOST = "127.0.0.1"
 REPLAY_BANK_N = 50
 
-PAGE = b"""<!doctype html><meta charset=utf-8><title>Healthy-only change detector</title>
-<style>body{font:16px sans-serif;margin:16px;max-width:980px}img{max-width:100%}
-#b{padding:12px;font-size:24px;color:#fff;background:#666}small{color:#555}</style>
-<div id=b>starting</div><p id=s></p><p id=w style="color:#a60"></p><img id=f>
-<p><small>Proof of concept, not validated. An alarm means "looks unlike the healthy photos", not "mold".
-Light changes or movement can also raise it.</small></p>
-<script>
-let seq=-1;
-async function tick(){try{const r=await(await fetch('/state.json',{cache:'no-store'})).json();
-const b=document.getElementById('b');
-let t=r.alarm?'ALARM: persistent change':(r.above?'above threshold, waiting for persistence':'looks like the healthy photos');
-let c=r.alarm?'#b00':(r.above?'#c70':'#270');
-if(r.seq<1){t='waiting for the first photo';c='#666'}
-if(r.error||r.age>r.stale_after){t='NO NEW PHOTO ('+Math.round(r.age)+' s) '+(r.error||'');c='#666'}
-b.textContent=t;b.style.background=c;
-document.getElementById('s').textContent=r.seq<1?'':'score '+r.score.toFixed(3)+' / threshold '+r.threshold.toFixed(3)+'   streak '+r.streak+'   '+r.note;
-document.getElementById('w').textContent=r.light_warning||'';
-if(r.seq!==seq&&r.seq>0){seq=r.seq;document.getElementById('f').src='/frame.jpg?'+seq}
-}catch(e){const b=document.getElementById('b');b.textContent='demo program stopped';b.style.background='#666'}
-setTimeout(tick,500)}tick();
-</script>"""
+PAGE = (pathlib.Path(__file__).resolve().parent / "page.html").read_bytes()
 
 
 class State:
@@ -65,7 +47,7 @@ class State:
             return {**self.data, "age": time.time() - self.updated}
 
 
-def make_server(state, port):
+def make_server(state, port, opinion=None):
     class Handler(http.server.BaseHTTPRequestHandler):
         def do_GET(self):
             # Host check: another web page cannot reach this through a DNS name pointing at 127.0.0.1.
@@ -76,9 +58,12 @@ def make_server(state, port):
             if path == "/":
                 body, kind = PAGE, "text/html; charset=utf-8"
             elif path == "/state.json":
-                body, kind = json.dumps(state.snapshot()).encode(), "application/json"
+                second = opinion.snapshot() if opinion else dict(status="off", id=0)
+                body, kind = json.dumps({**state.snapshot(), "second": second}).encode(), "application/json"
             elif path == "/frame.jpg" and state.jpeg:
                 body, kind = state.jpeg, "image/jpeg"
+            elif path == "/flagged.jpg" and opinion and opinion.jpeg:
+                body, kind = opinion.jpeg, "image/jpeg"
             else:
                 return self.send_error(404)
             self.send_response(200)
@@ -94,15 +79,18 @@ def make_server(state, port):
     return http.server.ThreadingHTTPServer((HOST, port), Handler)
 
 
-def process(det, persist, path, state, note=""):
+def process(det, persist, path, state, note="", opinion=None):
     r = det.score(path)
     above = r["score"] > det.threshold
+    was_alarm = persist.alarm
     alarm = persist.update(above)
     img = D.overlay(path, r["dist"], det.threshold)
     buf = io.BytesIO()
     img.save(buf, "JPEG", quality=88)
     state.frame(buf.getvalue(), alarm=alarm, above=above, score=r["score"], threshold=det.threshold,
                 streak=persist.above, note=note, light_warning=r["light_warning"])
+    if opinion and alarm and not was_alarm:  # once per alarm, on the photo that raised it
+        opinion.request(path, note)
     return r, alarm, img
 
 
@@ -178,6 +166,8 @@ def main(argv=None):
     ap.add_argument("--persist", type=int, default=3, help="consecutive frames to raise / clear the alarm")
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--report-dir")
+    ap.add_argument("--no-second-opinion", action="store_true", help="never send a photo anywhere")
+    ap.add_argument("--max-checks", type=int, default=O.MAX_CHECKS, help="paid second-opinion calls per run")
     a = ap.parse_args(argv)
     if a.once and not a.replay:
         ap.error("--once needs --replay")
@@ -196,7 +186,8 @@ def main(argv=None):
         det = build_bank.load(a.bank, ex, dev)
     # A watched folder only produces photos when someone takes one, so allow longer gaps there.
     state = State(600 if a.folder else max(20, 5 * a.interval))
-    server = make_server(state, a.port)
+    opinion = O.from_environment(a.no_second_opinion, a.max_checks)
+    server = make_server(state, a.port, opinion)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     print(f"open http://{HOST}:{server.server_address[1]}  (Ctrl-C to stop)")
     i = 0
@@ -208,12 +199,12 @@ def main(argv=None):
                     if i and i % len(playlist) == 0:
                         persist = D.Persistence(a.persist, a.persist)
                     process(det, persist, D.RAW / row["path"], state,
-                            f"REPLAY public VAL photo, true label: {row['cls']}")
+                            f"REPLAY public VAL photo, true label: {row['cls']}", opinion)
                     i += 1
                 else:
                     path = source.grab()
                     if path:
-                        process(det, persist, path, state, path.name)
+                        process(det, persist, path, state, path.name, opinion)
             except Exception as e:  # shown on the page; a dead camera must not look like "healthy"
                 print("error:", e)
                 state.fail(str(e)[:200])

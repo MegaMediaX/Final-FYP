@@ -10,8 +10,10 @@ The detector is the frozen `07-proof-of-concept/code` (imported, not modified). 
 | `capture.py` | collect photos: `--webcam N`, `--url http://<local>/...`, or `--folder DIR` |
 | `build_bank.py` | bank from the first 70 % of the healthy photos, threshold from the last 30 % |
 | `live_demo.py` | page on 127.0.0.1:8765 with heat overlay and alarm; `--replay` needs no camera |
+| `second_opinion.py` | Claude Opus verdict on a flagged photo (needs an API key; off without one) |
+| `page.html` | the demo page: detector on the left, second opinion on the right |
 | `demo_lib.py`, `sources.py` | shared code |
-| `tests/test_demo.py` | tests |
+| `tests/` | tests (no real API call) |
 | `data/` | photos, bank, replay output (git-ignored) |
 
 ## Commands (run from this folder)
@@ -29,6 +31,32 @@ Watched folder (phone photos copied by USB cable, set the phone to JPEG, not HEI
 Only files that appear after start are taken (`--include-existing` takes the rest too).
 Before a new training session, move the old `data/healthy` aside: `build_bank.py` uses every image in it.
 
+## Second opinion (Claude Opus)
+When the alarm turns on, the photo that raised it is sent once, with 8 labelled reference photos, to the Anthropic API
+(`claude-opus-5-5`). The page shows MOLD / NOT MOLD / UNSURE and a short reason. **Not validated, not tested, and not
+part of the pre-registered protocol**: it was never run on a real call while being built.
+
+**Key** (on the computer that runs the demo, outside the repository):
+```bash
+mkdir -p ~/.config/fyp-demo && install -m 600 /dev/null ~/.config/fyp-demo/anthropic_key && nano ~/.config/fyp-demo/anthropic_key
+```
+Paste the key as the only line and save. (The environment variable `ANTHROPIC_API_KEY`, if set, is used instead.)
+The key is never printed, logged or served by the page.
+
+```bash
+$PY -I -B second_opinion.py --status                # ON or OFF, costs nothing
+$PY -I -B second_opinion.py data/healthy/NAME.jpg   # one real, paid check
+$PY -I -B second_opinion.py --sheet                 # the reference photos -> data/references.jpg
+```
+- Sent: the flagged photo (downscaled, EXIF removed, without the heat map) and the reference photos (TRAIN only, from
+  D-ZEN and D-MEND, both CC BY 4.0). Nothing is sent without a key, or with `live_demo.py --no-second-opinion`.
+- Cost, estimated from the image sizes and list price ($4 / $20 per million tokens), not measured: about $0.05 to
+  $0.08 for a check, about $0.02 to $0.04 for another within 5 minutes. The page shows the figure from each reply.
+- At most 20 paid checks per run (`--max-checks`). A replayed photo reuses its saved answer.
+- Server-side fallback is on (`fallbacks="default"`): if the model declines, another Claude model may answer, and the
+  page names the model that did.
+- Needs internet. If the call fails, the page says why and the detector carries on.
+
 ## ESP32-CAM
 The camera firmware in `00-inbox-raw/extracted/Fyp-balamand/camerascode/` (read only, never run here) has **no web server
 and no `/capture` URL**. It answers `CAPTURE` over the serial link to the camera controller, VGA JPEG.
@@ -45,6 +73,6 @@ does not lock exposure or white balance. Not recommended for Tuesday.
 
 ## Limits
 - Held-out photos from the same short session are much alike, so the threshold may be tight for a later session.
-- Needs the laptop GPU. The HTTP source accepts only private / loopback addresses; the page binds 127.0.0.1 only.
+- Needs the laptop GPU (and internet for the second opinion). The HTTP source accepts only private / loopback addresses; the page binds 127.0.0.1 only.
 - Not tried: a real webcam, a real phone transfer, any ESP32-CAM. The webcam path was run with GStreamer's synthetic
   test source; the folder path was run end to end with public VAL / TRAIN photos.
