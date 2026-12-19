@@ -56,3 +56,9 @@ detector does not depend on it. To show the demo with it turned off: add `--no-s
   the public reference photos are sent to Anthropic's API. Without a key, nothing leaves.
 - *How accurate is the second opinion?* We have not measured it. It is not part of the tested results.
 - *Is it trained on our examples?* No. The examples are sent along with each question; nothing is trained.
+
+## Optional: Check now
+
+Press **Check now** on the live page while a photo is on screen. Say: "These are the steps one check goes through.
+The dashed ones are planned: the camera board, the server and the email are not connected in this demo."
+Green means "looks like the healthy photos", never "certainly healthy". Do not say an email was sent.

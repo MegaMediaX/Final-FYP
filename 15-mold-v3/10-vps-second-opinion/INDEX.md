@@ -19,3 +19,6 @@ The prompt and the API call are shared with the demo: `../09-demo-tuesday/second
 
 **Money:** the public site has no login. The upload must require a device key or a sign-in, or anyone could spend
 the API credit. `check()` also stops at 20 calls a day (reset by a restart). About $0.05 to $0.08 a call, estimated.
+
+For a "Check now" flow, `second_opinion.decide(flagged, check_result)` gives the colour, headline and whether to mail, and
+`second_opinion.farmer_email(reason, to)` builds the message (nothing sends it). Same rules as the Nitro demo.

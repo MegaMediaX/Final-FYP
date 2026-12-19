@@ -1,0 +1,47 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Check now</title>
+<style>
+body{font:17px/1.4 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:980px;color:#1c1c1c;background:#f4f4f2;min-height:100vh;box-sizing:border-box;transition:background .4s}
+body.green{background:#cfead4}body.red{background:#f3c4c8}body.amber{background:#fbe2b6}
+#banner{padding:16px 20px;border-radius:10px;font-size:30px;font-weight:700;color:#fff;background:#666}
+.green #banner{background:#1b7a2f}.red #banner{background:#b00020}.amber #banner{background:#a35c00}
+main{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin-top:16px;align-items:start}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+ol{list-style:none;margin:0;padding:0}
+li{background:#fff;border-radius:10px;padding:12px 14px 12px 52px;margin-bottom:10px;position:relative;opacity:.55}
+li:not(.waiting){opacity:1}
+li::before{position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;text-align:center;line-height:26px;color:#fff;font-weight:700;background:#999;content:""}
+li.done::before{background:#1b7a2f;content:"\2713"}li.failed::before{background:#b00020;content:"!"}
+li.planned::before{background:#fff;border:2px dashed #888;box-sizing:border-box}li.skipped::before{content:"\2013"}
+li.running::before{background:#1f6feb;animation:p 1s infinite}@keyframes p{50%{opacity:.25}}
+li b{display:block}.tag{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#777;margin-left:8px;font-weight:400}
+img{width:100%;border-radius:8px;display:block}img[hidden],pre:empty{display:none}
+pre{white-space:pre-wrap;background:#fff;border-radius:10px;padding:12px;font:14px/1.4 ui-monospace,monospace}
+button{font:600 18px system-ui;padding:10px 22px;border:0;border-radius:8px;background:#1f6feb;color:#fff;cursor:pointer}
+button:disabled{opacity:.5}a{margin-left:14px}small{color:#555}
+</style>
+<div id=banner>Press Check now</div>
+<p><button id=go>Check now</button><a href="/">Back to the live page</a></p>
+<main><ol id=steps></ol><div><img id=photo alt="the checked photo with heat overlay" hidden><pre id=email></pre></div></main>
+<p><small>Proof of concept, not validated. Green means "looks like the healthy photos", not "certainly healthy".
+Dashed steps are planned and do not run here.</small></p>
+<script>
+const $=id=>document.getElementById(id);let shown=-1;
+function check(){fetch('/check',{method:'POST',headers:{'X-Check':'1'}})}
+$('go').onclick=check;
+async function tick(){
+  try{
+    const f=await(await fetch('/flow.json',{cache:'no-store'})).json();
+    document.body.className=f.colour;$('banner').textContent=f.headline;$('go').disabled=f.running;
+    $('steps').replaceChildren(...f.steps.map((s,i)=>{const li=document.createElement('li'),b=document.createElement('b'),t=document.createElement('span');
+      li.className=s.status;b.textContent=(i+1)+'. '+s.title;t.className='tag';t.textContent=s.status==='waiting'?'':s.status;b.append(t);
+      li.append(b,document.createTextNode(s.detail));return li}));
+    $('email').textContent=f.email;
+    const seen=f.steps[1].status==='done';
+    if(!seen){$('photo').hidden=true;shown=-1}else if(shown!==f.run){shown=f.run;$('photo').hidden=false;$('photo').src='/checked.jpg?'+f.run}
+  }catch(e){$('banner').textContent='demo program stopped';document.body.className=''}
+  setTimeout(tick,300)
+}
+if(location.hash==='#go'){history.replaceState(null,'','/flow');check()}
+tick();
+</script>

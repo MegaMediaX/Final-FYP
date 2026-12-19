@@ -17,12 +17,16 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import demo_lib as D  # noqa: E402
 import sources as S  # noqa: E402
 import build_bank  # noqa: E402
+import flow as F  # noqa: E402
 import second_opinion as O  # noqa: E402
 
 HOST = "127.0.0.1"
 REPLAY_BANK_N = 50
 
 PAGE = (pathlib.Path(__file__).resolve().parent / "page.html").read_bytes()
+
+
+FLOW_PAGE = (pathlib.Path(__file__).resolve().parent / "flow.html").read_bytes()
 
 
 class State:
@@ -47,7 +51,7 @@ class State:
             return {**self.data, "age": time.time() - self.updated}
 
 
-def make_server(state, port, opinion=None):
+def make_server(state, port, opinion=None, flow=None):
     class Handler(http.server.BaseHTTPRequestHandler):
         def do_GET(self):
             # Host check: another web page cannot reach this through a DNS name pointing at 127.0.0.1.
@@ -64,6 +68,12 @@ def make_server(state, port, opinion=None):
                 body, kind = state.jpeg, "image/jpeg"
             elif path == "/flagged.jpg" and opinion and opinion.jpeg:
                 body, kind = opinion.jpeg, "image/jpeg"
+            elif path == "/flow" and flow:
+                body, kind = FLOW_PAGE, "text/html; charset=utf-8"
+            elif path == "/flow.json" and flow:
+                body, kind = json.dumps(flow.snapshot()).encode(), "application/json"
+            elif path == "/checked.jpg" and flow and flow.jpeg:
+                body, kind = flow.jpeg, "image/jpeg"
             else:
                 return self.send_error(404)
             self.send_response(200)
@@ -72,6 +82,18 @@ def make_server(state, port, opinion=None):
             self.send_header("Cache-Control", "no-store")
             self.end_headers()
             self.wfile.write(body)
+
+        def do_POST(self):
+            # The custom header forces a browser preflight, which is never answered: another web page cannot
+            # press the button (and spend money) for you.
+            host = (self.headers.get("Host") or "").rsplit(":", 1)[0]
+            if host not in ("127.0.0.1", "localhost") or self.headers.get("X-Check") != "1":
+                return self.send_error(403)
+            if self.path != "/check" or not flow:
+                return self.send_error(404)
+            self.send_response(202 if flow.start() else 409)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
 
         def log_message(self, *args):
             pass
@@ -92,6 +114,27 @@ def process(det, persist, path, state, note="", opinion=None):
     if opinion and alarm and not was_alarm:  # once per alarm, on the photo that raised it
         opinion.request(path, note)
     return r, alarm, img
+
+
+class Locked:
+    """The live loop and "Check now" share one model: one photo at a time."""
+
+    def __init__(self, det):
+        self.det, self.lock = det, threading.Lock()
+        self.threshold = det.threshold
+
+    def score(self, path):
+        with self.lock:
+            return self.det.score(path)
+
+
+def scorer(det):
+    def score(path):
+        r = det.score(path)
+        buf = io.BytesIO()
+        D.overlay(path, r["dist"], det.threshold).save(buf, "JPEG", quality=88)
+        return r, buf.getvalue()
+    return score
 
 
 # ------------------------------------------------------------ replay (public VAL only)
@@ -187,7 +230,9 @@ def main(argv=None):
     # A watched folder only produces photos when someone takes one, so allow longer gaps there.
     state = State(600 if a.folder else max(20, 5 * a.interval))
     opinion = O.from_environment(a.no_second_opinion, a.max_checks)
-    server = make_server(state, a.port, opinion)
+    det, newest = Locked(det), {}
+    flow = F.Flow(lambda: newest.get("photo"), scorer(det), opinion, D.DATA / "outbox")
+    server = make_server(state, a.port, opinion, flow)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     print(f"open http://{HOST}:{server.server_address[1]}  (Ctrl-C to stop)")
     i = 0
@@ -200,11 +245,15 @@ def main(argv=None):
                         persist = D.Persistence(a.persist, a.persist)
                     process(det, persist, D.RAW / row["path"], state,
                             f"REPLAY public VAL photo, true label: {row['cls']}", opinion)
+                    newest["photo"] = (D.RAW / row["path"],
+                                       f"the replay (a stored public photo, not a camera; true label: {row['cls']})",
+                                       time.time())
                     i += 1
                 else:
                     path = source.grab()
                     if path:
                         process(det, persist, path, state, path.name, opinion)
+                        newest["photo"] = (path, "the laptop's camera source", time.time())
             except Exception as e:  # shown on the page; a dead camera must not look like "healthy"
                 print("error:", e)
                 state.fail(str(e)[:200])

@@ -76,3 +76,17 @@ does not lock exposure or white balance. Not recommended for Tuesday.
 - Needs the laptop GPU (and internet for the second opinion). The HTTP source accepts only private / loopback addresses; the page binds 127.0.0.1 only.
 - Not tried: a real webcam, a real phone transfer, any ESP32-CAM. The webcam path was run with GStreamer's synthetic
   test source; the folder path was run end to end with public VAL / TRAIN photos.
+
+## Check now (`http://127.0.0.1:8765/flow`, button on the live page)
+
+Takes the newest photo and shows each step: photo, detector, VPS (planned), Opus, email.
+
+| detector | Opus | screen |
+|---|---|---|
+| healthy | not asked | green |
+| flagged | off or no answer | red, human check needed |
+| flagged | mold | red, get immediate support; email written to `data/outbox/`, **not sent** |
+| flagged | not mold or unsure | amber, possible infection, human check needed |
+
+Not running: the ESP32-CAM feed, the VPS step, and mail. A second opinion costs money per press (counts toward `--max-checks`).
+Files: `flow.py`, `flow.html`, `tests/test_flow.py`.

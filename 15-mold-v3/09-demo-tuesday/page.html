@@ -2,6 +2,8 @@
 <title>Mushroom change detector</title>
 <style>
 body{font:17px/1.4 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1320px;background:#f4f4f2;color:#1c1c1c}
+#check{display:inline-block;font-weight:600;font-size:18px;padding:10px 22px;border-radius:8px;background:#1f6feb;color:#fff;text-decoration:none}
+p:has(#check){margin:10px 0 0}
 #banner{padding:14px 18px;border-radius:10px;font-size:28px;font-weight:600;color:#fff;background:#666}
 main{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin-top:16px;align-items:start}
 @media(max-width:760px){main{grid-template-columns:1fr}}
@@ -13,6 +15,7 @@ img{width:100%;max-height:58vh;object-fit:contain;border-radius:6px;display:bloc
 #warn{color:#a35c00}small{color:#666}
 </style>
 <div id=banner>starting</div>
+<p><a id=check href="/flow#go">Check now &rarr;</a></p>
 <main>
 <section id=live><h2>Step 1 &middot; Change detector (runs on this laptop)</h2>
 <img id=frame alt="latest photo with heat overlay" hidden><p id=score></p><p id=warn></p></section>

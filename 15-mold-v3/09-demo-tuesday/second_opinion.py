@@ -7,6 +7,7 @@ Sends the flagged photo and the labelled reference photos below to the Anthropic
 pre-registered protocol and not validated. The key is never printed, logged or put in the page state."""
 import argparse
 import base64
+import email.message
 import io
 import json
 import os
@@ -81,6 +82,33 @@ SCHEMA = {
     "required": ["verdict", "reason"],
     "additionalProperties": False,
 }
+
+
+LABELS = {"mold": "MOLD", "not_mold": "NOT MOLD", "unsure": "UNSURE"}
+
+
+def decide(flagged, answer):
+    """What the screen shows. The second opinion can soften a flag to amber; it never turns a flagged photo green."""
+    if not flagged:
+        return dict(colour="green", headline="HEALTHY: looks like the healthy photos", send_email=False)
+    if not answer or answer.get("status") != "done":
+        return dict(colour="red", headline="NOT HEALTHY: flagged, human check needed", send_email=False)
+    if answer["verdict"] == "mold":
+        return dict(colour="red", headline="NOT HEALTHY: get immediate support", send_email=True)
+    return dict(colour="amber", headline="POSSIBLE INFECTION: human check needed", send_email=False)
+
+
+def farmer_email(reason, to=""):
+    """The alert, written but not sent: nothing in this project sends mail yet."""
+    mail = email.message.EmailMessage()
+    if to:
+        mail["To"] = to
+    mail["Subject"] = "Mushroom chamber: possible mold, please check now"
+    mail.set_content("The camera check flagged a photo, and the AI second opinion (Claude Opus) says it shows mold.\n\n"
+                     f"What it saw: {reason}\n\n"
+                     "Please look at the chamber now and get support if needed. This is an automatic check from a "
+                     "proof of concept: it has not been validated and can be wrong.\n")
+    return mail
 
 
 def load_key(env=None, path=KEY_FILE):
