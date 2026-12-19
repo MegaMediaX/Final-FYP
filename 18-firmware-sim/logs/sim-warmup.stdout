@@ -1,0 +1,2 @@
+PASS warmup :: fans start only after 3-min CO2 warm-up (first ON at 181.0s)
+RESULT warmup fails=0

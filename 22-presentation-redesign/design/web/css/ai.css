@@ -1,0 +1,43 @@
+/* One-page summary of the mold check; it points into the walkthrough. Tokens come from tokens.css. */
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: clamp(16px, 0.4vw + 14px, 19px); }
+body.ai-page {
+  margin: 0; font-family: var(--font); color: var(--ink); line-height: 1.5;
+  background: radial-gradient(900px 500px at 90% -10%, var(--sky), transparent 60%), var(--bg);
+}
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.ai-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; max-width: 52rem; margin: 0 auto; padding: 1rem 1.2rem 0; }
+.ai-back { display: inline-flex; align-items: center; min-height: 44px; padding: .3rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--accent-strong); font-weight: 600; text-decoration: none; }
+.ai-back:hover { border-color: var(--accent); background: var(--accent-soft); }
+.ai { max-width: 52rem; margin: 0 auto; padding: 1.4rem 1.2rem 3rem; }
+.ai-kicker { margin: 0; font-size: .78rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
+.ai h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.1; margin: .3rem 0 .5rem; }
+.ai h2 { font-family: var(--font-display); font-weight: 500; font-size: 1.4rem; margin: 2rem 0 .5rem; }
+.ai-lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.2rem; }
+.ai-note { color: var(--muted); font-size: .92rem; }
+.ai-idea { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.1rem 1.2rem; }
+.ai-idea p { margin: .6rem 0 0; }
+.ai-flow { width: 100%; height: auto; display: block; }
+.f-box { fill: #7a5b40; } .f-cap { fill: #fbf8f1; }
+.f-arrow { stroke: #9fb0a5; stroke-width: 3; stroke-dasharray: 2 9; stroke-linecap: round; fill: none; }
+.f-mem { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2; stroke-dasharray: 5 5; }
+.f-dot { fill: var(--accent); }
+.f-axis { stroke: var(--muted); stroke-width: 2; fill: none; }
+.f-bar { fill: var(--accent); opacity: .55; }
+.f-new { fill: #e8572a; }
+.f-t { font-size: 13px; fill: var(--muted); text-anchor: middle; }
+.ai-results { list-style: none; padding: 0; margin: .6rem 0 1rem; display: grid; gap: .5rem; }
+.ai-results li { display: grid; grid-template-columns: 8.5rem 1fr; gap: .2rem .8rem; align-items: baseline; padding: .7rem .9rem; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--line); }
+.ai-results b { margin-right: .4rem; }
+.r-v { font-size: .8rem; font-weight: 800; padding: .15rem .55rem; border-radius: 999px; justify-self: start; }
+.r-pass .r-v { background: var(--good-bg); color: var(--good-ink); }
+.r-fail .r-v { background: var(--bad-bg); color: var(--bad-ink); }
+.r-none .r-v { background: var(--unknown-bg); color: var(--ink); }
+.ai-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .8rem; }
+.ai-card { display: grid; gap: .2rem; padding: 1rem 1.1rem; border-radius: var(--radius); background: linear-gradient(135deg, var(--accent-soft), var(--surface)); border: 1px solid var(--line); color: var(--ink); text-decoration: none; box-shadow: var(--shadow); transition: transform .25s var(--ease), border-color .25s var(--ease); }
+.ai-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.c-k { font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.c-t { font-family: var(--font-display); font-size: 1.2rem; }
+.c-d { font-size: .88rem; color: var(--muted); }
+@media (max-width: 520px) { .ai-results li { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

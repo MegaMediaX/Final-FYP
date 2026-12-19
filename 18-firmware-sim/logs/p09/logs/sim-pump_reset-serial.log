@@ -1,0 +1,17 @@
+
+=== FYP sensor board: automatic control ===
+DS18B20 probes found: 2 (expected 2)
+CO2 warming up for 3 min: fans ignore CO2 until then
+WARN,unused_inputs=CO2 RH DS18B20 
+WARN,unused_inputs=CO2 RH 
+WARN,unused_inputs=CO2 
+ALL,t1=21.70,t2=22.20,tavg=21.95,airT=22.0,rh=88.0,soil1=30,soil2=30,soil=30,co2=701,co2warm=1
+CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+ALL,t1=21.71,t2=22.21,tavg=21.96,airT=22.0,rh=88.0,soil1=30,soil2=30,soil=30,co2=704,co2warm=1
+CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+ALL,t1=21.72,t2=22.22,tavg=21.97,airT=22.0,rh=88.0,soil1=30,soil2=30,soil=30,co2=707,co2warm=1
+CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+ALL,t1=21.72,t2=22.22,tavg=21.97,airT=22.0,rh=88.0,soil1=30,soil2=30,soil=30,co2=710,co2warm=1
+CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-
+ALL,t1=21.73,t2=22.23,tavg=21.98,airT=22.0,rh=88.0,soil1=30,soil2=30,soil=30,co2=713,co2warm=1
+CTRL,mode=AUTO,fan=0,hum=0,cool=0,pump=0,fanWhy=-

@@ -1,0 +1,12 @@
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/data-2.0.17/packages/esp32/tools/esptool_py/4.5.1/esptool/cmds.py:152: SyntaxWarning: 'return' in a 'finally' block
+  return inst
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/OneWire.cpp:599:22: warning: extra tokens at end of #undef directive
+ #  undef noInterrupts() {portMUX_TYPE mux = portMUX_INITIALIZER_UNLOCKED;portENTER_CRITICAL(&mux)
+                      ^
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/OneWire.cpp:600:20: warning: extra tokens at end of #undef directive
+ #  undef interrupts() portEXIT_CRITICAL(&mux);}
+                    ^
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/data-2.0.17/packages/esp32/tools/esptool_py/4.5.1/esptool/cmds.py:152: SyntaxWarning: 'return' in a 'finally' block
+  return inst
+Sketch uses 279509 bytes (21%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 21672 bytes (6%) of dynamic memory, leaving 306008 bytes for local variables. Maximum is 327680 bytes.

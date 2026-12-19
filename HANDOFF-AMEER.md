@@ -2,6 +2,20 @@
 
 From Marven's software helpers. Date: 2026-12-19. **Nothing here touched your repo, your boards or your firmware.** Everything below is files on Marven's laptop and in the private `Final-FYP` repo. The firmware is yours; every item is a recommendation.
 
+## 0. Please read first: firmware safety bugs (added 2026-12-19)
+
+All 18 sketches compile. In simulation on a laptop, your `automatic_control_code.ino` showed 3 high-severity problems
+(details and repro in `18-firmware-sim/REPORT.md`; not verified on your hardware):
+
+1. Any serial line other than `A` switches to manual mode before it is checked, so a typo or noise stops all automatic control.
+2. Manual mode skips every fail-safe and has no time-out (the cooler stayed on with both temperature sensors lost).
+3. A soil probe pulled out reads as dry, so the pump pulses every 10 minutes indefinitely.
+
+**Please do not leave the box running unattended until these are fixed.** A minimal diff for the first one is in
+`18-firmware-sim/diffs/`; it is untested on a board. Also new since the list below: a web app with demo data
+(`20-iot/`, `21-farmer-ui/`, https://oradion.tech/chamber/), a new ESP32 client sketch (compiles, never run), and a
+mold demo (`15-mold-v3/09-demo-tuesday/`). Nothing connects to your boards today.
+
 ## 1. What was built, and where
 
 All paths are inside `Final-FYP/`. Test counts were run on the Nitro laptop.

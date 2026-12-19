@@ -1,0 +1,5 @@
+data/
+sketch/fyp_iot_client/secrets.h
+__pycache__/
+.pytest_cache/
+.coverage

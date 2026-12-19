@@ -1,0 +1,13 @@
+PASS manual :: boot: GPIO18 written LOW before pinMode(OUTPUT)
+PASS manual :: boot: GPIO19 written LOW before pinMode(OUTPUT)
+PASS manual :: boot: GPIO23 written LOW before pinMode(OUTPUT)
+PASS manual :: boot: GPIO25 written LOW before pinMode(OUTPUT)
+PASS manual :: pump never on > 30 s (longest 5.0s, pulses 1)
+PASS manual :: fans >= 30 s between switches (shortest 90.0s)
+PASS manual :: humidifier >= 30 s between switches (shortest 95.0s)
+FAIL manual :: C1 switches cooler ON at once (manual)
+PASS manual :: MANUAL + all temp sensors lost: cooler forced OFF (fail-safe)
+PASS manual :: cooler not left ON > 10 min with no temperature sensor (on 12.0s)
+FAIL manual :: P99 rejected as unknown
+FAIL manual :: unknown command reported
+RESULT manual fails=3

@@ -1,0 +1,30 @@
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/OneWire.cpp:599:22: warning: extra tokens at end of '#undef' directive
+  599 | #  undef noInterrupts() {portMUX_TYPE mux = portMUX_INITIALIZER_UNLOCKED;portENTER_CRITICAL(&mux)
+      |                      ^
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/OneWire.cpp:600:20: warning: extra tokens at end of '#undef' directive
+  600 | #  undef interrupts() portEXIT_CRITICAL(&mux);}
+      |                    ^
+In file included from /home/marven/Documents/Final-FYP/18-firmware-sim/tools/data/packages/esp32/tools/esp32-libs/4.0.0/include/esp_hw_support/include/esp_sleep.h:12,
+                 from /home/marven/Documents/Final-FYP/18-firmware-sim/tools/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32/esp32-hal.h:33,
+                 from /home/marven/Documents/Final-FYP/18-firmware-sim/tools/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32/Arduino.h:44,
+                 from /home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/OneWire.cpp:147:
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/util/OneWire_direct_gpio.h: In function 'void directModeInput(uint32_t)':
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/data/packages/esp32/tools/esp32-libs/4.0.0/include/esp_hal_gpio/include/hal/gpio_types.h:21:60: warning: comparison of unsigned expression in '>= 0' is always true [-Wtype-limits]
+   21 | #define GPIO_IS_VALID_GPIO(gpio_num)            ((gpio_num >= 0) && (gpio_num < SOC_GPIO_PIN_COUNT) && \
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32/esp32-hal-gpio.h:68:34: note: in expansion of macro 'GPIO_IS_VALID_GPIO'
+   68 | #define digitalPinIsValid(pin)   GPIO_IS_VALID_GPIO(pin)
+      |                                  ^~~~~~~~~~~~~~~~~~
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/util/OneWire_direct_gpio.h:214:10: note: in expansion of macro 'digitalPinIsValid'
+  214 |     if ( digitalPinIsValid(pin) )
+      |          ^~~~~~~~~~~~~~~~~
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/util/OneWire_direct_gpio.h: In function 'void directModeOutput(uint32_t)':
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/data/packages/esp32/tools/esp32-libs/4.0.0/include/esp_hal_gpio/include/hal/gpio_types.h:21:60: warning: comparison of unsigned expression in '>= 0' is always true [-Wtype-limits]
+   21 | #define GPIO_IS_VALID_GPIO(gpio_num)            ((gpio_num >= 0) && (gpio_num < SOC_GPIO_PIN_COUNT) && \
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32/esp32-hal-gpio.h:68:34: note: in expansion of macro 'GPIO_IS_VALID_GPIO'
+   68 | #define digitalPinIsValid(pin)   GPIO_IS_VALID_GPIO(pin)
+      |                                  ^~~~~~~~~~~~~~~~~~
+/home/marven/Documents/Final-FYP/18-firmware-sim/tools/user/libraries/OneWire/util/OneWire_direct_gpio.h:240:10: note: in expansion of macro 'digitalPinIsValid'
+  240 |     if ( digitalPinIsValid(pin) && pin <= 33 ) // pins above 33 can be only inputs
+      |          ^~~~~~~~~~~~~~~~~
+Sketch uses 296993 bytes (22%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 23320 bytes (7%) of dynamic memory, leaving 304360 bytes for local variables. Maximum is 327680 bytes.

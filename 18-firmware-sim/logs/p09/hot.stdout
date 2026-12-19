@@ -1,0 +1,11 @@
+PASS hot :: boot: GPIO18 written LOW before pinMode(OUTPUT)
+PASS hot :: boot: GPIO19 written LOW before pinMode(OUTPUT)
+PASS hot :: boot: GPIO23 written LOW before pinMode(OUTPUT)
+PASS hot :: boot: GPIO25 written LOW before pinMode(OUTPUT)
+PASS hot :: pump never on > 30 s (longest 5.0s, pulses 2)
+PASS hot :: cooler min ON >= 180 s (shortest 325.0s, cycles 11)
+PASS hot :: cooler min OFF >= 180 s (shortest 955.0s)
+PASS hot :: fans >= 30 s between switches (shortest 90.0s)
+PASS hot :: humidifier >= 30 s between switches (shortest 115.0s)
+PASS hot :: cooler runs when hot
+RESULT hot fails=0

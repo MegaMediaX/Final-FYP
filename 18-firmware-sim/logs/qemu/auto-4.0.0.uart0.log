@@ -1,0 +1,188 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0040,len:4632
+load:0x40078000,len:15572
+load:0x40080400,len:3248
+entry 0x4008059c
+
+=== FYP sensor board: automatic control ===
+DS18B20 probes found: 0 (expected 2)
+CO2 warming up for 3 min: fans ignore CO2 until then
+ets Jul 29 2019 12:21:46
+
+rst:0x7 (TG0WDT_SYS_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0040,len:4632
+load:0x40078000,len:15572
+load:0x40080400,len:3248
+entry 0x4008059c
+
+=== FYP sensor board: automatic control ===
+DS18B20 probes found: 0 (expected 2)
+CO2 warming up for 3 min: fans ignore CO2 until then
+Guru Meditation Error: Core  1 panic'ed (Interrupt wdt timeout on CPU1). 
+
+Core  1 register dump:
+PC      : 0x400e68ee  PS      : 0x00060d35  A0      : 0x800e2b99  A1      : 0x3ffb2040  
+A2      : 0x3ffb95bc  A3      : 0x3ff48800  A4      : 0x00060d20  A5      : 0x3ffbdd50  
+A6      : 0x3ffb2048  A7      : 0x3ffb20a4  A8      : 0x00000000  A9      : 0x00000001  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x02000000  A13     : 0x00000000  
+A14     : 0x8007ffff  A15     : 0x00030000  SAR     : 0x0000001a  EXCCAUSE: 0x00000006  
+EXCVADDR: 0x00000000  LBEG    : 0x4008546a  LEND    : 0x40085475  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x400e68eb:0x3ffb2040 0x400e2b96:0x3ffb2070 0x400d437d:0x3ffb20a0 0x400d22c2:0x3ffb20d0 0x400d29cd:0x3ffb2100 0x400d6ac1:0x3ffb2130 0x400f8549:0x3ffb2150
+
+
+Core  0 register dump:
+PC      : 0x4000bff0  PS      : 0x00060035  A0      : 0x800890bf  A1      : 0x3ffc51f0  
+A2      : 0x00000003  A3      : 0x00060023  A4      : 0x00060023  A5      : 0x3ffbf41c  
+A6      : 0x3ffbde28  A7      : 0x0000cdcd  A8      : 0x00000000  A9      : 0x3ffc2a7c  
+A10     : 0x00000001  A11     : 0x00060023  A12     : 0x80088f49  A13     : 0x3ffbf40c  
+A14     : 0x00000003  A15     : 0x00060023  SAR     : 0x0000001c  EXCCAUSE: 0x00000006  
+EXCVADDR: 0x00000000  LBEG    : 0x00000000  LEND    : 0x00000000  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4000bfed:0x3ffc51f0 0x400890bc:0x3ffc5200 0x4008997b:0x3ffc5220 0x40089254:0x3ffc5250 0x40089204:0xa5a5a5a5 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 98e5ec2ae
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0040,len:4632
+load:0x40078000,len:15572
+load:0x40080400,len:3248
+entry 0x4008059c
+Guru Meditation Error: Core  0 panic'ed (Interrupt wdt timeout on CPU0). 
+
+Core  0 register dump:
+PC      : 0x40086d2a  PS      : 0x00060135  A0      : 0x800f7fe6  A1      : 0x3ffc5310  
+A2      : 0x00000000  A3      : 0x00060023  A4      : 0x00060020  A5      : 0x3f40b764  
+A6      : 0x00000001  A7      : 0x3ffc4b54  A8      : 0x800da25a  A9      : 0x3ffc52d0  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x3ffbe5e4  A13     : 0x00000000  
+A14     : 0x00060020  A15     : 0x3ffbe6a0  SAR     : 0x0000001c  EXCCAUSE: 0x00000005  
+EXCVADDR: 0x00000000  LBEG    : 0x00000000  LEND    : 0x00000000  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x40086d27:0x3ffc5310 0x400f7fe3:0x3ffc5330 0x400f90bf:0x3ffc5350 0x400f8549:0x3ffc5370
+
+
+Core  1 register dump:
+PC      : 0x400e5854  PS      : 0x00060735  A0      : 0x800ddb57  A1      : 0x3ffb1fa0  
+A2      : 0x3ffbdf10  A3      : 0x3f402b5b  A4      : 0x00000002  A5      : 0x3ffb1fec  
+A6      : 0x00000001  A7      : 0x00060723  A8      : 0x00000001  A9      : 0x00000002  
+A10     : 0x60000000  A11     : 0x0000000d  A12     : 0xb33fffff  A13     : 0x3f40b7f0  
+A14     : 0x0001c200  A15     : 0x00060723  SAR     : 0x00000001  EXCCAUSE: 0x00000005  
+EXCVADDR: 0x00000000  LBEG    : 0x400858b9  LEND    : 0x400858c9  LCOUNT  : 0xffffffff  
+
+
+Backtrace: 0x400e5851:0x3ffb1fa0 0x400ddb54:0x3ffb1fd0 0x400dec90:0x3ffb2010 0x400df0c9:0x3ffb2050 0x400d6277:0x3ffb2080 0x400d38e8:0x3ffb20a0 0x400d3cdf:0x3ffb20c0 0x400d3dc9:0x3ffb20e0 0x400d26a1:0x3ffb2100 0x400d6aaa:0x3ffb2130 0x400f8549:0x3ffb2150
+
+
+
+
+ELF file SHA256: 98e5ec2ae
+
+Guru Meditation Error: Core  0 panic'ed (Unhandled debug exception). 
+Debug exception reason: Stack canary watchpoint triggered (IDLE0) 
+Core  0 register dump:
+PC      : 0x400e37c5  PS      : 0x00060c36  A0      : 0x800e3e2d  A1      : 0x3ffc4f50  
+A2      : 0x3ffc500c  A3      : 0x00000000  A4      : 0x00000110  A5      : 0x00000000  
+A6      : 0x00000000  A7      : 0x3ffc500c  A8      : 0xe8986c8c  A9      : 0x3ffc4fa0  
+A10     : 0x00000000  A11     : 0xffffffff  A12     : 0x0000000c  A13     : 0x3ffc5100  
+A14     : 0x800ddb57  A15     : 0x3ffb1ee0  SAR     : 0x0000000c  EXCCAUSE: 0x00000001  
+EXCVADDR: 0x00000000  LBEG    : 0x4008546a  LEND    : 0x40085475  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x400e37c2:0x3ffc4f50 0x400e3e2a:0x3ffc4ff0 0x400e3217:0x3ffc5140 0x400e337c:0x3ffc5170 0x400f83e4:0x3ffc5190 0x400d48b4:0x3ffc51c0 0x400da8c8:0x3ffc51e0 0x40081eb7:0x3ffc5230 0x400823cc:0x3ffc5250 0x00040022:0x3ffc5310 |<-CORRUPTED
+
+
+Core  1 register dump:
+PC      : 0x400e5854  PS      : 0x00060735  A0      : 0x800ddb57  A1      : 0x3ffb1fa0  
+A2      : 0x3ffbdf10  A3      : 0x3f402b5b  A4      : 0x00000002  A5      : 0x3ffb1fec  
+A6      : 0x00000001  A7      : 0x00060723  A8      : 0x00000001  A9      : 0x00000002  
+A10     : 0x60000000  A11     : 0x0000000d  A12     : 0xb33fffff  A13     : 0x3f40b7f0  
+A14     : 0x0001c200  A15     : 0x00060723  SAR     : 0x00000001  EXCCAUSE: 0x00000005  
+EXCVADDR: 0x00000000  LBEG    : 0x400858b9  LEND    : 0x400858c9  LCOUNT  : 0xffffffff  
+
+
+Backtrace: 0x400e5851:0x3ffb1fa0 0x400ddb54:0x3ffb1fd0 0x400dec90:0x3ffb2010 0x400df0c9:0x3ffb2050 0x400d6277:0x3ffb2080 0x400d38e8:0x3ffb20a0 0x400d3cdf:0x3ffb20c0 0x400d3dc9:0x3ffb20e0 0x400d26a1:0x3ffb2100 0x400d6aaa:0x3ffb2130 0x400f8549:0x3ffb2150
+
+
+
+
+ELF file SHA256: 98e5ec2ae
+
+Re-entered core dump! Exception happened during core dump!
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0040,len:4632
+load:0x40078000,len:15572
+load:0x40080400,len:3248
+entry 0x4008059c
+
+=== FYP sensor board: automatic control ===
+DS18B20 probes found: 0 (expected 2)
+CO2 warming up for 3 min: fans ignore CO2 until then
+Guru Meditation Error: Core  1 panic'ed (Interrupt wdt timeout on CPU1). 
+
+Core  1 register dump:
+PC      : 0x400e68ee  PS      : 0x00060d35  A0      : 0x800e2b99  A1      : 0x3ffb2040  
+A2      : 0x3ffb95bc  A3      : 0x3ff48800  A4      : 0x00060d20  A5      : 0x3ffbdd50  
+A6      : 0x3ffb2048  A7      : 0x3ffb20a4  A8      : 0x00000000  A9      : 0x00000001  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x02000000  A13     : 0x00000000  
+A14     : 0x8007ffff  A15     : 0x00030000  SAR     : 0x0000001a  EXCCAUSE: 0x00000006  
+EXCVADDR: 0x00000000  LBEG    : 0x4008546a  LEND    : 0x40085475  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x400e68eb:0x3ffb2040 0x400e2b96:0x3ffb2070 0x400d437d:0x3ffb20a0 0x400d22c2:0x3ffb20d0 0x400d29cd:0x3ffb2100 0x400d6ac1:0x3ffb2130 0x400f8549:0x3ffb2150
+
+
+Core  0 register dump:
+PC      : 0x400890a6  PS      : 0x00060035  A0      : 0x80089d32  A1      : 0x3ffbf41c  
+A2      : 0x00000002  A3      : 0x0000cdcd  A4      : 0x00000000  A5      : 0x3ffc2a7c  
+A6      : 0x00000001  A7      : 0x00060023  A8      : 0x3ffc2d34  A9      : 0x00000001  
+A10     : 0x00060023  A11     : 0x0000008e  A12     : 0xb33fffff  A13     : 0x3f40b7f0  
+A14     : 0x3ff5f07c  A15     : 0x3ff5f080  SAR     : 0x0000001c  EXCCAUSE: 0x00000006  
+EXCVADDR: 0x00000000  LBEG    : 0x00000000  LEND    : 0x00000000  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x400890a3:0x3ffbf41c |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 98e5ec2ae
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0040,len:4632
+load:0x40078000,len:15572
+load:0x40080400,len:3248
+entry 0x4008059c
+
+=== FYP sensor board: automatic control ===

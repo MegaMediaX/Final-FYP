@@ -1,0 +1,26 @@
+# Used with compose.yaml on a host whose reverse proxy is Traefik (the n8n server).
+# Only adds routing labels and Traefik's network. No other service is changed.
+services:
+  app:
+    networks: [proxy]
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: n8n_default
+      traefik.http.routers.fypiot.rule: (Host(`oradion.tech`) || Host(`www.oradion.tech`)) && (Path(`/chamber`) || PathPrefix(`/chamber/`))
+      traefik.http.routers.fypiot.entrypoints: websecure
+      traefik.http.routers.fypiot.tls.certresolver: mytlschallenge
+      traefik.http.routers.fypiot.middlewares: fypiot-rate
+      traefik.http.routers.fypiot-login.rule: (Host(`oradion.tech`) || Host(`www.oradion.tech`)) && Path(`/chamber/api/v1/login`)
+      traefik.http.routers.fypiot-login.entrypoints: websecure
+      traefik.http.routers.fypiot-login.tls.certresolver: mytlschallenge
+      traefik.http.routers.fypiot-login.middlewares: fypiot-login-rate
+      traefik.http.services.fypiot.loadbalancer.server.port: "8770"
+      traefik.http.middlewares.fypiot-rate.ratelimit.average: "10"
+      traefik.http.middlewares.fypiot-rate.ratelimit.burst: "40"
+      traefik.http.middlewares.fypiot-login-rate.ratelimit.average: "10"
+      traefik.http.middlewares.fypiot-login-rate.ratelimit.period: 1m
+      traefik.http.middlewares.fypiot-login-rate.ratelimit.burst: "5"
+networks:
+  proxy:
+    external: true
+    name: n8n_default

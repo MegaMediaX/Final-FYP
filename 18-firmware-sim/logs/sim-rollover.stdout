@@ -1,0 +1,11 @@
+PASS rollover :: boot: GPIO18 written LOW before pinMode(OUTPUT)
+PASS rollover :: boot: GPIO19 written LOW before pinMode(OUTPUT)
+PASS rollover :: boot: GPIO23 written LOW before pinMode(OUTPUT)
+PASS rollover :: boot: GPIO25 written LOW before pinMode(OUTPUT)
+PASS rollover :: pump never on > 30 s (longest 5.0s, pulses 4)
+PASS rollover :: cooler min ON >= 180 s (shortest 325.0s, cycles 5)
+PASS rollover :: cooler min OFF >= 180 s (shortest 1150.0s)
+PASS rollover :: fans >= 30 s between switches (shortest 90.0s)
+PASS rollover :: humidifier >= 30 s between switches (shortest 115.0s)
+PASS rollover :: pump lockout 10 min holds across millis() wrap (min gap 600.0s, pulses 4)
+RESULT rollover fails=0

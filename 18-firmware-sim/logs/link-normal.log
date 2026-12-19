@@ -1,0 +1,18 @@
+scenario=normal jpeg=20000 cam2Present=1
+controller RX overflow drops: Serial2(CAM1)=0 Serial1(CAM2)=0
+camera config: fb_location=0 frame=8 grab_mode(raw)=915048011 sccb_i2c_port(raw)=0
+--- laptop view ---
+FYP CAPTURE CONTROLLER READY. Send 'c' to take one photo from each camera.
+CAPTURE START
+IMG CAM1 20000  [20000 bytes, intact]
+DONE CAM1
+IMG CAM2 20000  [20000 bytes, intact]
+DONE CAM2
+CAPTURE END
+CAPTURE START
+IMG CAM1 20000  [20000 bytes, intact]
+DONE CAM1
+IMG CAM2 20000  [20000 bytes, intact]
+DONE CAM2
+CAPTURE END
+RESULT images=4 intact=4

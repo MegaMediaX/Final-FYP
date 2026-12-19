@@ -1,0 +1,25 @@
+{
+  "name": "ml-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ML-only explainer for the mold detector",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "stills": "node stills.cjs",
+    "render": "remotion render src/index.ts ML out/ml-explainer.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/player": "4.0.550",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "5.8.3",
+    "vite": "^6.0.0"
+  }
+}

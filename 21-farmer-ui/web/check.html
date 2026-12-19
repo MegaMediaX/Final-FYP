@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f5f0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Check now</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/check.css">
+</head>
+<body>
+  <header><a id="back" href="./">← Back</a><h1 id="title">Camera check</h1></header>
+  <main>
+    <p id="sim" class="sim" hidden></p>
+    <div id="verdict" class="verdict idle" role="status" aria-live="polite"></div>
+    <ol id="steps"></ol>
+    <button id="go" type="button" class="primary">Check now</button>
+    <div class="examples"><span id="ex-label"></span><button id="ex-ok" type="button"></button><button id="ex-bad" type="button"></button></div>
+    <p id="note" class="note"></p>
+  </main>
+  <script type="module" src="js/check.js"></script>
+</body>
+</html>

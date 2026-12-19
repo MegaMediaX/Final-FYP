@@ -2,8 +2,11 @@
 Marven's brief: "perfect the system that detects mold and diseases, because it's not acceptable." Budget 5 Opus, 20 Sonnet, 100 Haiku helpers in total. Local only: no push, nothing sent to Ameer, no paid services.
 Why: v2.2 colour-rule photo check fails on real photos (scene AUC about 0.60, 3.5 % of mold photos caught; `../14-review-fixes/results-register.md`). v3 replaces it with a pretrained CNN/ViT trained on public real photos.
 
-## Status (updated as the run goes; see end of file)
-Protocol written and under independent Opus review; data downloading. No model trained, no test image opened yet.
+## Current state (2026-12-19)
+Both locked studies are done: v3 supervised **NOT PASSED** overall; healthy-only proof of concept **PASS on D-ZEN, FAIL on
+D-MEND** (`04-reports/`). No real chamber photo was or will be used. Demo and "Check now" in `09-demo-tuesday/`;
+second opinion for the web app in `10-vps-second-opinion/` (a copy runs in `../20-iot/server/opinion/`). The second
+opinion has never had a real API call. The sections further down are the run log as written at the time.
 
 ## Layout
 | Folder | Contents |
@@ -14,6 +17,11 @@ Protocol written and under independent Opus review; data downloading. No model t
 | `03-results/` | CV results, `FROZEN.txt` hashes, locked-test results (written once) |
 | `04-reports/` | final report, what still needs real chamber photos |
 | `05-reviews/` | Opus protocol review, final audit |
+| `06-better-approach/` | research and ranking that led to the healthy-only detector |
+| `07-proof-of-concept/` | protocol, code and locked one-shot results |
+| `08-blind-check/` | search for a new data set for a blind check (none usable) |
+| `09-demo-tuesday/` | live demo, second opinion, "Check now" page |
+| `10-vps-second-opinion/` | second opinion module for the web server |
 | `.venv/` | Python 3.14 env (torch, timm, scikit-learn), git-ignored |
 
 ## Helper register (budget used / allowed: Opus 1/5, Sonnet 0/20, Haiku 3/100)

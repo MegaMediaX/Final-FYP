@@ -2,9 +2,16 @@
 
 Lead session: Sonnet. Helpers are routed by job complexity (see "Routing" below).
 Repo: https://github.com/MegaMediaX/Final-FYP (private)
-Last updated: 2026-12-17
+Last updated: 2026-12-19. Start with `README.md` for the current state; the status notes below the new block are history.
 
-## Status
+## Current state (2026-12-19)
+- Mold studies finished and locked (`15-mold-v3/`); thesis and defence pack written (`16-thesis/`, `17-defence/`), with TO FILL gaps.
+- Firmware compiled and simulated (`18-firmware-sim/`): 3 high-severity safety bugs, not fixed on any board.
+- Chamber app live with demo data at https://oradion.tech/chamber/ (`20-iot/`, `21-farmer-ui/`, `22-presentation-redesign/`).
+- Second opinion and farmer e-mail built, never run for real.
+- Repository pushed to `MegaMediaX/Final-FYP` on Marven's request (2026-12-19). Nothing sent to Ameer.
+
+## Status (history)
 - Teammates' files received 2026-12-16 (3 zips + 5 .md) and unzipped. Research helpers running (see 05-research-findings/).
 - Repo `Final-FYP` (this one) was created first, from a spoken title. Marven then asked to switch to Ameer's private repo `Fyp-balamand`. That invite has not reached MegaMediaX yet, so `Final-FYP` stays as the working repo. Leave `Final-FYP` as it is; do not delete it.
 - When `Fyp-balamand` is accessible: clone next to this folder, push only to a separate branch, never to main, never merge.
@@ -33,6 +40,15 @@ Last updated: 2026-12-17
 | `14-review-fixes/` | Fixes for the examiner's software/document issues: results register, scene-level statistics, untouched-test protocol, pinned environments + `reproduce.sh`, licences, remaining human items. |
 | `12-academic-review/` | Independent examiner-style review of all the work (verdict, ranked issues, fixes). Report only. |
 | `HANDOFF-AMEER.md` | Plain handoff for Ameer: what was built, honest limits, checklist, how to run tests. NOT sent. |
+| `15-mold-v3/` | Public-data mold studies, live demo (`09-demo-tuesday/`), server second opinion (`10-vps-second-opinion/`). Has its own INDEX.md. |
+| `16-thesis/` | Final thesis and what is still TO FILL. |
+| `17-defence/` | Slides, examiner questions, cheat sheet. |
+| `18-firmware-sim/` | Compile and simulation of every board sketch; `REPORT.md`. |
+| `19-ml-video/` | Explainer video of the machine-learning part. |
+| `20-iot/` | Server, simulated board, new ESP32 client sketch, deployment. |
+| `21-farmer-ui/` | Farmer web app (English and Arabic). |
+| `22-presentation-redesign/` | App redesign and examiner presentation. |
+| `README.md` | Front page: results, limits, how to run. |
 | `99-archive/` | Superseded material. |
 
 ## Autonomous run (started 2026-12-17 19:06 UTC, deadline 2026-12-18 19:06 UTC)

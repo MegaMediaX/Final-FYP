@@ -1,0 +1,13 @@
+--- automatic_control_code.ino	2026-12-19 12:49:13.443432890 +0200
++++ automatic_control_code.ino	2026-12-19 12:56:30.109913298 +0200
+@@ -447,6 +447,10 @@
+     buf[len] = 0; len = 0;
+     uint32_t now = millis();
+     if      (!strcmp(buf, "A"))  { manualMode = false; Serial.println("MODE,AUTO"); continue; }
++    bool known = !strcmp(buf, "F1") || !strcmp(buf, "F0") || !strcmp(buf, "H1") || !strcmp(buf, "H0") ||
++                 !strcmp(buf, "C1") || !strcmp(buf, "C0") || !strcmp(buf, "P")  || !strcmp(buf, "P0") ||
++                 (buf[0] == 'P' && atoi(buf + 1) >= 1 && atoi(buf + 1) <= 30);
++    if (!known) { Serial.printf("CMD,unknown=%s\n", buf); continue; }   // a typo keeps the current mode
+     manualMode = true;
+     if      (!strcmp(buf, "F1")) setFan(true, now, true);
+     else if (!strcmp(buf, "F0")) setFan(false, now, true);

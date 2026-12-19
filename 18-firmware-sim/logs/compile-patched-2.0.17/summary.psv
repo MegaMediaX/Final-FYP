@@ -1,0 +1,4 @@
+sketch|fqbn|result|warnings|flash|ram
+patched/fix-camera-config/camerascode_camera|esp32:esp32:esp32cam|OK|0|Sketch uses 349261 bytes (11%)|Global variables use 25988 bytes (7%)
+patched/fix-unknown-cmd/automatic_control_code|esp32:esp32:nodemcu-32s|OK|2|Sketch uses 280341 bytes (21%)|Global variables use 21936 bytes (6%)
+patched/proposals-all/automatic_control_code|esp32:esp32:nodemcu-32s|OK|0|Sketch uses 281105 bytes (21%)|Global variables use 21952 bytes (6%)

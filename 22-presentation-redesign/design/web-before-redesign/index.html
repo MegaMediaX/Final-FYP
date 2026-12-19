@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Mushroom chamber</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <h1 data-t="appName">Mushroom chamber</h1>
+      <button id="lang" type="button" class="plain" data-t="otherLang">العربية</button>
+    </div>
+    <div id="source-banner" class="banner demo" hidden></div>
+    <div id="link-banner" class="banner lost" role="alert" hidden></div>
+    <p id="updated" class="updated"></p>
+  </header>
+
+  <main>
+    <section id="view-login" class="view" hidden>
+      <h2 data-t="loginTitle">Access code</h2>
+      <form id="login" class="card">
+        <p data-t="loginHelp"></p>
+        <div class="field hosted-only" hidden><label for="user" data-t="userLabel">User name</label><input id="user" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="128" dir="ltr"></div>
+        <div class="field"><label for="token" class="hosted-only" data-t="passwordLabel" hidden>Password</label><input id="token" type="password" autocomplete="current-password" required aria-label="Access code" dir="ltr"></div>
+        <p id="login-error" class="result state-bad" role="alert" hidden></p>
+        <button class="primary" data-t="loginButton">Open</button>
+      </form>
+    </section>
+
+    <section id="view-now" class="view">
+      <div id="overall" class="overall"></div>
+      <h2 data-t="alertsTitle">Alarms</h2>
+      <ul id="alerts" class="alerts" aria-live="polite"></ul>
+      <div id="readings" class="readings"></div>
+      <h2 data-t="devices">Equipment</h2>
+      <ul id="devices" class="devices"></ul>
+      <h2 data-t="cameraTitle">Camera check</h2>
+      <p id="timer-state" class="hint"></p>
+      <div id="bays"></div>
+      <p class="explain" data-t="camExplain"></p>
+      <h2 data-t="historyTitle">History</h2>
+      <div class="segmented" id="ranges">
+        <button type="button" data-hours="6" data-t="range_6">6 hours</button>
+        <button type="button" data-hours="24" data-t="range_24" aria-pressed="true">24 hours</button>
+        <button type="button" data-hours="168" data-t="range_168">7 days</button>
+      </div>
+      <p class="hint" data-t="gapNote"></p>
+      <div id="charts"></div>
+    </section>
+
+    <section id="view-control" class="view" hidden>
+      <p id="control-blocked" class="banner lost" hidden></p>
+      <p id="command-result" class="result" role="status" hidden></p>
+      <h2 data-t="controlTitle">Mode</h2>
+      <div id="mode-panel" class="card"></div>
+      <h2 data-t="manualEquipment" id="manual-title" hidden>Manual equipment</h2>
+      <div id="manual-panel" class="card" hidden></div>
+      <h2 data-t="setpointsTitle">Targets</h2>
+      <p id="sync-state" class="hint"></p>
+      <form id="setpoints" class="card" novalidate></form>
+    </section>
+
+    <section id="view-settings" class="view" hidden>
+      <h2 data-t="settingsTitle">Mold check timer</h2>
+      <p class="hint" data-t="settingsHelp"></p>
+      <p id="schedule-result" class="result" role="status" hidden></p>
+      <form id="schedule" class="card" novalidate></form>
+      <p class="explain" data-t="camExplain"></p>
+    </section>
+    <button id="logout" type="button" class="plain" data-t="logout">Sign out</button>
+      <p class="ai-link"><a href="ai.html">How the AI mold check works →</a></p>
+  </main>
+
+  <nav id="tabs">
+    <button type="button" data-view="now" aria-current="page"><span aria-hidden="true">●</span><span data-t="tabNow">Now</span></button>
+    <button type="button" data-view="control" hidden><span aria-hidden="true">⇄</span><span data-t="tabControl">Controls</span></button>
+    <button type="button" data-view="settings"><span aria-hidden="true">⚙</span><span data-t="tabSettings">Settings</span></button>
+  </nav>
+
+  <dialog id="confirm">
+    <form method="dialog">
+      <h2 data-t="confirmTitle">Please confirm</h2>
+      <div id="confirm-body"></div>
+      <div class="dialog-actions">
+        <button value="cancel" class="plain" data-t="cancel" autofocus>Cancel</button>
+        <button value="ok" class="primary" data-t="confirm">Yes, change</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

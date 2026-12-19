@@ -1,0 +1,6 @@
+# Send only the server and the web app to the build. Never data, secrets or the rest of the project.
+*
+!20-iot/server
+!21-farmer-ui/web
+**/__pycache__
+**/.*

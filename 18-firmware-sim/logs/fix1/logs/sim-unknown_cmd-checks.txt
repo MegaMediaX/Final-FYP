@@ -1,0 +1,4 @@
+PASS unknown_cmd :: typo reported as unknown
+PASS unknown_cmd :: board stays in AUTO after an unknown command (got 'CTRL,mode=AUTO,f')
+PASS unknown_cmd :: cooler still controlled after typo (T rises to 32 C ambient)
+RESULT unknown_cmd fails=0

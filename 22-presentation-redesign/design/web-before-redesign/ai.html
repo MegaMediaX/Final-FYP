@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <title>How the mold check works</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/ai.css">
+</head>
+<body class="ai-page">
+<header><p><a href="./">← Back to the chamber</a></p></header>
+<main class="ai">
+  <h1>How the mold check works</h1>
+  <p class="lead">A proof of concept on public photos. It has not been tested in a real chamber.</p>
+  <p>The idea: show the program only <b>healthy</b> photos, then flag any new photo that looks unlike them. It does not name a disease.</p>
+
+  <h2>Step by step</h2>
+  <ol class="flow">
+    <li><h3>Collect healthy photos</h3><p>Photos of the same place, camera and light where it will be used.</p></li>
+    <li><h3>Turn each photo into numbers</h3><p>A neural network (ResNet-50, already trained on everyday images) describes small patches of a 256-pixel photo. We do not retrain it.</p></li>
+    <li><h3>Build a memory of "healthy"</h3><p>10% of the healthy patch descriptions are kept as the reference.</p></li>
+    <li><h3>Set the alarm line</h3><p>Other healthy photos, not in the memory, decide how different is too different.</p></li>
+    <li><h3>Compare a new photo</h3><p>Each patch is matched to its closest healthy patch. A large distance means "unusual" and can be drawn as a heat map.</p></li>
+    <li><h3>Decide</h3><p>Below the line: looks like the healthy photos. Above it: go and look. The live demo waits for 3 photos in a row before raising the alarm.</p></li>
+    <li class="todo"><h3>Run on the farmer's timer (not connected yet)</h3><p>The timer and bay choice exist in this app. The link from the detector to the timer is still to be written, and no camera has been connected.</p></li>
+  </ol>
+
+  <h2>How it was tested</h2>
+  <p>The rules and pass marks were written down before scoring. Test photos were kept apart and scored once. <b>AUC</b> shows how well sick and healthy are separated: 1.0 is perfect, 0.5 is guessing.</p>
+
+  <div class="result pass"><h3>✔ One controlled cabin (Zenodo): PASS</h3>
+    <p>AUC 0.999 · disease found 650 of 652 (99.7%) · false alarms 6 of 167 (3.6%).</p>
+    <p>One room, one light, single centred mushrooms, so this is the easy case.</p></div>
+  <div class="result fail"><h3>✖ Mushroom bags (Mendeley): FAIL</h3>
+    <p>AUC 0.782 · mold found 24 of 128 (19%) · false alarms 4.5%.</p>
+    <p>It missed most of the mold.</p></div>
+  <div class="result fail"><h3>✖ Healthy time-lapse (M18K): too many false alarms</h3>
+    <p>35 of 45 healthy photos raised an alarm (78%). 2 of 3 time blocks alarmed. "Healthy" is assumed, and there are no timestamps, so there is no per-day figure.</p></div>
+  <div class="result none"><h3>? Phone photos of green mold: inconclusive</h3>
+    <p>Only 4 mold and 5 healthy test groups: too few to say anything.</p></div>
+
+  <h2>What we tried first</h2>
+  <p>A network trained on labelled mold and disease photos did not pass either: on photos from another source its AUC was 0.625 with 82% false alarms. An earlier colour-rule check could not tell mold from healthy on real photos.</p>
+
+  <h2>Limits</h2>
+  <ul>
+    <li>Public datasets only. No result here is the accuracy in our chamber.</li>
+    <li>It does not carry over from one place to another: each site needs its own healthy photos.</li>
+    <li>The healthy-only test was run after the first network's test results had been seen, so it is not a blind test.</li>
+    <li>It uses a neural network, which departs from the project's first "no CNN" requirement.</li>
+  </ul>
+
+  <h2>Next</h2>
+  <p>Mount the camera with fixed light, photograph healthy beds, rebuild the memory there, and measure false alarms over several days before trusting it.</p>
+</main>
+</body>
+</html>

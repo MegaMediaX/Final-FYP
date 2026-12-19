@@ -39,3 +39,12 @@ This FYP is a proof of concept on public data only. After the cross-domain FAIL 
 
 ## What this work does not claim
 No real chamber photo was or will be used. The system is not validated for any real chamber, and nothing above may be quoted as chamber accuracy. The cross-domain failure shows that a model from one public data set does not carry over to another, and the same-site Mendeley failure shows that even a bank built at the target site was not enough there; this is stated as a limit of the proof of concept, not as a plan to collect chamber photos.
+
+## Addendum 2026-12-19: additions after the locked runs (not results)
+These were added for the demo and the web app. None was part of any pre-registered test, none changes a number above,
+and none is validated.
+- **AI second opinion** (Claude Opus) on flagged photos: built and tested with a fake client only. No real API call has been
+  made. It would send the flagged photo and 8 labelled public reference photos to Anthropic.
+- **"Check now"** flows (Nitro demo and web app) and a farmer e-mail: built; the e-mail has never been sent.
+- **Limits of the whole mold part:** public data only, never a real chamber; a camera photo from the chamber or the
+  laptop has not been evaluated; a "healthy" or green result means "looks like the healthy photos", not "no mold".

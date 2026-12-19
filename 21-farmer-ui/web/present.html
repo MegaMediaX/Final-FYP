@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <title>The mushroom chamber: a guided walkthrough</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/present.css">
+  <link rel="stylesheet" href="css/present-parts.css">
+  <link rel="stylesheet" href="css/present-explore.css">
+  <script type="module" src="js/present.js"></script>
+</head>
+<body class="pz">
+<a class="skip" href="#stage">Skip to the chapter</a>
+
+<header class="pz-top">
+  <a class="pz-brand" href="#start" aria-label="Back to the title screen">
+    <svg viewBox="0 0 40 40" aria-hidden="true" class="pz-logo"><path d="M6 21c0-8 6.3-13 14-13s14 5 14 13z" class="logo-cap"/><path d="M16 21h8l-1.2 11h-5.6z" class="logo-stem"/><path d="M4 35c6-2 10 2 16 0s10-2 16 0" class="logo-thread"/></svg>
+    <span>The mushroom chamber</span>
+  </a>
+  <p class="pz-where" id="pz-where" aria-live="polite"></p>
+  <button type="button" class="pz-menu" id="pz-menu" aria-expanded="false" aria-controls="pz-rail">Chapters</button>
+  <a class="pz-app" href="./">Open the live app <span aria-hidden="true">↗</span></a>
+</header>
+
+<nav class="pz-rail" id="pz-rail" aria-label="Chapters"><ol id="pz-rail-list"></ol></nav>
+
+<main class="pz-stage" id="stage" tabindex="-1"></main>
+
+<footer class="pz-foot">
+  <button type="button" class="pz-nav" id="pz-prev"><span aria-hidden="true">←</span> Back</button>
+  <div class="pz-progress" aria-hidden="true"><div class="pz-progress-bar" id="pz-bar"></div></div>
+  <span class="pz-count" id="pz-count"></span>
+  <span class="pz-keys" aria-hidden="true">← → or space</span>
+  <button type="button" class="pz-nav pz-next" id="pz-next">Next <span aria-hidden="true">→</span></button>
+</footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Its own project, network and volume. Shares nothing with any other application on the host.
+name: fyp-iot
+services:
+  app:
+    build:
+      context: ../..
+      dockerfile: 20-iot/deploy/Dockerfile
+      args:
+        BASE: ${BASE:-python:3.12-slim}
+    image: fyp-iot:${FYP_TAG:-current}
+    env_file: ${FYP_ENV_FILE:-/etc/fyp-iot/fyp-iot.env}
+    ports:
+      - "127.0.0.1:${FYP_PORT:-8770}:8770"   # loopback only; the reverse proxy adds HTTPS
+    volumes:
+      - data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    memswap_limit: 256m
+    cpus: 0.5
+    pids_limit: 100
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: { max-size: "5m", max-file: "3" }
+volumes:
+  data:

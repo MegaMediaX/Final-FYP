@@ -1,0 +1,11 @@
+PASS soil_dry_probe :: boot: GPIO18 written LOW before pinMode(OUTPUT)
+PASS soil_dry_probe :: boot: GPIO19 written LOW before pinMode(OUTPUT)
+PASS soil_dry_probe :: boot: GPIO23 written LOW before pinMode(OUTPUT)
+PASS soil_dry_probe :: boot: GPIO25 written LOW before pinMode(OUTPUT)
+PASS soil_dry_probe :: pump never on > 30 s (longest 5.0s, pulses 3)
+PASS soil_dry_probe :: cooler min ON >= 180 s (shortest 325.0s, cycles 7)
+PASS soil_dry_probe :: cooler min OFF >= 180 s (shortest 2515.0s)
+PASS soil_dry_probe :: fans >= 30 s between switches (shortest 90.0s)
+PASS soil_dry_probe :: humidifier >= 30 s between switches (shortest 115.0s)
+PASS soil_dry_probe :: probe out of soil (raw 4095): pump does not keep pulsing (pulses in 6 h: 3, water ~15 s of pump)
+RESULT soil_dry_probe fails=0

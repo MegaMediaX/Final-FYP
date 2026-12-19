@@ -1,0 +1,17 @@
+/* "How the AI works" page. Colours and base type come from app.css. */
+main.ai { max-width: 40rem; padding-block-end: 2rem; }
+body.ai-page { padding-block-end: 1rem; }
+.lead { font-size: 1.1rem; font-weight: 700; }
+ol.flow { list-style: none; padding: 0; counter-reset: step; }
+ol.flow > li { counter-increment: step; border: 2px solid var(--line); border-radius: 0.7rem; padding: 0.7rem 0.8rem; margin-block-end: 2rem; position: relative; }
+ol.flow > li:not(:last-child)::after { content: "↓"; position: absolute; inset-block-end: -1.75rem; inset-inline-start: 50%; font-size: 1.4rem; }
+ol.flow h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+ol.flow h3::before { content: counter(step) ". "; }
+ol.flow p { margin: 0.2rem 0; }
+.result { border: 2px solid var(--line); border-radius: 0.7rem; padding: 0.7rem 0.8rem; margin-block-end: 0.8rem; }
+.result h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+.result p { margin: 0.2rem 0; }
+.pass { background: var(--good-bg); }
+.fail { background: var(--warn-bg); }
+.none { background: var(--unknown-bg); }
+.todo { border-style: dashed !important; }

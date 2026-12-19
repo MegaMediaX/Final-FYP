@@ -1,0 +1,4 @@
+sketch|fqbn|result|warnings|flash|ram
+patched/fix-camera-config|esp32:esp32:esp32cam|FAIL|0||
+patched/fix-unknown-cmd|esp32:esp32:nodemcu-32s|FAIL|0||
+patched/proposals-all|esp32:esp32:nodemcu-32s|FAIL|0||

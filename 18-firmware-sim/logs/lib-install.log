@@ -1,0 +1,44 @@
+Downloading index: library_index.tar.bz2 0 B / 4.62 MiB    0.00%Downloading index: library_index.tar.bz2 827.13 KiB / 4.62 MiB   17.47%Downloading index: library_index.tar.bz2 1.65 MiB / 4.62 MiB   35.63%Downloading index: library_index.tar.bz2 2.48 MiB / 4.62 MiB   53.54%Downloading index: library_index.tar.bz2 3.30 MiB / 4.62 MiB   71.35%Downloading index: library_index.tar.bz2 3.98 MiB / 4.62 MiB   85.98%Downloading index: library_index.tar.bz2 downloaded
+Downloading index: package_index.tar.bz2 0 B / 113.03 KiB    0.00%Downloading index: package_index.tar.bz2 downloaded
+Downloading index: package_esp32_index.json 0 B / ?    0.00%Downloading index: package_esp32_index.json downloaded
+Downloading missing tool builtin:ctags@5.8-arduino12...
+builtin:ctags@5.8-arduino12 0 B / 555.43 KiB    0.00%builtin:ctags@5.8-arduino12 downloaded
+Installing builtin:ctags@5.8-arduino12...
+Skipping tool configuration....
+builtin:ctags@5.8-arduino12 installed
+Downloading missing tool builtin:dfu-discovery@0.1.2...
+builtin:dfu-discovery@0.1.2 0 B / 1.65 MiB    0.00%builtin:dfu-discovery@0.1.2 352.00 KiB / 1.65 MiB   20.81%builtin:dfu-discovery@0.1.2 759.13 KiB / 1.65 MiB   44.89%builtin:dfu-discovery@0.1.2 1.07 MiB / 1.65 MiB   64.55%builtin:dfu-discovery@0.1.2 downloaded
+Installing builtin:dfu-discovery@0.1.2...
+Error initializing instance: installing builtin:dfu-discovery@0.1.2 tool: Cannot install tool builtin:dfu-discovery@0.1.2: checking local archive integrity
+Downloading missing tool builtin:mdns-discovery@1.1.0...
+builtin:mdns-discovery@1.1.0 0 B / 3.07 MiB    0.00%builtin:mdns-discovery@1.1.0 399.14 KiB / 3.07 MiB   12.69% 00m01sbuiltin:mdns-discovery@1.1.0 799.14 KiB / 3.07 MiB   25.41% 00m01sbuiltin:mdns-discovery@1.1.0 1.19 MiB / 3.07 MiB   38.63%builtin:mdns-discovery@1.1.0 1.95 MiB / 3.07 MiB   63.56%builtin:mdns-discovery@1.1.0 2.76 MiB / 3.07 MiB   89.76%builtin:mdns-discovery@1.1.0 downloaded
+Installing builtin:mdns-discovery@1.1.0...
+Error initializing instance: installing builtin:mdns-discovery@1.1.0 tool: Cannot install tool builtin:mdns-discovery@1.1.0: testing local archive integrity: testing archive checksum: archive hash differs from hash in index
+Downloading missing tool builtin:serial-discovery@1.5.2...
+builtin:serial-discovery@1.5.2 builtin:serial-discovery@1.5.2 already downloaded
+Installing builtin:serial-discovery@1.5.2...
+Skipping tool configuration....
+builtin:serial-discovery@1.5.2 installed
+Downloading missing tool builtin:serial-monitor@0.15.0...
+builtin:serial-monitor@0.15.0 builtin:serial-monitor@0.15.0 already downloaded
+Installing builtin:serial-monitor@0.15.0...
+Skipping tool configuration....
+builtin:serial-monitor@0.15.0 installed
+Error initializing instance: Error loading hardware platform: discovery builtin:mdns-discovery not installed
+Downloading DHT sensor library@1.4.7...
+DHT sensor library@1.4.7 0 B / 18.43 KiB    0.00%DHT sensor library@1.4.7 downloaded
+Installing DHT sensor library@1.4.7...
+Installed DHT sensor library@1.4.7
+Downloading Adafruit Unified Sensor@1.2.0...
+Adafruit Unified Sensor@1.2.0 0 B / 15.07 KiB    0.00%Adafruit Unified Sensor@1.2.0 downloaded
+Installing Adafruit Unified Sensor@1.2.0...
+Installed Adafruit Unified Sensor@1.2.0
+Downloading OneWire@2.3.8...
+OneWire@2.3.8 0 B / 22.55 KiB    0.00%OneWire@2.3.8 downloaded
+Installing OneWire@2.3.8...
+Installed OneWire@2.3.8
+Downloading DallasTemperature@4.1.0...
+DallasTemperature@4.1.0 0 B / 50.04 KiB    0.00%DallasTemperature@4.1.0 downloaded
+Installing DallasTemperature@4.1.0...
+Installed DallasTemperature@4.1.0
+Already installed Adafruit Unified Sensor@1.2.0

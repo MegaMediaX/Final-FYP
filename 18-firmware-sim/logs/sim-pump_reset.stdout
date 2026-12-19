@@ -1,0 +1,2 @@
+PASS pump_reset :: dry soil at boot: first pulse fires immediately after boot (no lockout after reset)
+RESULT pump_reset fails=0

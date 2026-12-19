@@ -1,0 +1,13 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0040,len:4868
+load:0x40078000,len:16516
+load:0x40080400,len:3580
+entry 0x400805b4
+E (1380) camera: Detected camera not supported.
+E (1382) camera: Camera probe failed with error 0x106(ESP_ERR_NOT_SUPPORTED)
+READY CAM1 CAMERA_FAIL

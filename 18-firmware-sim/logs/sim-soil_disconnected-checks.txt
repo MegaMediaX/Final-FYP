@@ -1,0 +1,2 @@
+PASS soil_disconnected :: soil AO lost (raw 0 -> ERR): pump never runs
+RESULT soil_disconnected fails=0
