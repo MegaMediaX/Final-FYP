@@ -1,5 +1,7 @@
 # Software (updated 19 Dec 2026, evening)
 
+> **Update, 19 Dec night:** the sketches now use the new CH2/CH3 pins (pump GPIO19, fans GPIO23), with safety, soil-probe, temperature-probe and camera fixes. Everything compiles; **nothing has been uploaded or tested on hardware**. Older notes below about the old map in the code no longer apply to the source. Boards still run the old firmware. `automatic_control_code` is now blocked from compiling; manual mode is unchanged and still skips the safety cut-offs.
+
 > **Relay map mismatch (19 Dec evening).** The hardware now has the pump on CH2 (GPIO19) and the chamber fans on CH3 (GPIO23) (`hardware.md`). `heat_cool_control_code`, `fan_control_code`, both Blynk sketches and `20-iot/sketch/fyp_iot_client` still drive fans on GPIO19 and the pump on GPIO23 (checked in the code). Uploading any of them would run the pump when the fans should run. Only `relay_sequence_test` (new, compiles, **never uploaded or run**) uses the new map. The code has not been changed yet.
 
 Core esp32 2.0.17. FQBN `esp32:esp32:nodemcu-32s` and `esp32:esp32:esp32cam`. Libraries: OneWire 2.3.8, DallasTemperature 4.0.6, DHT, RTClib, Blynk 1.4.0. The port is COM5 at 115200.

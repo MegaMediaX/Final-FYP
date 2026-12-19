@@ -14,8 +14,8 @@ struct Ch { const char *name; uint8_t pin; uint32_t maxMs; };
 Ch CH[8] = {
   {"-",                 255, 0},
   {"CH1 humidifier",     18, 10000},
-  {"CH2 chamber fans",   19, 10000},
-  {"CH3 pump",           23,  3000},
+  {"CH2 pump",           19,  3000},
+  {"CH3 chamber fans",   23, 10000},
   {"CH4 cooler fans",    25, 10000},
   {"CH5 camera LED",    255, 10000},   // driven by camera ESP32 GPIO27, not this board
   {"CH6 cooler HOT",     14,  5000},
@@ -55,6 +55,7 @@ void loop() {
   int n = c - '0';
   allOff();
   if (CH[n].pin == 255) { Serial.printf("%s has no pin set - skipped, all OFF\n", CH[n].name); return; }
+  if (n == 6 || n == 7) { digitalWrite(CH[4].pin, HIGH); delay(2000); }   // Peltier only with its fans
   digitalWrite(CH[n].pin, HIGH);
   active = n; onAt = millis();
   Serial.printf("%s -> ON (pin %d) for %lus, everything else OFF\n", CH[n].name, CH[n].pin, CH[n].maxMs / 1000);

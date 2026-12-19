@@ -12,7 +12,9 @@
 #      (harvest now), below 69 is below consumer grade (remove).
 #   4. Photo status, worst first: ALERT_MOLD, WARN_YELLOWING, WARN_BROWNING, HARVEST_SOON,
 #      NO_MUSHROOMS, OK, each with a suggested action.
-# The pair status is the worse of the two cameras.
+# The pair status is the worse of the two cameras. A frame that is too dark or burnt out is ERROR
+# (not judged). If a camera is missing or ERROR, the pair is never OK: it is the other camera's
+# warning if it has one, otherwise ERROR.
 #
 # Thresholds live in mushroom_status.json. They are starting values and must be calibrated
 # from real photos of the box (use --calibrate).
@@ -140,8 +142,27 @@ def prepare(path, cam, cfg):
     return img, roi, small, gains is not None
 
 
+def unjudgeable(roi, cfg):
+    """Why this bed area cannot be judged (too dark / burnt out), or None. Uses the raw colours."""
+    ex = cfg.get("frame_rules", {})
+    px = roi.resize((160, 120), Image.BOX).load()
+    pix = [px[x, y] for y in range(120) for x in range(160)]
+    v = sorted(max(p) for p in pix)
+    median_v = v[len(v) // 2] / 255.0
+    clip_v = 255 * cfg["pixel_classes"]["clip_v_min"]
+    clipped = sum(min(p) >= clip_v for p in pix) / len(pix)
+    if median_v < ex.get("dark_median_v_min", 0.12):
+        return f"too dark to judge (median brightness {median_v:.2f}): check the light"
+    if clipped >= ex.get("clipped_frac_max", 0.4):
+        return f"burnt out, cannot judge ({100 * clipped:.0f} % clipped): lower light or exposure"
+    return None
+
+
 def analyse_image(path, cam, cfg):
     img, roi, small, wb = prepare(path, cam, cfg)
+    reason = unjudgeable(roi, cfg)
+    if reason:
+        return {"camera": cam, "file": os.path.basename(path), "status": "ERROR", "warnings": [reason]}
     pc, cr = cfg["pixel_classes"], cfg["cell_rules"]
     cols, rows = cfg["grid_cols"], cfg["grid_rows"]
     W, H = small.size
@@ -180,7 +201,11 @@ def analyse_image(path, cam, cfg):
                 label = "MOLD_BLUE"
             elif f["pink"] >= cr["mold_frac_min"]:
                 label = "MOLD_PINK"
-            elif f["healthy"] >= cr["mushroom_healthy_frac_min"]:
+            # A mushroom cell has enough white or yellow pixels, or enough brown ones that are
+            # too light to be casing soil (a cap that has turned fully yellow or brown).
+            elif (f["healthy"] + f["yellowing"] >= cr["mushroom_healthy_frac_min"]
+                  or (mush / n >= cr["mushroom_healthy_frac_min"]
+                      and cell_l >= cr.get("brown_cap_lstar_min", 40))):
                 if k["yellowing"] / mush >= cr["yellowing_ratio_min"]:
                     label = "YELLOWING"
                 elif k["browning"] / mush >= cr["browning_ratio_min"] or cell_l < cr["lstar_remove"]:
@@ -228,6 +253,8 @@ def analyse_image(path, cam, cfg):
         "clipped_pct": round(100 * clipped / total_px, 1),
         "white_ref_used": wb,
         "warnings": (["too bright: lower light or exposure"] if clipped / total_px >= sr["clipped_frac_warn"] else [])
+                    + (["one mold-coloured cell (below the alert level): check by eye"]
+                       if 0 < n_mold < sr["mold_cells_alert"] else [])
                     + ([] if wb else ["no white card: colours not corrected"]),
         "_cells": cells, "_img": img,
     }
@@ -253,6 +280,18 @@ def worst(*statuses):
     return max(statuses, key=SEVERITY.index)
 
 
+def pair_from(statuses):
+    """Worst judged status. A half-judged pair keeps a warning but is never OK / NO_MUSHROOMS."""
+    statuses = list(statuses)
+    judged = [s for s in statuses if s != "ERROR"]
+    if not judged:
+        return "ERROR"
+    pair = worst(*judged)
+    if len(judged) < len(statuses) and pair in ("OK", "NO_MUSHROOMS"):
+        return "ERROR"
+    return pair
+
+
 LOG_FIELDS = ["logged", "pair_status", "camera", "file", "status", "mean_lstar", "cells_total", "cells_mushroom",
               "cells_off_white", "cells_browning", "cells_yellowing", "cells_mold", "healthy_pct", "browning_pct",
               "yellowing_pct", "green_pct", "blue_pct", "pink_pct", "clipped_pct", "white_ref_used", "warnings"]
@@ -262,8 +301,10 @@ def analyse_pair(paths, cfg=None, log_dir=None, annotate_out=True):
     """paths: dict like {"CAM1": path or None, "CAM2": path or None}. Returns (pair_status, results)."""
     cfg = cfg or load_cfg()
     results = []
-    for cam, path in sorted(paths.items()):
+    for cam in sorted(set(cfg["cameras"]) | set(paths)):
+        path = paths.get(cam)
         if not path:
+            results.append({"camera": cam, "file": "", "status": "ERROR", "warnings": ["no photo from this camera"]})
             continue
         try:
             res = analyse_image(path, cam, cfg)
@@ -272,7 +313,7 @@ def analyse_pair(paths, cfg=None, log_dir=None, annotate_out=True):
         results.append(res)
         if annotate_out and "_img" in res:
             annotate(res, cfg, os.path.splitext(path)[0] + "_status.jpg")
-    pair = worst(*[r["status"] for r in results]) if results else "ERROR"
+    pair = pair_from(r["status"] for r in results)
     if log_dir:
         log_path = os.path.join(log_dir, "status_log.csv")
         new = not os.path.exists(log_path)

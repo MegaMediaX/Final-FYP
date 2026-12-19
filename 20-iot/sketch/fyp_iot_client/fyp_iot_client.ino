@@ -31,7 +31,7 @@
 
 const uint8_t PIN_DS = 33, PIN_DHT = 27, PIN_SOIL_PWR = 26, PIN_SOIL[2] = {34, 35};
 const int PIN_CO2_RX = 16, PIN_CO2_TX = 17;
-const uint8_t PIN_HUM = 18, PIN_FAN = 19, PIN_PUMP = 23, PIN_COOL = 25;  // relays, active HIGH
+const uint8_t PIN_HUM = 18, PIN_FAN = 23, PIN_PUMP = 19, PIN_COOL = 25;  // relays, active HIGH
 const int SOIL_DRY_RAW = 4095, SOIL_WET_RAW[2] = {1331, 1734}, SOIL_FAULT_RAW = 50;
 const uint32_t SENSOR_MS = 5000, SOIL_MS = 60000, CO2_WARMUP_MS = 180000;
 #ifndef DEVICE_ID

@@ -1,5 +1,7 @@
 # Final-FYP: Index
 
+> **Update, 19 Dec night:** the sketches now use the new CH2/CH3 pins (pump GPIO19, fans GPIO23), with safety, soil-probe, temperature-probe and camera fixes. Everything compiles; **nothing has been uploaded or tested on hardware**. Older notes below about the old map in the code no longer apply to the source. Boards still run the old firmware. `automatic_control_code` is now blocked from compiling; manual mode is unchanged and still skips the safety cut-offs.
+
 Lead session: Sonnet. Helpers are routed by job complexity (see "Routing" below).
 Repo: https://github.com/MegaMediaX/Final-FYP (**public**: anyone can read every file; checked 2026-12-19)
 Last updated: 2026-12-19. Start with `README.md` for the current state; the status notes below the new block are history.

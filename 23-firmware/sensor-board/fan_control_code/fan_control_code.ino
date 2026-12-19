@@ -15,8 +15,8 @@
   Pin map (sensor ESP32)
     DHT22       : DATA GPIO27, VCC 3V3
     MH-Z14A CO2 : TXD (green) -> GPIO16, RXD (blue) -> GPIO17, Vin 5 V, GND
-    Relay IN2   : GPIO19 -> CH2 chamber fans (active HIGH, jumper on HIGH)
-    Relay IN1,3-6 : GPIO18, 23, 25, 13, 14 are held LOW (OFF) by this sketch.
+    Relay IN3   : GPIO23 -> CH3 chamber fans (active HIGH, jumper on HIGH)
+    Relay IN1,2,4,6,7 : GPIO18, 19, 25, 14, 13 are held LOW (OFF) by this sketch.
     Load        : 12 V + -> [F 2 A] -> COM2, NO2 -> both fans red (+),
                   both fans black (-) -> 12 V -. 1N4007 across each fan, stripe to +.
 
@@ -180,7 +180,7 @@ bool co2Update() {
 
 // ========================== FAN CONTROL MODULE ==============================
 // ---- relay pins and polarity ----
-const uint8_t RELAY_FANS_PIN     = 19;                       // CH2
+const uint8_t RELAY_FANS_PIN     = 23;                       // CH3
 const uint8_t RELAY_OTHER_PINS[] = {18, 23, 25, 13, 14};     // CH1, CH3-CH6, held OFF here
 const bool    RELAY_ACTIVE_LOW   = false;  // jumpers on HIGH: relay ON when the input is HIGH
 

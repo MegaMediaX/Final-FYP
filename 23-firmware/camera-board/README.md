@@ -7,7 +7,7 @@ Two ESP32-CAMs, one on each of two opposite walls facing each other, take a phot
 | `camerascode_camera/camerascode_camera.ino` | Each ESP32-CAM (`CAM_ID` "CAM1" or "CAM2"). Board: AI Thinker ESP32-CAM, Flash Frequency 40 MHz | v2: colour lock (fixed white balance and exposure, from the design brief). On both cameras. Protocol unchanged. |
 | `camerascode_camera_cam2/camerascode_camera_cam2.ino` | Camera 2 | Same sketch with `CAM_ID` "CAM2" (only difference). Camera 2 is upside down; `save_photos.py` rotates its photos 180 degrees |
 | `camerascode_controller/camerascode_controller.ino` | Camera board, NodeMCU-32S. Needs RTClib. | v2.1. On the board, schedule off. PING, clock and photos with light checked 19 Dec |
-| `save_photos.py` | Laptop (Thonny). Needs pyserial. | v2. Its 5 s timeout can drop large photos |
+| `save_photos.py` | Laptop (Thonny). Needs pyserial. | v2. Waits as long as bytes keep arriving; reopens the port after a serial error |
 | `mushroom_status.py` + `mushroom_status.json` | Laptop. Needs Pillow. | v1. Tried on white paper; real mushrooms not tested |
 | `live_view.py` + `live_view.html` | Laptop, slow live view for aiming the cameras | Sends `c` + newline, otherwise unchanged |
 
@@ -17,7 +17,7 @@ Two ESP32-CAMs, one on each of two opposite walls facing each other, take a phot
 |---|---|
 | `c` or `CAP` | Photo from Camera 1, then Camera 2 |
 | `CAP1` / `CAP2` | One camera only (one-camera tests) |
-| `PING1` / `PING2` | Link check, expects `PONG CAM1` / `PONG CAM2` |
+| `PING1` / `PING2` | Link check, expects `PONG CAM1` / `PONG CAM2`. A camera that is not working gives `ERROR CAMx no PONG` |
 | `LIGHT ON` / `LIGHT OFF` | Manual light test (relay board CH5, IN5 on GPIO27) |
 | `INT <min>` | Photo interval in minutes, 1-1440, kept in flash. Default 60. Shots fall on clock boundaries (60 = every full hour). |
 | `INT?` / `STATUS` | Interval, clock and next shot time |
@@ -50,7 +50,7 @@ Photos go to `photos/<YYYY-MM-DD>/CAM1_<stamp>.jpg` and `CAM2_<stamp>.jpg`. The 
 | OFF_WHITE | Mushroom cell whiteness L* < 80 (BROWNING if < 69) | Below wholesale whiteness: harvest now |
 | CASING | Dark (V <= 0.25) or dark brown, no mushroom pixels | Casing soil, ignored |
 
-Photo status, worst first: ALERT_MOLD (any mold cell), WARN_YELLOWING (any yellowing cell), WARN_BROWNING (browning cells >= 25 % of the mushroom cells), HARVEST_SOON (off-white cells >= 25 %), NO_MUSHROOMS, OK. Each status prints a suggested action; the sources are in the camera report, section 8. The pair status is the worse of the two photos.
+Photo status, worst first: ALERT_MOLD (2 or more mold cells), WARN_YELLOWING (any yellowing cell), WARN_BROWNING (browning cells >= 25 % of the mushroom cells), HARVEST_SOON (off-white cells >= 25 %), NO_MUSHROOMS, OK. Each status prints a suggested action; the sources are in the camera report, section 8. The pair status is the worse of the two photos. A frame that is too dark or burnt out is ERROR (not judged). With a camera missing or ERROR, the pair shows the other camera's warning, or else ERROR, never OK. A brown-only cell counts as a cap only if L* >= `brown_cap_lstar_min` (40, not yet calibrated against casing).
 
 Colour settings: `LOCK_COLOUR`, `WB_PRESET`, `AEC_VALUE` and `AGC_GAIN` at the top of the camera sketch; tune them from the first photos. Imaging light: two 12 V LED strips through CH5 of the 8-channel relay board (IN5 on GPIO27, active HIGH, common GND); `LIGHT_ENABLED` and `LIGHT_ACTIVE_LOW 0` in the controller (v2.1).
 

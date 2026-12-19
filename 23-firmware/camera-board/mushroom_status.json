@@ -78,10 +78,15 @@
     "browning_ratio_min": 0.3,
     "yellowing_ratio_min": 0.2,
     "lstar_harvest": 80,
-    "lstar_remove": 69
+    "lstar_remove": 69,
+    "brown_cap_lstar_min": 40
+  },
+  "frame_rules": {
+    "dark_median_v_min": 0.12,
+    "clipped_frac_max": 0.4
   },
   "status_rules": {
-    "mold_cells_alert": 1,
+    "mold_cells_alert": 2,
     "yellow_cells_warn": 1,
     "browning_share_warn": 0.25,
     "clipped_frac_warn": 0.1,

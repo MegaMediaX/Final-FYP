@@ -1,5 +1,7 @@
 # Plan: next steps in order (updated 19 Dec 2026, evening)
 
+> **Update, 19 Dec night:** the sketches now use the new CH2/CH3 pins (pump GPIO19, fans GPIO23), with safety, soil-probe, temperature-probe and camera fixes. Everything compiles; **nothing has been uploaded or tested on hardware**. Older notes below about the old map in the code no longer apply to the source. Boards still run the old firmware. `automatic_control_code` is now blocked from compiling; manual mode is unchanged and still skips the safety cut-offs.
+
 ## Step 0 (added 19 Dec evening): safety first, before any step below
 1. **Do not upload** `heat_cool_control_code`, `fan_control_code`, the Blynk sketches or `20-iot` code: they still use the old CH2/CH3 map and would run the pump as the fans.
 2. **Fit fuses** (list in `01-project-overview/hardware.md`), and decide on a thermal cut-out for the heater (TS1 or similar). None is fitted.

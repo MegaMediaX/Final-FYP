@@ -5,6 +5,8 @@
 //   controller sends "CAPTURE\n"   -> camera replies "CAPTURE_OK,<len>\n" followed by <len> raw JPEG bytes
 //                                     or "CAPTURE_FAIL\n" if the capture did not work
 //   controller sends "PING\n"      -> camera replies "PONG <CAM_ID>\n"
+//                                     or "CAMERA_FAIL <CAM_ID>\n" if the camera is not working
+// A camera that fails to start, or fails 3 captures in a row, restarts this board.
 //
 // Board: AI Thinker ESP32-CAM (esp32:esp32:esp32cam), esp32 core 2.0.17.
 // Keep this sketch free of other Serial prints after boot, because they would corrupt the link.
@@ -39,10 +41,15 @@
 #define HREF_GPIO_NUM     23
 #define PCLK_GPIO_NUM     22
 
+const int INIT_TRIES = 3;
+const int MAX_CAPTURE_FAILS = 3;
+const unsigned long FAILED_RESTART_MS = 60000;   // camera dead: restart and try again
+
 bool cameraOk = false;
+int captureFails = 0;                             // captures failed in a row
 
 bool cameraInit() {
-  camera_config_t config;
+  camera_config_t config = {};
   config.ledc_channel = LEDC_CHANNEL_0;
   config.ledc_timer = LEDC_TIMER_0;
   config.pin_d0 = Y2_GPIO_NUM;
@@ -66,8 +73,18 @@ bool cameraInit() {
   config.frame_size = psramFound() ? FRAMESIZE_VGA : FRAMESIZE_QVGA;
   config.jpeg_quality = 12;
   config.fb_count = 1;
-  config.fb_location = CAMERA_FB_IN_PSRAM;
-  return esp_camera_init(&config) == ESP_OK;
+  config.fb_location = psramFound() ? CAMERA_FB_IN_PSRAM : CAMERA_FB_IN_DRAM;
+  config.grab_mode = CAMERA_GRAB_WHEN_EMPTY;
+  for (int i = 0; i < INIT_TRIES; i++) {
+    if (esp_camera_init(&config) == ESP_OK) return true;
+    esp_camera_deinit();
+    pinMode(PWDN_GPIO_NUM, OUTPUT);       // power-cycle the sensor before the next try
+    digitalWrite(PWDN_GPIO_NUM, HIGH);
+    delay(200);
+    digitalWrite(PWDN_GPIO_NUM, LOW);
+    delay(200);
+  }
+  return false;
 }
 
 // Grab and throw away frames, so the photo is fresh and auto white balance has settled.
@@ -75,7 +92,8 @@ bool cameraInit() {
 void discardFrames(int n) {
   for (int i = 0; i < n; i++) {
     camera_fb_t* old = esp_camera_fb_get();
-    if (old) esp_camera_fb_return(old);
+    if (!old) break;                  // dead camera: do not wait for every frame to time out
+    esp_camera_fb_return(old);
   }
 }
 
@@ -84,8 +102,13 @@ void sendCapture() {
   camera_fb_t* fb = esp_camera_fb_get();
   if (!fb) {
     Serial.print("CAPTURE_FAIL\n");
+    if (++captureFails >= MAX_CAPTURE_FAILS) {
+      Serial.flush();
+      ESP.restart();
+    }
     return;
   }
+  captureFails = 0;
   Serial.printf("CAPTURE_OK,%u\n", (unsigned)fb->len);
   Serial.write(fb->buf, fb->len);
   esp_camera_fb_return(fb);
@@ -112,6 +135,7 @@ void setup() {
 }
 
 void loop() {
+  if (!cameraOk && millis() >= FAILED_RESTART_MS) ESP.restart();
   if (!Serial.available()) {
     delay(5);
     return;
@@ -122,6 +146,8 @@ void loop() {
     if (cameraOk) sendCapture();
     else Serial.print("CAPTURE_FAIL\n");
   } else if (cmd == "PING") {
-    Serial.printf("PONG %s\n", CAM_ID);
+    // The controller counts only a line starting "PONG" as a working link.
+    if (cameraOk && captureFails == 0) Serial.printf("PONG %s\n", CAM_ID);
+    else Serial.printf("CAMERA_FAIL %s\n", CAM_ID);
   }
 }

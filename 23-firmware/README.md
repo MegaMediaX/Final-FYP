@@ -1,5 +1,9 @@
 # 23-firmware: board code (hardware owner: Ameer)
 
+> **Latest (19 Dec, late):** `heat_cool_control_code` is uploaded to the sensor board and running, with a 16x2 I2C LCD (15 s per screen). Probes, DHT22, CO2 and both soil probes read; the humidifier switched on automatically. The float check is **switched off** (float not working), so the pump and humidifier can run dry. Fans, cooling and heating are not yet tested on automatic. The camera fixes are not uploaded. This replaces older "nothing uploaded" notes.
+
+> **Update, 19 Dec night:** the sketches now use the new CH2/CH3 pins (pump GPIO19, fans GPIO23), with safety, soil-probe, temperature-probe and camera fixes. Everything compiles; **nothing has been uploaded or tested on hardware**. Older notes below about the old map in the code no longer apply to the source. Boards still run the old firmware. `automatic_control_code` is now blocked from compiling; manual mode is unchanged and still skips the safety cut-offs.
+
 State on 19 December 2026. Code for the real boards. Not every sketch here has run on them. Board status: `03-status-and-progress/status-2026-12-19-hardware.md`.
 
 Toolchain: Arduino core `esp32:esp32` 2.0.17. FQBN `esp32:esp32:nodemcu-32s` for both NodeMCU-32S boards, `esp32:esp32:esp32cam` for the cameras. Libraries: OneWire 2.3.8, DallasTemperature 4.0.6, DHT sensor library (Adafruit), RTClib, Blynk 1.4.0.

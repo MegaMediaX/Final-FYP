@@ -35,6 +35,7 @@
 #include <Wire.h>
 #include <RTClib.h>
 #include <Preferences.h>
+#include <esp_task_wdt.h>
 
 const int CAM1_RX = 16, CAM1_TX = 17;
 const int CAM2_RX = 25, CAM2_TX = 26;
@@ -66,6 +67,7 @@ const uint32_t DEFAULT_INTERVAL_MIN = 60;    // change later with INT <min>
 const size_t   MAX_JPEG = 200000;            // VGA JPEG is about 13-30 kB
 const unsigned long HEADER_TIMEOUT_MS = 6000;
 const unsigned long BYTE_TIMEOUT_MS   = 3000;
+const uint32_t LOOP_WDT_S             = 60;   // restart if loop() hangs; fed before every photo
 
 RTC_DS3231 rtc;
 Preferences prefs;
@@ -79,14 +81,21 @@ String lineBuf;
 unsigned long lastCharMs = 0;
 
 // ---------- time helpers ----------
-bool rtcValid() {
+// One checked read: a lost-power DS3231 restarts in 2000, a bad I2C read gives junk.
+bool rtcRead(DateTime& t) {
   if (!rtcOk) return false;
-  return rtc.now().year() >= 2025;   // a lost-power DS3231 restarts in 2000
+  t = rtc.now();
+  return t.isValid() && t.year() >= 2025 && t.year() <= 2099;
+}
+
+bool rtcValid() {
+  DateTime t;
+  return rtcRead(t);
 }
 
 String stamp() {
-  if (!rtcValid()) return "NORTC_" + String(millis() / 1000);
-  DateTime t = rtc.now();
+  DateTime t;
+  if (!rtcRead(t)) return "NORTC_" + String(millis() / 1000);
   char b[20];
   snprintf(b, sizeof(b), "%04d%02d%02d_%02d%02d%02d", t.year(), t.month(), t.day(), t.hour(), t.minute(), t.second());
   return String(b);
@@ -101,9 +110,10 @@ String fmt(uint32_t unixT) {
 
 // Next shot on a clock boundary: with 60 min it fires at every full hour, with 30 min at :00 and :30.
 void planNext() {
-  if (rtcValid()) {
+  DateTime t;
+  if (rtcRead(t)) {
     uint32_t step = intervalMin * 60UL;
-    uint32_t now = rtc.now().unixtime();
+    uint32_t now = t.unixtime();
     nextShotUnix = (now / step + 1) * step;
   }
   lastShotMs = millis();
@@ -111,7 +121,12 @@ void planNext() {
 
 bool shotDue() {
   if (!autoOn) return false;
-  if (rtcValid()) return rtc.now().unixtime() >= nextShotUnix;
+  DateTime t;
+  if (rtcRead(t)) {
+    uint32_t now = t.unixtime();
+    if (nextShotUnix > now + intervalMin * 60UL) planNext();   // clock went back or plan was junk
+    return now >= nextShotUnix;
+  }
   return millis() - lastShotMs >= intervalMin * 60000UL;
 }
 
@@ -145,6 +160,7 @@ bool pingCam(HardwareSerial& cam, const char* name) {
 
 // Get one JPEG into RAM, check it, then stream it to the laptop.
 bool captureOnce(HardwareSerial& cam, const char* name, const String& st) {
+  esp_task_wdt_reset();
   while (cam.available()) cam.read();          // drop boot text and stale bytes
   cam.print("CAPTURE\n");
 
@@ -302,6 +318,8 @@ void setup() {
   planNext();
   printStatus();
   help();
+  esp_task_wdt_init(LOOP_WDT_S, true);       // panic and restart on a hang
+  enableLoopWDT();
 }
 
 unsigned long lastCheckMs = 0;

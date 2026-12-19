@@ -1,5 +1,7 @@
 # FYP mushroom chamber: handoff (19 Dec 2026)
 
+> **Update, 19 Dec night:** the sketches now use the new CH2/CH3 pins (pump GPIO19, fans GPIO23), with safety, soil-probe, temperature-probe and camera fixes. Everything compiles; **nothing has been uploaded or tested on hardware**. Older notes below about the old map in the code no longer apply to the source. Boards still run the old firmware. `automatic_control_code` is now blocked from compiling; manual mode is unchanged and still skips the safety cut-offs.
+
 > **Where these files are in this repository.** This handoff was written for Ameer's local `FYP-mushroom` folder. In Final-FYP:
 >
 > | Handoff path | Repository path |

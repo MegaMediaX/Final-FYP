@@ -33,8 +33,7 @@
     MH-Z14A CO2 : TXD (green) -> GPIO16, RXD (blue) -> GPIO17, Vin 5V, GND
     Relay board: 8-channel 5 V opto board (SRD-05VDC-SL-C), High/Low level trigger, channels 1-4 used,
     trigger jumpers of CH1-CH4 on HIGH. DC+ = 5 V, DC- = GND.
-    Relay IN1 humidifier GPIO18 | IN2 fans (intake + exhaust) GPIO19 | IN3 pump GPIO23 | IN4 cooler hot-side fans GPIO25 | IN7 TEC half 1 GPIO13 | IN6 TEC half 2 GPIO14
-    WARNING: OLD MAP. The box now has the PUMP on CH2 (GPIO19) and the FANS on CH3 (GPIO23). Do not upload until the code is changed.
+    Relay IN1 humidifier GPIO18 | IN2 pump GPIO19 | IN3 fans (intake + exhaust) GPIO23 | IN4 cooler hot-side fans GPIO25 | IN7 TEC half 1 GPIO13 | IN6 TEC half 2 GPIO14
     All GND joined. In the chamber the relay board DC+ comes from the 5 V buck, not from the ESP32 USB.
 
   Control limits (all in the CONTROL SETTINGS block below, easy to change)
@@ -60,6 +59,7 @@
 */
 #include "secrets.h"           // BLYNK_TEMPLATE_ID / NAME / AUTH_TOKEN, WIFI_SSID / PASS: must come first
 #include <WiFi.h>
+struct Alert;  // lets the sketch compile
 #include <BlynkSimpleEsp32.h>
 #include <OneWire.h>
 #include <DallasTemperature.h>
@@ -200,7 +200,8 @@ const int      SOIL_WET_RAW[SOIL_PROBES] = {1331, 1734};   // raw value = 100 % 
 uint32_t       soilReadIntervalMs = 60000;         // one reading per minute in the project
 const uint16_t SOIL_SETTLE_MS   = 150;             // power-on settling time
 const uint8_t  SOIL_SAMPLES     = 10;              // samples averaged per probe per reading
-const int      SOIL_FAULT_RAW   = 50;              // below this = wiring/power fault
+const int      SOIL_FAULT_RAW      = 300;          // below this = loose wire / short
+const int      SOIL_FAULT_HIGH_RAW = 4090;         // at or above = unplugged or in air
 
 // ---- results (read these from the rest of the program) ----
 int     soilProbeRaw[SOIL_PROBES]     = {-1, -1};
@@ -251,7 +252,7 @@ bool soilUpdate() {
     long sum = 0;
     for (uint8_t i = 0; i < SOIL_SAMPLES; i++) sum += analogRead(SOIL_AO_PIN[p]);
     soilProbeRaw[p] = (int)(sum / SOIL_SAMPLES);
-    bool ok = soilProbeRaw[p] >= SOIL_FAULT_RAW;
+    bool ok = soilProbeRaw[p] >= SOIL_FAULT_RAW && soilProbeRaw[p] < SOIL_FAULT_HIGH_RAW;
     soilProbePercent[p] = ok ? soilRawToPercent(p, soilProbeRaw[p]) : -1;
     if (ok) { sumPct += soilProbePercent[p]; soilValidCount++; }
   }
@@ -259,6 +260,8 @@ bool soilUpdate() {
 
   soilSensorOk        = soilValidCount > 0;
   soilMoisturePercent = soilSensorOk ? (sumPct + soilValidCount / 2) / soilValidCount : -1;
+  if (soilValidCount == 2 && abs(soilProbePercent[0] - soilProbePercent[1]) > 35)   // do not average a bad probe
+    soilMoisturePercent = max(soilProbePercent[0], soilProbePercent[1]);
 
   soilLastRead  = now;
   soilFirstRead = false;
@@ -400,8 +403,8 @@ bool lvlUpdate() {
 // ========================= ACTUATOR CONTROL MODULE ==========================
 // ---- relay pins and polarity ----
 const uint8_t RELAY_HUMIDIFIER_PIN = 18;
-const uint8_t RELAY_FANS_PIN       = 19;
-const uint8_t RELAY_PUMP_PIN       = 23;
+const uint8_t RELAY_FANS_PIN       = 23;
+const uint8_t RELAY_PUMP_PIN       = 19;
 const uint8_t RELAY_COOLER_FAN_PIN = 25;     // CH4: the 4 hot-side fans of the cooler (12 V, 0.8 A)
 const uint8_t RELAY_TEC1_PIN       = 13;     // CH7: TEC modules 1+2 (12 V, about 7.8 A)
 const uint8_t RELAY_TEC2_PIN       = 14;     // CH6: TEC modules 3+4 (12 V, about 7.8 A)
@@ -476,7 +479,7 @@ static void setCool(bool on, uint32_t now, bool force = false) {
 }
 static void setCoolFan(bool on) { coolFanOn = on; relayWrite(RELAY_COOLER_FAN_PIN, on); }
 static void setTec1(bool on)    { tec1On = on;    relayWrite(RELAY_TEC1_PIN, on); }
-static void setTec2(bool on)    { tec2On = on;    relayWrite(RELAY_TEC2_PIN, on); }
+static void setTec2(bool on)    { tec2On = on;    relayWrite(RELAY_TEC2_PIN, on); }  // TEC 2 = HEATING (reversed)
 
 // Cooler sequence, called every loop. Safety rule: a TEC relay is ON only while the hot-side fans run.
 static void coolSequence(uint32_t now) {
@@ -490,7 +493,8 @@ static void coolSequence(uint32_t now) {
     bool t1 = t >= COOLER_FAN_LEAD_MS;
     bool t2 = t >= COOLER_FAN_LEAD_MS + COOLER_TEC_STAGGER_MS;
     if (t1 != tec1On) setTec1(t1);
-    if (t2 != tec2On) setTec2(t2);
+    (void)t2;                       // TEC 2 is wired reversed (heating): not used for cooling
+    if (tec2On) setTec2(false);
   } else {
     if (tec1On) setTec1(false);
     if (tec2On) setTec2(false);

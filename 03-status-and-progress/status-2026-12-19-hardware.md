@@ -1,5 +1,9 @@
 # Status (updated 19 Dec 2026, 16:15 UTC; evening update below)
 
+> **Latest (19 Dec, late):** `heat_cool_control_code` is uploaded to the sensor board and running, with a 16x2 I2C LCD (15 s per screen). Probes, DHT22, CO2 and both soil probes read; the humidifier switched on automatically. The float check is **switched off** (float not working), so the pump and humidifier can run dry. Fans, cooling and heating are not yet tested on automatic. The camera fixes are not uploaded. This replaces older "nothing uploaded" notes.
+
+> **Update, 19 Dec night:** the sketches now use the new CH2/CH3 pins (pump GPIO19, fans GPIO23), with safety, soil-probe, temperature-probe and camera fixes. Everything compiles; **nothing has been uploaded or tested on hardware**. Older notes below about the old map in the code no longer apply to the source. Boards still run the old firmware. `automatic_control_code` is now blocked from compiling; manual mode is unchanged and still skips the safety cut-offs.
+
 ## Evening update (19 Dec)
 
 - **Relay map changed:** pump CH2 (GPIO19), chamber fans CH3 (GPIO23), LED strips CH5 (camera GPIO27), TEC C+D heating CH6, TEC A+B cooling CH7, CH8 unused. 12 V enters COM5. Full table: `01-project-overview/hardware.md`. Diagram redrawn (Rev D). It is assumed, not confirmed, that IN2/IN3 stayed on GPIO19/23.

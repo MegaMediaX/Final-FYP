@@ -25,14 +25,13 @@
     MH-Z14A CO2 : TXD (green) -> GPIO16, RXD (blue) -> GPIO17, Vin 5V, GND
     Relay board: 8-channel 5 V opto board (SRD-05VDC-SL-C), High/Low level trigger, channels 1-4, 6 and 7 used (CH5 = camera LED, camera board),
     trigger jumpers of CH1-CH4 on HIGH. DC+ = 5 V, DC- = GND.
-    Relay IN1 humidifier GPIO18 | IN2 fans (intake + exhaust) GPIO19 | IN3 pump GPIO23 | IN4 cooler hot-side fans GPIO25 | IN7 TEC half 1 GPIO13 | IN6 TEC half 2 GPIO14
-    WARNING: OLD MAP. The box now has the PUMP on CH2 (GPIO19) and the FANS on CH3 (GPIO23). Do not upload until the code is changed.
+    Relay IN1 humidifier GPIO18 | IN2 pump GPIO19 | IN3 fans (intake + exhaust) GPIO23 | IN4 cooler hot-side fans GPIO25 | IN7 TEC half 1 GPIO13 | IN6 TEC half 2 GPIO14
     All GND joined. In the chamber the relay board DC+ comes from the 5 V buck, not from the ESP32 USB.
 
   Control limits (all in the CONTROL SETTINGS block below, easy to change)
     Fans       ON  CO2 > 1000 ppm  or RH > 95 %     OFF  CO2 < 800 ppm and RH < 90 %
     Humidifier ON  RH  < 85 %                       OFF  RH >= 90 %
-    Cooling    ON  T   > 25.0 C                     OFF  T <= 18.0 C  (CH4 fans + CH7, min 3 min ON / 3 min OFF)
+    Cooling    ON  T   > 25.0 C                     OFF  T <= 22.0 C  (CH4 fans + CH7, min 3 min ON / 3 min OFF, max 60 min)
     Heating    ON  T   < 18.0 C                     OFF  T >= 20.0 C  (CH4 fans + CH6, max 5 min ON then 3 min rest)
     Cooling and heating: never together, and 10 min wait before switching from one mode to the other.
     Over-temperature: T > 27.0 C stops the heater and prints ALERT,HIGH_TEMP. T < 16.0 C for 10 min: ALERT,LOW_TEMP.
@@ -58,6 +57,8 @@
 #include <OneWire.h>
 #include <DallasTemperature.h>
 #include <DHT.h>
+#include <Wire.h>
+#include <esp_task_wdt.h>
 
 // ===================== DS18B20 TEMPERATURE MODULE ===========================
 // ---- configuration ----
@@ -82,7 +83,10 @@ DallasTemperature dsBus(&dsWire);
 static DeviceAddress dsAddr[DS_MAX_PROBES];
 enum DsState { DS_IDLE, DS_CONVERTING };
 static DsState  dsState    = DS_IDLE;
-static uint32_t dsLastTime = 0;
+static uint32_t dsLastTime = 0, dsLastRescan = 0;
+const float     DS_MAX_SPREAD_C    = 3.0;    // probes further apart than this = warning
+bool  dsMismatch = false;                    // the probes disagree
+float dsMinC = NAN, dsMaxC = NAN;            // coldest / hottest valid probe
 
 static void dsScan() {
   dsBus.begin();
@@ -103,6 +107,9 @@ void dsBegin() {
 bool dsUpdate() {
   uint32_t now = millis();
 
+  if (dsState == DS_IDLE && dsProbeCount < DS_EXPECTED_PROBES && now - dsLastRescan >= DS_RESCAN_MS) {
+    dsLastRescan = now; dsScan();              // look again for a lost probe
+  }
   if (dsProbeCount == 0) {                     // nothing on the bus: retry slowly
     if (now - dsLastTime >= DS_RESCAN_MS) { dsLastTime = now; dsScan(); }
     containerTemperatureC = NAN; dsValidCount = 0; dsSensorOk = false;
@@ -120,15 +127,21 @@ bool dsUpdate() {
   if (now - dsLastTime < DS_CONVERT_TIME_MS) return false;
   dsState = DS_IDLE;
 
-  float sum = 0; dsValidCount = 0;
+  float sum = 0; dsValidCount = 0; dsMinC = NAN; dsMaxC = NAN;
+  for (uint8_t i = 0; i < DS_MAX_PROBES; i++) probeTemperatureC[i] = NAN;
   for (uint8_t i = 0; i < dsProbeCount; i++) {
     float t = dsBus.getTempC(dsAddr[i]);
     // -127 = probe disconnected, 85 = power-on value (no real conversion)
     bool valid = (t != DEVICE_DISCONNECTED_C) && (t != 85.0f) && t > -55 && t < 125;
     probeTemperatureC[i] = valid ? t : NAN;
-    if (valid) { sum += t; dsValidCount++; }
+    if (valid) {
+      sum += t; dsValidCount++;
+      if (isnan(dsMinC) || t < dsMinC) dsMinC = t;
+      if (isnan(dsMaxC) || t > dsMaxC) dsMaxC = t;
+    }
   }
   containerTemperatureC = dsValidCount ? sum / dsValidCount : NAN;
+  dsMismatch = dsValidCount > 1 && dsMaxC - dsMinC > DS_MAX_SPREAD_C;
   dsSensorOk = dsValidCount > 0;
   if (!dsSensorOk) dsProbeCount = 0;           // force a re-scan next time
   return true;
@@ -194,13 +207,16 @@ const int      SOIL_WET_RAW[SOIL_PROBES] = {1331, 1734};   // raw value = 100 % 
 uint32_t       soilReadIntervalMs = 60000;         // one reading per minute in the project
 const uint16_t SOIL_SETTLE_MS   = 150;             // power-on settling time
 const uint8_t  SOIL_SAMPLES     = 10;              // samples averaged per probe per reading
-const int      SOIL_FAULT_RAW   = 50;              // below this = wiring/power fault
+const int      SOIL_FAULT_LOW_RAW  = 300;          // below this = loose wire / short (wet end is about 1300-1700)
+const int      SOIL_FAULT_HIGH_RAW = 4090;         // at or above this = unplugged or out of the soil (in air = 4095)
+const int      SOIL_MAX_SPREAD_PCT = 35;           // probes further apart than this are not averaged
 
 // ---- results (read these from the rest of the program) ----
 int     soilProbeRaw[SOIL_PROBES]     = {-1, -1};
 int     soilProbePercent[SOIL_PROBES] = {-1, -1};
 int     soilMoisturePercent = -1;
 uint8_t soilValidCount      = 0;
+bool    soilMismatch        = false;
 bool    soilSensorOk        = false;
 
 // ---- internal state ----
@@ -245,7 +261,7 @@ bool soilUpdate() {
     long sum = 0;
     for (uint8_t i = 0; i < SOIL_SAMPLES; i++) sum += analogRead(SOIL_AO_PIN[p]);
     soilProbeRaw[p] = (int)(sum / SOIL_SAMPLES);
-    bool ok = soilProbeRaw[p] >= SOIL_FAULT_RAW;
+    bool ok = soilProbeRaw[p] >= SOIL_FAULT_LOW_RAW && soilProbeRaw[p] < SOIL_FAULT_HIGH_RAW;
     soilProbePercent[p] = ok ? soilRawToPercent(p, soilProbeRaw[p]) : -1;
     if (ok) { sumPct += soilProbePercent[p]; soilValidCount++; }
   }
@@ -253,6 +269,12 @@ bool soilUpdate() {
 
   soilSensorOk        = soilValidCount > 0;
   soilMoisturePercent = soilSensorOk ? (sumPct + soilValidCount / 2) / soilValidCount : -1;
+  soilMismatch = soilValidCount == 2 && abs(soilProbePercent[0] - soilProbePercent[1]) > SOIL_MAX_SPREAD_PCT;
+  if (soilMismatch) {                              // one probe is probably wrong: trust the wetter one (no flooding)
+    soilMoisturePercent = max(soilProbePercent[0], soilProbePercent[1]);
+    Serial.printf("ALERT,SOIL_MISMATCH,soil1=%d,soil2=%d\n", soilProbePercent[0], soilProbePercent[1]);
+  } else if (soilValidCount == 1) Serial.println("ALERT,SOIL_ONE_PROBE");
+  else if (soilValidCount == 0)   Serial.println("ALERT,SOIL_NO_PROBE");
 
   soilLastRead  = now;
   soilFirstRead = false;
@@ -346,8 +368,8 @@ bool co2Update() {
 // ========================= ACTUATOR CONTROL MODULE ==========================
 // ---- relay pins and polarity ----
 const uint8_t RELAY_HUMIDIFIER_PIN = 18;
-const uint8_t RELAY_FANS_PIN       = 19;
-const uint8_t RELAY_PUMP_PIN       = 23;
+const uint8_t RELAY_FANS_PIN       = 23;     // CH3: chamber fans (12 V)
+const uint8_t RELAY_PUMP_PIN       = 19;     // CH2: water pump (5 V)
 const uint8_t RELAY_COOLER_FAN_PIN = 25;     // CH4: the 4 hot-side fans of the cooler (12 V, 0.8 A)
 const uint8_t RELAY_TEC1_PIN       = 13;     // CH7: TEC modules A+B = COOLING (12 V, about 7.8 A)
 const uint8_t RELAY_TEC2_PIN       = 14;     // CH6: TEC modules C+D, polarity REVERSED = HEATING (12 V, about 7.8 A)
@@ -362,7 +384,7 @@ const float    RH_FAN_OFF_PCT       = 90.0;   //          fans OFF below this
 const float    RH_HUM_ON_PCT        = 85.0;   // humidifier ON below this
 const float    RH_HUM_OFF_PCT       = 90.0;   // humidifier OFF at/above this
 const float    T_COOL_ON_C          = 25.0;   // cooling ON above this (required range 18-25 C)
-const float    T_COOL_OFF_C         = 18.0;   // cooling OFF at/below this
+const float    T_COOL_OFF_C         = 22.0;   // cooling OFF at/below this
 const float    T_HEAT_ON_C          = 18.0;   // heating ON below this
 const float    T_HEAT_OFF_C         = 20.0;   // heating OFF at/above this
 const float    T_HIGH_ALERT_C       = 27.0;   // above this: heater OFF at once + ALERT,HIGH_TEMP
@@ -383,6 +405,21 @@ const uint32_t COOLER_TEC_STAGGER_MS = 2000;  // TEC half 2 starts this long aft
 const uint32_t COOLER_FAN_RUNON_MS  = 60000;  // hot-side fans keep running this long after the TECs stop
 const uint32_t FAN_HUM_MIN_SWITCH_MS = 30000; // fans / humidifier: at least 30 s between changes
 const uint32_t CONTROL_INTERVAL_MS  = 1000;   // control decision once per second
+const uint32_t COOL_MAX_ON_MS       = 3600000; // cooling at most 60 min in one go
+const uint32_t COOL_REST_MS         = 300000;  // then at least 5 min OFF
+const uint32_t HUM_MAX_ON_MS        = 900000;  // humidifier at most 15 min in one go
+const uint32_t HUM_REST_MS          = 300000;  // then at least 5 min OFF
+const uint32_t CO2_FAIL_PERIOD_MS   = 600000;  // CO2 sensor failed: fans run CO2_FAIL_RUN_MS every period
+const uint32_t CO2_FAIL_RUN_MS      = 30000;
+const uint8_t  PUMP_MAX_PER_DAY     = 12;      // automatic pulses per 24 h
+const uint8_t  PUMP_MAX_NO_RISE     = 3;       // pulses without the soil getting wetter, then stop
+const int      SOIL_RISE_PCT        = 3;
+const bool     FLOAT_INTERLOCK      = false;  // SKIPPED for now (float not working): pump / humidifier can run DRY
+const uint8_t  FLOAT_PIN            = 36;      // 3V3 -> float -> GPIO36 -> 560 Ohm -> GND
+const int      FLOAT_THRESHOLD_RAW  = 2000;    // above = switch closed
+const bool     FLOAT_CLOSED_MEANS_OK = true;   // float mounted normally open: broken wire reads LOW
+const uint8_t  FLOAT_DEBOUNCE       = 3;       // same result this many checks (1 s each)
+bool waterOk = false;
 
 // ---- results / state ----
 bool fanOn = false, humOn = false, coolOn = false, heatOn = false, pumpOn = false;
@@ -400,6 +437,19 @@ static uint32_t heatChanged = 0, lastCoolStop = 0, lastHeatStop = 0, lowSince = 
 static bool     coolEverRun = false, heatEverRun = false;
 static uint32_t pumpStart = 0, pumpLastPulse = 0, pumpPulseMs = 5000;
 static bool     pumpEverRun = false;
+static uint32_t humRestSince = 0, coolRestSince = 0, pumpDayStart = 0;
+static bool     humResting = false, coolResting = false, pumpBlocked = false;
+static bool     co2Latch = false, rhLatch = false;
+static uint8_t  pumpToday = 0, pumpNoRise = 0, floatCount = 0;
+static int      soilAtPulse = -1;
+
+static void floatUpdate() {                        // debounced float switch
+  bool ok = (analogRead(FLOAT_PIN) > FLOAT_THRESHOLD_RAW) == FLOAT_CLOSED_MEANS_OK;
+  if (ok == waterOk) { floatCount = 0; return; }
+  if (++floatCount < FLOAT_DEBOUNCE) return;
+  waterOk = ok; floatCount = 0;
+  Serial.println(ok ? "WATER,OK" : "ALERT,WATER_LOW");
+}
 
 static void relayWrite(uint8_t pin, bool on) {
   digitalWrite(pin, (on ^ RELAY_ACTIVE_LOW) ? HIGH : LOW);
@@ -415,8 +465,11 @@ void ctrlBegin() {
   }
   uint32_t now = millis();
   fanChanged = humChanged = now - FAN_HUM_MIN_SWITCH_MS;
-  coolChanged = now - COOLER_MIN_OFF_MS;
-  heatChanged = now - HEAT_REST_MS;
+  coolChanged = now;                               // Peltier rests 3 min after any reset
+  heatChanged = now;
+  pumpEverRun = true; pumpLastPulse = now;         // first automatic pulse 10 min after boot
+  pumpDayStart = now;
+  analogSetPinAttenuation(FLOAT_PIN, ADC_11db);
 }
 
 static void setFan(bool on, uint32_t now, bool force = false) {
@@ -492,19 +545,27 @@ void ctrlUpdate() {
   if (now - ctrlLast < CONTROL_INTERVAL_MS) return;
   ctrlLast = now;
 
+  floatUpdate();
+  bool water = waterOk || !FLOAT_INTERLOCK;
+
   // ---- fans: CO2 too high OR humidity too high ----
   bool co2Valid = co2SensorOk && !co2WarmingUp;
   bool rhValid  = dhtSensorOk;
-  bool co2High  = co2Valid && (fanOn ? co2Ppm >= CO2_FAN_OFF_PPM : co2Ppm > CO2_FAN_ON_PPM);
-  bool rhHigh   = rhValid  && (fanOn ? airHumidityPct >= RH_FAN_OFF_PCT : airHumidityPct > RH_FAN_ON_PCT);
-  bool wantFan  = co2High || rhHigh;
-  fanReason = co2High ? (rhHigh ? "CO2+RH" : "CO2") : (rhHigh ? "RH" : "-");
-  setFan(wantFan, now, !co2Valid && !rhValid);  // both sensors lost: switch off at once
+  co2Latch = co2Valid && (co2Latch ? co2Ppm >= CO2_FAN_OFF_PPM : co2Ppm > CO2_FAN_ON_PPM);
+  rhLatch  = rhValid  && (rhLatch  ? airHumidityPct >= RH_FAN_OFF_PCT : airHumidityPct > RH_FAN_ON_PCT);
+  bool co2Timed = !co2SensorOk && !co2WarmingUp && now % CO2_FAIL_PERIOD_MS < CO2_FAIL_RUN_MS;
+  bool wantFan  = co2Latch || rhLatch || co2Timed;
+  fanReason = co2Latch ? (rhLatch ? "CO2+RH" : "CO2") : (rhLatch ? "RH" : (co2Timed ? "CO2_FAIL" : "-"));
+  setFan(wantFan, now, !co2Valid && !rhValid);
 
-  // ---- humidifier: humidity too low ----
-  if (!rhValid) setHum(false, now, true);
-  else if (!humOn && airHumidityPct < RH_HUM_ON_PCT)   setHum(true, now);
-  else if (humOn  && airHumidityPct >= RH_HUM_OFF_PCT) setHum(false, now);
+  // ---- humidifier: humidity too low, with water, limited run time ----
+  if (humResting && now - humRestSince >= HUM_REST_MS) humResting = false;
+  if (!rhValid || !water) setHum(false, now, true);
+  else if (humOn && now - humChanged >= HUM_MAX_ON_MS) {
+    setHum(false, now, true); humResting = true; humRestSince = now; Serial.println("ALERT,HUM_MAX_ON");
+  }
+  else if (!humOn && !humResting && airHumidityPct < RH_HUM_ON_PCT) setHum(true, now);
+  else if (humOn && airHumidityPct >= RH_HUM_OFF_PCT) setHum(false, now);
 
   // ---- cooling / heating: DS18B20 average (tavg), DHT22 air as backup ----
   if (TEMP_USE_DS_AVERAGE)
@@ -516,7 +577,19 @@ void ctrlUpdate() {
     setCool(false, now, true); setHeat(false, now, true); thermWhy = "SENSOR_ERR";
   } else {
     // alerts
-    bool hi = T > T_HIGH_ALERT_C;
+    // two probes that disagree: use the one closer to the DHT22 air reading
+    if (dsMismatch && dhtSensorOk && TEMP_USE_DS_AVERAGE) {
+      T = fabs(dsMinC - airTemperatureC) < fabs(dsMaxC - airTemperatureC) ? dsMinC : dsMaxC;
+      controlTemperatureC = T;
+    }
+    static bool mismatchSaid = false;
+    if (dsMismatch && !mismatchSaid) Serial.printf("ALERT,TEMP_MISMATCH,min=%.2f,max=%.2f\n", dsMinC, dsMaxC);
+    mismatchSaid = dsMismatch;
+    // over-temperature looks at the hottest reading of any sensor
+    float hottest = T;
+    if (dsSensorOk && dsMaxC > hottest) hottest = dsMaxC;
+    if (dhtSensorOk && airTemperatureC > hottest) hottest = airTemperatureC;
+    bool hi = hottest > T_HIGH_ALERT_C;
     if (hi && !highTempAlert) Serial.printf("ALERT,HIGH_TEMP,T=%.2f\n", T);
     highTempAlert = hi;
     if (T < T_LOW_ALERT_C) { if (!lowSince) lowSince = now ? now : 1; }
@@ -534,17 +607,32 @@ void ctrlUpdate() {
       setHeat(true, now); thermWhy = heatOn ? "COLD" : "COLD_WAIT";
     }
     // cooling
+    if (coolResting && now - coolRestSince >= COOL_REST_MS) coolResting = false;
     if (coolOn) {
       if (T <= T_COOL_OFF_C) { setCool(false, now); thermWhy = coolOn ? "COOL_MIN_ON" : "COOL_DONE"; }
-    } else if (!heatOn && T > T_COOL_ON_C) {
+      else if (now - coolChanged >= COOL_MAX_ON_MS) {
+        setCool(false, now, true); coolResting = true; coolRestSince = now; thermWhy = "COOL_MAX_ON";
+      }
+    } else if (!heatOn && !coolResting && T > T_COOL_ON_C) {
       setCool(true, now); thermWhy = coolOn ? "HOT" : "HOT_WAIT";
     }
   }
 
-  // ---- pump: short pulse when the casing is dry ----
-  if (!pumpOn && soilSensorOk && soilMoisturePercent < SOIL_PUMP_ON_PCT &&
-      (!pumpEverRun || now - pumpLastPulse >= PUMP_LOCKOUT_MS))
-    startPump(now);
+  // ---- pump: short pulse when the casing is dry, with water and limits ----
+  if (now - pumpDayStart >= 86400000UL) { pumpDayStart = now; pumpToday = 0; }
+  if (pumpBlocked && soilSensorOk && soilMoisturePercent >= soilAtPulse + SOIL_RISE_PCT) {
+    pumpBlocked = false; pumpNoRise = 0;
+  }
+  if (!pumpOn && !pumpBlocked && water && pumpToday < PUMP_MAX_PER_DAY &&
+      soilSensorOk && soilMoisturePercent < SOIL_PUMP_ON_PCT && now - pumpLastPulse >= PUMP_LOCKOUT_MS) {
+    pumpNoRise = (soilAtPulse >= 0 && soilMoisturePercent < soilAtPulse + SOIL_RISE_PCT) ? pumpNoRise + 1 : 0;
+    if (pumpNoRise >= PUMP_MAX_NO_RISE) { pumpBlocked = true; Serial.println("ALERT,PUMP_BLOCKED,soil not rising"); }
+    else {
+      soilAtPulse = soilMoisturePercent;
+      startPump(now);
+      if (++pumpToday == PUMP_MAX_PER_DAY) Serial.println("ALERT,PUMP_DAILY_LIMIT");
+    }
+  }
 }
 
 // Manual test commands from the Serial Monitor (see header)
@@ -597,6 +685,74 @@ static void printTemp(const char *key, float v) {
   if (isnan(v)) Serial.printf("%s=ERR,", key); else Serial.printf("%s=%.2f,", key, v);
 }
 
+// ================= LCD 16x2, I2C backpack (SDA 21, SCL 22), display only =================
+const uint8_t  LCD_ADDR     = 0x27;
+const uint32_t LCD_PAGE_MS  = 15000;            // next screen every 15 s
+static bool lcdReady = false;
+
+static bool lcdWrite(uint8_t v) {              // 0x08 keeps the backlight on
+  Wire.beginTransmission(LCD_ADDR); Wire.write(v | 0x08); return Wire.endTransmission() == 0;
+}
+static void lcdNibble(uint8_t v) { lcdWrite(v | 0x04); lcdWrite(v); delayMicroseconds(50); }
+static void lcdSend(uint8_t v, uint8_t rs) { lcdNibble((v & 0xF0) | rs); lcdNibble((v << 4) | rs); }
+static void lcdCmd(uint8_t c) { lcdSend(c, 0); if (c < 4) delay(2); }
+static void lcdLine(uint8_t row, const char *t) {
+  lcdCmd(row ? 0xC0 : 0x80);
+  for (uint8_t i = 0; i < 16; i++) lcdSend(*t ? *t++ : ' ', 1);
+}
+static void lcdInit() {
+  for (uint8_t i = 0; i < 3; i++) { lcdNibble(0x30); delay(5); }
+  lcdNibble(0x20); lcdCmd(0x28); lcdCmd(0x0C); lcdCmd(0x06); lcdCmd(0x01);
+}
+static void num(char *out, size_t n, bool ok, float v, uint8_t dec) {
+  if (ok && !isnan(v)) snprintf(out, n, "%.*f", dec, v); else snprintf(out, n, "--");
+}
+
+void lcdBegin() { Wire.begin(21, 22); Wire.setTimeOut(20); }   // short timeout: a bad LCD wire must not stall control
+
+void lcdUpdate(uint32_t now) {
+  static uint32_t last = 0; static uint8_t page = 0;
+  if (now - last < LCD_PAGE_MS) return;
+  last = now;
+  if (!lcdWrite(0)) { lcdReady = false; return; }              // not connected: try again later
+  if (!lcdReady) { lcdInit(); lcdReady = true; }
+
+  char a[24], b[24], x[10], y[10];
+  switch (page) {
+    case 0:
+      num(x, sizeof x, dhtSensorOk, airTemperatureC, 1); num(y, sizeof y, dhtSensorOk, airHumidityPct, 0);
+      snprintf(a, sizeof a, "Air %sC RH %s%%", x, y);
+      num(x, sizeof x, dsSensorOk, containerTemperatureC, 1);
+      snprintf(b, sizeof b, "Probes %sC", x);
+      break;
+    case 1:
+      num(x, sizeof x, co2SensorOk && !co2WarmingUp, co2Ppm, 0);
+      snprintf(a, sizeof a, "CO2 %s ppm", co2WarmingUp ? "warming" : x);
+      num(x, sizeof x, soilSensorOk, soilMoisturePercent, 0);
+      snprintf(b, sizeof b, "Soil %s%% W:%s", x, !FLOAT_INTERLOCK ? "--" : (waterOk ? "OK" : "LOW"));
+      break;
+    case 2:
+      snprintf(a, sizeof a, "%s Fan:%d Hum:%d", manualMode ? "MAN" : "AUT", fanOn, humOn);
+      snprintf(b, sizeof b, "Cl:%d Ht:%d Pump:%d", coolOn, heatOn, pumpOn);
+      break;
+    default: {
+      const char *w = "No alerts";
+      if (FLOAT_INTERLOCK && !waterOk) w = "Water low";
+      else if (!dhtSensorOk) w = "Air sensor fault";
+      else if (!dsSensorOk) w = "Probe fault";
+      else if (dsMismatch) w = "Probes disagree";
+      else if (!soilSensorOk) w = "Soil fault";
+      else if (soilMismatch) w = "Soil disagrees";
+      else if (!co2SensorOk && !co2WarmingUp) w = "CO2 fault";
+      else if (pumpBlocked) w = "Pump blocked";
+      else if (!isnan(controlTemperatureC) && controlTemperatureC > T_HIGH_ALERT_C) w = "Too hot!";
+      snprintf(a, sizeof a, "Status:"); snprintf(b, sizeof b, "%s", w);
+    }
+  }
+  lcdLine(0, a); lcdLine(1, b);
+  page = (page + 1) % 4;
+}
+
 void setup() {
   ctrlBegin();                 // relays OFF first, before anything else
   Serial.begin(115200);
@@ -607,6 +763,10 @@ void setup() {
   dhtBegin();
   soilBegin();                 // soil every 60 s (soilReadIntervalMs)
   co2Begin();
+  lcdBegin();
+  Serial.printf("RESET_REASON,%d\n", (int)esp_reset_reason());
+  esp_task_wdt_init(10, true);  // a hung loop restarts the board (relays go OFF)
+  enableLoopWDT();
   Serial.printf("DS18B20 probes found: %d (expected 2)\n", dsProbeCount);
   Serial.println("CO2 warming up for 3 min: fans ignore CO2 until then");
 }
@@ -618,6 +778,7 @@ void loop() {
   co2Update();
   ctrlSerialCommands();
   ctrlUpdate();
+  lcdUpdate(millis());
 
   uint32_t now = millis();
   if (now - lastSummary < SUMMARY_INTERVAL_MS) return;

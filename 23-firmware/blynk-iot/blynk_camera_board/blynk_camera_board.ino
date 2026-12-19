@@ -53,6 +53,7 @@
 #include <Wire.h>
 #include <RTClib.h>
 #include <Preferences.h>
+#include <esp_task_wdt.h>
 
 const int CAM1_RX = 16, CAM1_TX = 17;
 const int CAM2_RX = 25, CAM2_TX = 26;
@@ -84,6 +85,7 @@ const uint32_t DEFAULT_INTERVAL_MIN = 60;    // change later with INT <min>
 const size_t   MAX_JPEG = 200000;            // VGA JPEG is about 13-30 kB
 const unsigned long HEADER_TIMEOUT_MS = 6000;
 const unsigned long BYTE_TIMEOUT_MS   = 3000;
+const uint32_t LOOP_WDT_S             = 60;   // restart if loop() hangs; fed before every photo
 
 RTC_DS3231 rtc;
 Preferences prefs;
@@ -97,14 +99,21 @@ String lineBuf;
 unsigned long lastCharMs = 0;
 
 // ---------- time helpers ----------
-bool rtcValid() {
+// One checked read: a lost-power DS3231 restarts in 2000, a bad I2C read gives junk.
+bool rtcRead(DateTime& t) {
   if (!rtcOk) return false;
-  return rtc.now().year() >= 2025;   // a lost-power DS3231 restarts in 2000
+  t = rtc.now();
+  return t.isValid() && t.year() >= 2025 && t.year() <= 2099;
+}
+
+bool rtcValid() {
+  DateTime t;
+  return rtcRead(t);
 }
 
 String stamp() {
-  if (!rtcValid()) return "NORTC_" + String(millis() / 1000);
-  DateTime t = rtc.now();
+  DateTime t;
+  if (!rtcRead(t)) return "NORTC_" + String(millis() / 1000);
   char b[20];
   snprintf(b, sizeof(b), "%04d%02d%02d_%02d%02d%02d", t.year(), t.month(), t.day(), t.hour(), t.minute(), t.second());
   return String(b);
@@ -119,9 +128,10 @@ String fmt(uint32_t unixT) {
 
 // Next shot on a clock boundary: with 60 min it fires at every full hour, with 30 min at :00 and :30.
 void planNext() {
-  if (rtcValid()) {
+  DateTime t;
+  if (rtcRead(t)) {
     uint32_t step = intervalMin * 60UL;
-    uint32_t now = rtc.now().unixtime();
+    uint32_t now = t.unixtime();
     nextShotUnix = (now / step + 1) * step;
   }
   lastShotMs = millis();
@@ -129,7 +139,12 @@ void planNext() {
 
 bool shotDue() {
   if (!autoOn) return false;
-  if (rtcValid()) return rtc.now().unixtime() >= nextShotUnix;
+  DateTime t;
+  if (rtcRead(t)) {
+    uint32_t now = t.unixtime();
+    if (nextShotUnix > now + intervalMin * 60UL) planNext();   // clock went back or plan was junk
+    return now >= nextShotUnix;
+  }
   return millis() - lastShotMs >= intervalMin * 60000UL;
 }
 
@@ -163,6 +178,7 @@ bool pingCam(HardwareSerial& cam, const char* name) {
 
 // Get one JPEG into RAM, check it, then stream it to the laptop.
 bool captureOnce(HardwareSerial& cam, const char* name, const String& st) {
+  esp_task_wdt_reset();
   while (cam.available()) cam.read();          // drop boot text and stale bytes
   cam.print("CAPTURE\n");
 
@@ -248,13 +264,20 @@ void setAuto(bool on) {
 const uint32_t BLYNK_RETRY_MS = 30000;
 static uint32_t blynkLastTry = 0;
 static bool captureRequested = false;     // set by the phone, run from loop()
-static int  lastLevel = 0;                // mushroom status level last reported
+static int  lastLevel = 0;                // mushroom status level of the last judged pair
 static bool camFaultSent = false;         // one camera_fault alert until a set works again
+static String lastStatus, lastPhotos, lastCams;   // latest values for V0, V2, V3 ("" = none yet)
+static int    shownLevel = -1;            // latest V1 value (-1 = none yet)
+static int    alertLevel = 0;             // worst mushroom alert not yet sent (0 = none)
+static String alertStatus, faultText;     // alerts waiting for the connection ("" = none)
+const uint32_t PHONE_LIGHT_MAX_MS = 5UL * 60UL * 1000UL;   // light switched on by the phone
+static bool     phoneLight = false;
+static uint32_t phoneLightSince = 0;
 
 int statusLevel(const String& s) {
   if (s.startsWith("ALERT")) return 2;
   if (s.startsWith("WARN")) return 1;
-  return 0;                               // OK, NO_MUSHROOMS, HARVEST_SOON, ERROR
+  return 0;                               // OK, NO_MUSHROOMS, HARVEST_SOON
 }
 
 void blynkSendSettings() {
@@ -264,40 +287,72 @@ void blynkSendSettings() {
   Blynk.virtualWrite(V7, autoOn ? 1 : 0);
 }
 
+// Send the latest values and any alert that is still waiting. Does nothing while offline.
+void blynkFlush() {
+  if (!Blynk.connected()) return;
+  Blynk.beginGroup();
+  if (lastPhotos.length()) Blynk.virtualWrite(V2, lastPhotos);
+  if (lastCams.length())   Blynk.virtualWrite(V3, lastCams);
+  if (lastStatus.length()) Blynk.virtualWrite(V0, lastStatus);
+  if (shownLevel >= 0)     Blynk.virtualWrite(V1, shownLevel);
+  Blynk.endGroup();
+  if (alertLevel) {
+    Blynk.logEvent(alertLevel == 2 ? "cam_alert" : "cam_warn", "Mushroom status " + alertStatus);
+    alertLevel = 0;
+  }
+  if (faultText.length()) {
+    Blynk.logEvent("camera_fault", faultText);
+    faultText = "";
+  }
+}
+
 void blynkAfterCapture(bool use1, bool use2, bool ok1, bool ok2, const String& st) {
   bool fail = (use1 && !ok1) || (use2 && !ok2);
-  if (!Blynk.connected()) { if (!fail) camFaultSent = false; return; }
   String cams;
   if (use1) cams += String("CAM1 ") + (ok1 ? "OK" : "FAIL");
   if (use2) cams += String(cams.length() ? ", " : "") + "CAM2 " + (ok2 ? "OK" : "FAIL");
-  Blynk.beginGroup();
-  Blynk.virtualWrite(V2, rtcValid() ? fmt(rtc.now().unixtime()) : st);
-  Blynk.virtualWrite(V3, cams);
-  Blynk.endGroup();
-  if (fail && !camFaultSent) { Blynk.logEvent("camera_fault", "Photo failed: " + cams); camFaultSent = true; }
+  DateTime now;
+  lastPhotos = rtcRead(now) ? fmt(now.unixtime()) : st;
+  lastCams = cams;
+  if (fail && !camFaultSent) { faultText = "Photo failed: " + cams; camFaultSent = true; }
   if (!fail) camFaultSent = false;
+  blynkFlush();
 }
 
 void mushroomStatus(String s) {
   s.trim(); s.toUpperCase();
+  lastStatus = s;
+  if (s.startsWith("ERROR")) {            // not judged: V1 and the alert level stay as they were
+    Serial.printf("OK mushroom status %s, level unchanged\n", s.c_str());
+    blynkFlush();
+    return;
+  }
   int lvl = statusLevel(s);
   Serial.printf("OK mushroom status %s level %d\n", s.c_str(), lvl);
-  if (!Blynk.connected()) { lastLevel = lvl; return; }
-  Blynk.beginGroup();
-  Blynk.virtualWrite(V0, s);
-  Blynk.virtualWrite(V1, lvl);
-  Blynk.endGroup();
-  if (lvl > lastLevel) {                  // alert only when it gets worse
-    if (lvl == 2) Blynk.logEvent("cam_alert", "Mushroom status " + s);
-    else          Blynk.logEvent("cam_warn",  "Mushroom status " + s);
+  if (lvl > lastLevel && lvl >= alertLevel) {   // alert only when it gets worse
+    alertLevel = lvl;
+    alertStatus = s;
   }
-  lastLevel = lvl;
+  lastLevel = shownLevel = lvl;
+  blynkFlush();
+}
+
+// The phone cannot leave the light on: it goes off by itself (works without Wi-Fi too).
+void phoneLightTimeout() {
+  if (!phoneLight || millis() - phoneLightSince < PHONE_LIGHT_MAX_MS) return;
+  phoneLight = false;
+  lightManual = false;
+  lightSet(false);
+  Serial.println("OK light OFF (phone timeout)");
+  blynkSendSettings();
 }
 
 BLYNK_WRITE(V4) {
   if (!LIGHT_ENABLED) return;
   lightManual = param.asInt();
   lightSet(lightManual);
+  phoneLight = lightManual;
+  phoneLightSince = millis();
   Serial.printf("OK light %s (phone)\n", lightManual ? "ON" : "OFF");
 }
 BLYNK_WRITE(V5) { if (param.asInt()) captureRequested = true; }
@@ -312,6 +367,7 @@ BLYNK_WRITE(V7) {
 BLYNK_CONNECTED() {
   Serial.println("BLYNK connected");
   blynkSendSettings();
+  blynkFlush();
 }
 
 void blynkBegin() {
@@ -328,6 +384,7 @@ void blynkUpdate() {
     blynkLastTry = millis();
     Blynk.connect(3000);                              // blocks at most about 3 s
   }
+  phoneLightTimeout();
   if (captureRequested) {
     captureRequested = false;
     captureSet(true, true);
@@ -386,6 +443,7 @@ void handle(String cmd) {
   else if (up == "LIGHT ON" || up == "LIGHT OFF") {
     if (!LIGHT_ENABLED) { Serial.println("ERROR light disabled (LIGHT_ENABLED 0)"); return; }
     lightManual = (up == "LIGHT ON");
+    phoneLight = false;                  // set by USB: no phone timeout
     lightSet(lightManual);
     blynkSendSettings();
     Serial.printf("OK light %s\n", up == "LIGHT ON" ? "ON" : "OFF");
@@ -430,6 +488,8 @@ void setup() {
   planNext();
   printStatus();
   help();
+  esp_task_wdt_init(LOOP_WDT_S, true);       // panic and restart on a hang
+  enableLoopWDT();
 }
 
 unsigned long lastCheckMs = 0;

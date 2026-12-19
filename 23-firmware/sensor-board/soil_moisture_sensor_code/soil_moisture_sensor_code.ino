@@ -37,7 +37,8 @@ const int      SOIL_WET_RAW[SOIL_PROBES] = {1331, 1734};   // raw value = 100 % 
 uint32_t       soilReadIntervalMs = 60000;         // one reading per minute in the project
 const uint16_t SOIL_SETTLE_MS   = 150;             // power-on settling time
 const uint8_t  SOIL_SAMPLES     = 10;              // samples averaged per probe per reading
-const int      SOIL_FAULT_RAW   = 50;              // below this = wiring/power fault
+const int      SOIL_FAULT_RAW      = 300;          // below this = loose wire / short
+const int      SOIL_FAULT_HIGH_RAW = 4090;         // at or above = unplugged or in air
 
 // ---- results (read these from the rest of the program) ----
 int     soilProbeRaw[SOIL_PROBES]     = {-1, -1};
@@ -88,7 +89,7 @@ bool soilUpdate() {
     long sum = 0;
     for (uint8_t i = 0; i < SOIL_SAMPLES; i++) sum += analogRead(SOIL_AO_PIN[p]);
     soilProbeRaw[p] = (int)(sum / SOIL_SAMPLES);
-    bool ok = soilProbeRaw[p] >= SOIL_FAULT_RAW;
+    bool ok = soilProbeRaw[p] >= SOIL_FAULT_RAW && soilProbeRaw[p] < SOIL_FAULT_HIGH_RAW;
     soilProbePercent[p] = ok ? soilRawToPercent(p, soilProbeRaw[p]) : -1;
     if (ok) { sumPct += soilProbePercent[p]; soilValidCount++; }
   }
@@ -96,6 +97,8 @@ bool soilUpdate() {
 
   soilSensorOk        = soilValidCount > 0;
   soilMoisturePercent = soilSensorOk ? (sumPct + soilValidCount / 2) / soilValidCount : -1;
+  if (soilValidCount == 2 && abs(soilProbePercent[0] - soilProbePercent[1]) > 35)   // do not average a bad probe
+    soilMoisturePercent = max(soilProbePercent[0], soilProbePercent[1]);
 
   soilLastRead  = now;
   soilFirstRead = false;
