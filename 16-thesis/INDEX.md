@@ -9,6 +9,8 @@ Written by an AI agent from the project files. Nothing was committed, pushed or 
 | `TODO-MARVEN.md` | Ranked list of what only a person can fill in or check. |
 | `figures/` | 13 PNG figures. `make_figs.py` draws figures 1, 4, 7, 9, 10 and 11 (run with `07-mold-detection/03-code/.venv/bin/python -I figures/make_figs.py /home/marven/Documents/Final-FYP`). The other figures are copies: 2, 3, 5 and 6 come from Ameer's files (consent pending); 8 is `hf-fig5-rule-overlay.png`; 12 is a viewer screenshot from a fake stream; 13 is the synthetic `fyplog` demo plot. |
 
+**Use `THESIS-v2.docx`** (corrected, 67 pages; see CORRECTIONS.md). `THESIS.docx` is the earlier draft.
+
 ## Sources used
 
 `06-deliverables/` (skeleton, references, AI-use draft, design decision record); folders `01`–`15`; `12-academic-review/` and `14-review-fixes/` (Appendix B answers each review issue); `15-mold-v3/04-reports/FINAL-REPORT.md` and `POC-REPORT.md`; `15-mold-v3/07-proof-of-concept/locked-run-1/result.json`; `HANDOFF-AMEER.md`; and `00-inbox-raw/extracted/Fyp-balamand/`, which was only read. Appendix A of the thesis maps each claim to its file.

@@ -31,13 +31,13 @@ box(ax, 3.6, 2.3, 2.8, 1.5, "Laptop software (no board link)\nmold detection, fy
 box(ax, 3.6, 0.3, 2.8, 1.3, "Grower: read-only Wi-Fi\nstatus page (design only)", dashed=True)
 box(ax, 7.2, 0.3, 2.6, 1.3, "12 V >= 25 A supply, XL4016\nbuck 5 V, fuse per load\n(supply rating open)", fc="#fff6e0")
 arrow(ax, 2.8, 5.05, 3.6, 5.05, "readings")
-arrow(ax, 6.4, 5.05, 7.2, 5.05); ax.text(6.8, 5.9, "GPIO18/19/\n23/25", ha="center", fontsize=7.5)
+arrow(ax, 6.4, 5.05, 7.2, 5.05); ax.text(6.8, 4.55, "GPIO18/\n19/23/25", ha="center", va="top", fontsize=7)
 arrow(ax, 8.5, 4.3, 8.5, 3.9)
 arrow(ax, 2.8, 3.05, 3.6, 3.05); ax.text(3.2, 3.95, "photos\n(planned)", ha="center", fontsize=7.5)
-arrow(ax, 5.0, 4.3, 5.0, 3.8, "USB serial log")
+arrow(ax, 5.0, 4.3, 5.0, 3.8); ax.text(5.1, 4.02, "USB serial log", ha="left", va="center", fontsize=7.5, color="#333")
 arrow(ax, 5.0, 2.3, 5.0, 1.6)
 arrow(ax, 8.5, 1.6, 8.5, 2.3)
-ax.text(0.2, 6.05, "Solid: built (status as labelled).  Dashed: designed or laptop-only.  No part of this system has run as a whole.", fontsize=8.5)
+ax.text(0.2, 6.05, "Solid: built (status as labelled).  Dashed: off, designed or laptop-only.  The system has never run as a whole.", fontsize=8.5)
 fig.savefig(OUT + "fig01-architecture.png", dpi=170, bbox_inches="tight"); plt.close(fig)
 
 # Figure 4: control bands
