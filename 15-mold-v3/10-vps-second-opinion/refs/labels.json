@@ -1,0 +1,58 @@
+[
+ {
+  "file": "ref1.jpg",
+  "label": "NOT MOLD. Healthy button mushrooms (Agaricus).",
+  "dataset": "D-ZEN",
+  "split": "TRAIN",
+  "source": "zenodo-agaricus/x/white/w0_hl/w0hl_0250.jpg"
+ },
+ {
+  "file": "ref2.jpg",
+  "label": "NOT MOLD. Healthy button mushrooms (Agaricus).",
+  "dataset": "D-ZEN",
+  "split": "TRAIN",
+  "source": "zenodo-agaricus/x/white/w0_hl/w0hl_0506.jpg"
+ },
+ {
+  "file": "ref3.jpg",
+  "label": "MOLD. Cobweb disease, a fungus: grey-white web-like growth.",
+  "dataset": "D-ZEN",
+  "split": "TRAIN",
+  "source": "zenodo-agaricus/x/white/w1_kw/w_kw_0039.jpg"
+ },
+ {
+  "file": "ref4.jpg",
+  "label": "MOLD. Dry bubble, a fungal disease.",
+  "dataset": "D-ZEN",
+  "split": "TRAIN",
+  "source": "zenodo-agaricus/x/white/w1_db/w_db_0334.jpg"
+ },
+ {
+  "file": "ref5.jpg",
+  "label": "MOLD. Wet bubble, a fungal disease.",
+  "dataset": "D-ZEN",
+  "split": "TRAIN",
+  "source": "zenodo-agaricus/x/white/w1_wb/w_wb_0282.jpg"
+ },
+ {
+  "file": "ref6.jpg",
+  "label": "NOT MOLD. Bacterial blotch: a real disease, but bacterial, so not a mold.",
+  "dataset": "D-ZEN",
+  "split": "TRAIN",
+  "source": "zenodo-agaricus/x/white/w1_bb/w_bb_0290.jpg"
+ },
+ {
+  "file": "ref7.jpg",
+  "label": "NOT MOLD. Healthy mushroom growing bag. White mycelium on the substrate is normal.",
+  "dataset": "D-MEND",
+  "split": "TRAIN",
+  "source": "mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3170 2.jpg"
+ },
+ {
+  "file": "ref8.jpg",
+  "label": "MOLD. Contaminated growing bag: green mold inside the plastic.",
+  "dataset": "D-MEND",
+  "split": "TRAIN",
+  "source": "mendeley/x/Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_6384 8.jpg"
+ }
+]

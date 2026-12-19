@@ -19,7 +19,12 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from PIL import Image, ImageDraw, ImageOps  # noqa: E402
 
-import demo_lib as D  # noqa: E402
+
+def demo():
+    """demo_lib pulls in torch and the datasets; loaded only when used, so the web app can import this file."""
+    import demo_lib
+    return demo_lib
+
 
 MODEL = "claude-opus-5-5"
 API_URL = "https://api.anthropic.com"
@@ -93,7 +98,7 @@ def load_key(env=None, path=KEY_FILE):
 
 def reference_rows(rows=None):
     """One row per REFERENCES entry, always from TRAIN, chosen the same way every run."""
-    rows = D.P.load_rows("dry") if rows is None else rows
+    rows = demo().P.load_rows("dry") if rows is None else rows
     picked = []
     for dataset, cls, frac, label in REFERENCES:
         pool = sorted((r for r in rows if r["dataset"] == dataset and r["split"] == "TRAIN" and r["cls"] == cls),
@@ -122,7 +127,7 @@ def reference_blocks(picked):
     blocks = []
     for i, (row, label) in enumerate(picked, 1):
         blocks.append({"type": "text", "text": f"Reference photo {i}: {label}"})
-        blocks.append(image_block(jpeg_b64(D.RAW / row["path"], REF_SIDE)))
+        blocks.append(image_block(jpeg_b64(demo().RAW / row["path"], REF_SIDE)))
     # The references never change, so they are cached: repeat checks within 5 minutes cost less.
     blocks[-1] = {**blocks[-1], "cache_control": {"type": "ephemeral"}}
     return blocks
@@ -281,7 +286,7 @@ def contact_sheet(out):
     sheet = Image.new("RGB", (4 * 420, 2 * 450), "white")
     draw = ImageDraw.Draw(sheet)
     for i, (row, label) in enumerate(picked):
-        with Image.open(D.RAW / row["path"]) as im:
+        with Image.open(demo().RAW / row["path"]) as im:
             img = ImageOps.exif_transpose(im).convert("RGB")
         img.thumbnail((410, 410))
         x, y = (i % 4) * 420 + 5, (i // 4) * 450 + 5
@@ -300,7 +305,7 @@ def main(argv=None):
     ap.add_argument("--sheet", action="store_true")
     a = ap.parse_args(argv)
     if a.sheet:
-        return contact_sheet(D.DATA / "references.jpg")
+        return contact_sheet(demo().DATA / "references.jpg")
     if a.status or not a.photo:
         from_environment()
         return
