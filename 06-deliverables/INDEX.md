@@ -1,3 +1,5 @@
+> Hardware part reports (Ameer, 19 Dec): `hardware-reports/INDEX.md`.
+
 # 06-deliverables: Index
 
 Part of Final-FYP (see ../INDEX.md). All files here are DRAFTS written 2026-12-18 by a Claude helper for Marven to edit, in response to `12-academic-review/review.md`. Nothing here was sent to anyone.

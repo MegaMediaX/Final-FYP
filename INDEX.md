@@ -1,7 +1,7 @@
 # Final-FYP: Index
 
 Lead session: Sonnet. Helpers are routed by job complexity (see "Routing" below).
-Repo: https://github.com/MegaMediaX/Final-FYP (private)
+Repo: https://github.com/MegaMediaX/Final-FYP (**public**: anyone can read every file; checked 2026-12-19)
 Last updated: 2026-12-19. Start with `README.md` for the current state; the status notes below the new block are history.
 
 ## Current state (2026-12-19)
@@ -10,6 +10,8 @@ Last updated: 2026-12-19. Start with `README.md` for the current state; the stat
 - Chamber app live with demo data at https://oradion.tech/chamber/ (`20-iot/`, `21-farmer-ui/`, `22-presentation-redesign/`).
 - Second opinion and farmer e-mail built, never run for real.
 - Repository pushed to `MegaMediaX/Final-FYP` on Marven's request (2026-12-19). Nothing sent to Ameer.
+- Hardware update (2026-12-19 evening): new relay map and relay diagram Rev D, camera board test passed; control code still on the old map and must not be uploaded. See `03-status-and-progress/status-2026-12-19-hardware.md`.
+- Ameer's hardware side added (2026-12-19): board code in `23-firmware/`, part reports in `06-deliverables/hardware-reports/`, status and plan in `03`/`04`, handoff in `HANDOFF-HARDWARE.md`.
 
 ## Status (history)
 - Teammates' files received 2026-12-16 (3 zips + 5 .md) and unzipped. Research helpers running (see 05-research-findings/).
@@ -48,6 +50,12 @@ Last updated: 2026-12-19. Start with `README.md` for the current state; the stat
 | `20-iot/` | Server, simulated board, new ESP32 client sketch, deployment. |
 | `21-farmer-ui/` | Farmer web app (English and Arabic). |
 | `22-presentation-redesign/` | App redesign and examiner presentation. |
+| `23-firmware/` | Ameer's board code (19 Dec): sensor board, camera board, Blynk IoT. Has its own README. |
+| `06-deliverables/hardware-reports/` | Ameer's final part reports, diagrams, graphs, datasheets and report builder scripts. Has its own INDEX.md. |
+| `HANDOFF-HARDWARE.md` | Ameer's 19 Dec hardware handoff, with a map to this repository's paths. |
+| `01-project-overview/hardware.md`, `software.md`, `decisions.md` | Ameer's current build, pins, relays, power, code commands, thresholds and settled decisions. |
+| `03-status-and-progress/status-2026-12-19-hardware.md`, `04-remaining-work/hardware-plan-2026-12-19.md` | Hardware status and next steps on 19 Dec (supersede the 16 Dec status for the hardware side). |
+| `99-archive/hardware-history/` | Older hardware handoffs, the 17 Dec handoff as received, and early tests. |
 | `README.md` | Front page: results, limits, how to run. |
 | `99-archive/` | Superseded material. |
 

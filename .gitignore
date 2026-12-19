@@ -19,3 +19,6 @@ node_modules/
 # copies of the teammate's received firmware and documents: local only, like 00-inbox-raw/
 18-firmware-sim/src/
 18-firmware-sim/patched/
+
+# private project chat transcripts: local only
+chat_history.md
