@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 16651.47it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00,  9.95it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  4.36it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  4.55it/s]
+C7 fold 0 done 45s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 18387.03it/s]
+C7 fold 1 done 44s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 19069.29it/s]
+C7 fold 2 done 43s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 15617.72it/s]
+C7 fold 3 done 42s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 17690.79it/s]
+C7 fold 4 done 44s
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2063.28it/s]
+{
+ "pooled": {
+  "clusters": 1941,
+  "pos": 1531,
+  "auc": 0.9998948559047968,
+  "lo": 0.9997498845008045,
+  "hi": 0.9999904414458907
+ },
+ "D-ZEN": {
+  "clusters": 1910,
+  "pos": 1520,
+  "auc": 1.0,
+  "lo": 1.0,
+  "hi": 1.0
+ },
+ "D-HF": {
+  "clusters": 24,
+  "pos": 11,
+  "auc": 0.8531468531468531,
+  "lo": 0.6853146853146853,
+  "hi": 0.993006993006993
+ },
+ "zen_macro_recall_4disease": 0.972103223477448,
+ "zen_acc": 0.9782512205947625,
+ "candidate": "C7",
+ "seconds": 222
+}

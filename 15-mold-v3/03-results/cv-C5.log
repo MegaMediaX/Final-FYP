@@ -1,0 +1,34 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C5 fold 0 done 99s
+C5 fold 1 done 103s
+C5 fold 2 done 100s
+C5 fold 3 done 98s
+C5 fold 4 done 103s
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  40%|████      | 2/5 [00:00<00:00,  7.21it/s]Fetching 5 files: 100%|██████████| 5/5 [00:08<00:00,  1.82s/it]Fetching 5 files: 100%|██████████| 5/5 [00:08<00:00,  1.62s/it]
+{
+ "pooled": {
+  "clusters": 1941,
+  "pos": 1531,
+  "auc": 0.9991636265154291,
+  "lo": 0.99782857529751,
+  "hi": 0.9998996351818515
+ },
+ "D-ZEN": {
+  "clusters": 1910,
+  "pos": 1520,
+  "auc": 1.0,
+  "lo": 1.0,
+  "hi": 1.0
+ },
+ "D-HF": {
+  "clusters": 24,
+  "pos": 11,
+  "auc": 0.8181818181818182,
+  "lo": 0.5804195804195804,
+  "hi": 1.0
+ },
+ "zen_macro_recall_4disease": 0.9458581871903748,
+ "zen_acc": 0.9578339991122947,
+ "candidate": "C5",
+ "seconds": 514
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+  <title>How the mold check works</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/ai.css">
+</head>
+<body class="ai-page">
+<header class="ai-top">
+  <a class="ai-back" href="./">← Back to the chamber</a>
+  <a class="ai-back" href="present.html">The full walkthrough ↗</a>
+</header>
+<main class="ai">
+  <p class="ai-kicker">The mold check, in one page</p>
+  <h1>How the mold check works</h1>
+  <p class="ai-lead">A proof of concept on public photos. It has not been tested in a real chamber.</p>
+
+  <div class="ai-idea">
+    <svg viewBox="0 0 520 120" class="ai-flow" aria-hidden="true">
+      <rect x="6" y="22" width="92" height="76" rx="14" class="f-box"/>
+      <circle cx="34" cy="50" r="11" class="f-cap"/><circle cx="66" cy="70" r="14" class="f-cap"/><circle cx="72" cy="42" r="8" class="f-cap"/>
+      <path d="M110 60h48" class="f-arrow"/>
+      <ellipse cx="220" cy="60" rx="56" ry="40" class="f-mem"/>
+      <circle cx="200" cy="50" r="5" class="f-dot"/><circle cx="222" cy="68" r="5" class="f-dot"/><circle cx="240" cy="46" r="5" class="f-dot"/><circle cx="210" cy="76" r="5" class="f-dot"/><circle cx="238" cy="78" r="5" class="f-dot"/>
+      <path d="M288 60h48" class="f-arrow"/>
+      <path d="M350 96h120M410 26v74" class="f-axis"/>
+      <rect x="360" y="70" width="12" height="26" class="f-bar"/><rect x="376" y="52" width="12" height="44" class="f-bar"/><rect x="392" y="62" width="12" height="34" class="f-bar"/>
+      <circle cx="452" cy="80" r="7" class="f-new"/>
+      <text x="52" y="116" class="f-t">healthy photos</text><text x="220" y="116" class="f-t">memory</text><text x="410" y="18" class="f-t">the line</text>
+    </svg>
+    <p>Show the program only <b>healthy</b> photos. It flags any new photo that looks unlike them. It does not name a disease.</p>
+  </div>
+
+  <h2>The results, briefly</h2>
+  <p class="ai-note">Pass marks were written before scoring. AUC: 1.0 is perfect, 0.5 is guessing.</p>
+  <ul class="ai-results">
+    <li class="r-pass"><span class="r-v">✔ PASS</span><b>One controlled cabin</b> AUC 0.999, diseased groups found 650 of 652 (four diseases, no green mold in this set), false alarms 6 of 167 healthy groups. The easy case.</li>
+    <li class="r-fail"><span class="r-v">✕ FAIL</span><b>Mushroom bags</b> AUC 0.782, mold found 24 of 128.</li>
+    <li class="r-fail"><span class="r-v">✕ Not met</span><b>Healthy time-lapse</b> 35 of 45 healthy photos raised an alarm.</li>
+    <li class="r-none"><span class="r-v">? Inconclusive</span><b>Phone photos</b> too few test groups to say anything.</li>
+  </ul>
+  <p>It does not carry over between places: each site needs its own healthy photos. Public datasets only, so no number here is the accuracy in the chamber.</p>
+
+  <h2>Explore it properly</h2>
+  <div class="ai-links">
+    <a class="ai-card" href="present.html#mold-path"><span class="c-k">Chapter 8</span><span class="c-t">The path to this method</span><span class="c-d">What was tried first and why it failed.</span></a>
+    <a class="ai-card" href="present.html#detector"><span class="c-k">Chapter 9</span><span class="c-t">The detector, step by step</span><span class="c-d">An animated walk from photo to decision.</span></a>
+    <a class="ai-card" href="present.html#results"><span class="c-k">Chapter 11</span><span class="c-t">All test results</span><span class="c-d">Every dataset, both controls, with confidence intervals.</span></a>
+  </div>
+</main>
+</body>
+</html>
