@@ -19,10 +19,10 @@ PORTS = {"CAM1": 8766, "CAM2": 8767}
 MAX_AGE_S = 120  # an older result is not sent: the card must turn grey when the check stops
 
 
-def verdict(state: dict, camera: str):
-    """NORMAL, SUSPECT, or None when there is nothing current from this camera (also for replay pages)."""
-    note = str(state.get("note", ""))
-    if state.get("error") or not state.get("seq") or not note.startswith(camera + "_"):
+def verdict(state: dict):
+    """NORMAL, SUSPECT, or None when there is nothing current. Only a watched photo folder counts
+    (chamber-run): the detector names those photos "..._folder.jpg", so replay and webcam runs are not sent."""
+    if state.get("error") or not state.get("seq") or not str(state.get("note", "")).endswith("_folder.jpg"):
         return None
     if state.get("age", MAX_AGE_S + 1) > MAX_AGE_S:
         return None
@@ -49,7 +49,7 @@ def send(url: str, key: str, camera: str, result: str) -> None:
 def step(url: str, key: str, sent: dict, reader=read_state) -> None:
     for camera, port in PORTS.items():
         state = reader(port)
-        result = verdict(state, camera) if state else None
+        result = verdict(state) if state else None
         if result is None or sent.get(camera) == state["note"]:  # one message per new photo
             continue
         try:

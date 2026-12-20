@@ -41,11 +41,11 @@ def test_one_camera_cannot_clear_the_others_alarm(make_site):
 
 
 def test_sender_skips_replay_stale_and_repeated_results(monkeypatch):
-    fresh = {"seq": 3, "note": "CAM1_0001.jpg", "age": 2.0, "alarm": False, "error": None}
-    assert send_mold.verdict(fresh, "CAM1") == "NORMAL"
-    assert send_mold.verdict({**fresh, "alarm": True}, "CAM1") == "SUSPECT"
-    for bad in ({"note": "REPLAY public VAL photo"}, {"age": 500}, {"seq": 0}, {"error": "camera dead"}):
-        assert send_mold.verdict({**fresh, **bad}, "CAM1") is None
+    fresh = {"seq": 3, "note": "20261222-100000-000001_folder.jpg", "age": 2.0, "alarm": False, "error": None}
+    assert send_mold.verdict(fresh) == "NORMAL"
+    assert send_mold.verdict({**fresh, "alarm": True}) == "SUSPECT"
+    for bad in ({"note": "REPLAY public VAL photo"}, {"note": "20261222-100000-000001_webcam.jpg"}, {"age": 500}, {"seq": 0}, {"error": "camera dead"}):
+        assert send_mold.verdict({**fresh, **bad}) is None
     calls, sent = [], {}
     monkeypatch.setattr(send_mold, "send", lambda url, key, camera, result: calls.append((camera, result)))
     for _ in range(2):
