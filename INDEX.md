@@ -53,6 +53,7 @@ Last updated: 2026-12-19. Start with `README.md` for the current state; the stat
 | `21-farmer-ui/` | Farmer web app (English and Arabic). |
 | `22-presentation-redesign/` | App redesign and examiner presentation. |
 | `23-firmware/` | Ameer's board code (19 Dec): sensor board, camera board, Blynk IoT. Has its own README. |
+| `24-demo-ready-20dec/` | Demo-ready snapshot of 20 December: final firmware (camera 1 on GPIO18/19), demo scripts, checklist, IoT notes. |
 | `06-deliverables/hardware-reports/` | Ameer's final part reports, diagrams, graphs, datasheets and report builder scripts. Has its own INDEX.md. |
 | `HANDOFF-HARDWARE.md` | Ameer's 19 Dec hardware handoff, with a map to this repository's paths. |
 | `01-project-overview/hardware.md`, `software.md`, `decisions.md` | Ameer's current build, pins, relays, power, code commands, thresholds and settled decisions. |
