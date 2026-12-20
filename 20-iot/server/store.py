@@ -200,7 +200,8 @@ class Store:
             elif self.last is not None or now - self.started >= OFFLINE_AFTER_S:
                 active["BOARD_OFFLINE"] = "alarm"
             newest = self._rows("SELECT data FROM mold WHERE id IN "
-                                "(SELECT MAX(id) FROM mold GROUP BY json_extract(data, '$.bay'))")
+                                "(SELECT MAX(id) FROM mold GROUP BY json_extract(data, '$.bay'), "
+                                "json_extract(data, '$.camera'))")
             if any(json.loads(d)["verdict"] == "SUSPECT" for d, in newest):
                 active["MOLD_SUSPECT"] = "warn"
             open_codes = set()
@@ -242,6 +243,19 @@ class Store:
                               "ORDER BY id DESC LIMIT 1", (bay,))
         return {"id": rows[0][0], "checked_at": iso(rows[0][1]), "t": rows[0][1],
                 **json.loads(rows[0][2]), "validated": False} if rows else None
+
+    def camera_results(self, cameras: tuple) -> list:
+        """Latest real result of each camera: verdict and time only, nothing else leaves the server."""
+        out, now = [], self.clock()
+        with self.lock:
+            for camera in cameras:
+                rows = self._rows("SELECT t,data FROM mold WHERE json_extract(data, '$.camera')=? "
+                                  "AND json_extract(data, '$.simulated')=0 ORDER BY id DESC LIMIT 1", (camera,))
+                t, data = rows[0] if rows else (None, None)
+                out.append({"camera": camera, "verdict": json.loads(data)["verdict"] if rows else None,
+                            "checked_at": iso(t) if rows else None,
+                            "age_s": round(now - t, 1) if rows else None})
+        return out
 
     def schedule(self, bay_count: int) -> dict:
         with self.lock:

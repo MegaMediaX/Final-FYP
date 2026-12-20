@@ -121,6 +121,7 @@ export async function fetchServerTime() {
   return Date.parse((await request('/health')).server_time);
 }
 
+export const fetchCameras = () => request('/mold/cameras');
 export const fetchSchedule = () => request('/mold-schedule');
 export const saveSchedule = (schedule) => request('/mold-schedule', { method: 'PUT', body: schedule });
 export const fetchSetpoints = () => request('/setpoints');

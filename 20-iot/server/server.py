@@ -24,10 +24,12 @@ from store import Refused, Store, iso
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_BODY = 16 * 1024
+CAMERAS = ("CAM1", "CAM2")
+CAMERA_FRESH_S = 200  # a photo is scored about every minute; older than this means the check is not running
 LOOPBACK = {"127.0.0.1", "localhost", "::1"}
 ROUTES = {"health": "GET", "latest": "GET", "history": "GET", "actuators": "GET", "alarms": "GET",
           "mode": "PUT", "commands": "GET POST", "setpoints": "GET PUT", "mold": "GET POST",
-          "mold/history": "GET", "mold-schedule": "GET PUT", "device/sync": "POST",
+          "mold/history": "GET", "mold/cameras": "GET", "mold-schedule": "GET PUT", "device/sync": "POST",
           "check": "GET POST", "check/next": "GET", "check/step": "POST", "check/result": "POST"}
 HOSTED_ROUTES = {"login": "POST", "logout": "POST"}
 LOGIN_FILES = Path(__file__).resolve().parent / "login"
@@ -450,6 +452,8 @@ class Handler(BaseHTTPRequestHandler):
         if route == "mold":
             found = store.mold_results(1)
             return {"result": found[0] if found else None}
+        if route == "mold/cameras":  # the real store: a camera result is never mixed with demo data
+            return {"fresh_s": CAMERA_FRESH_S, "cameras": app.store.camera_results(CAMERAS)}
         if route == "mold/history":
             return {"results": store.mold_results(query_int(query, "limit", 20, 1, 100))}
         end = query_time(query, "to", app.clock())

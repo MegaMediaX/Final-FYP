@@ -4,7 +4,7 @@ import { $ } from './dom.js';
 import * as api from './api.js';
 import { translate, formatAge } from './i18n.js';
 import { isStale, ageSeconds } from './rules.js';
-import { renderBanners, renderNow, renderBays } from './views.js';
+import { renderBanners, renderNow, renderBays, renderCameras } from './views.js';
 import * as history from './history.js';
 import * as control from './control.js';
 import * as settings from './settings.js';
@@ -13,7 +13,7 @@ const POLL_MS = 5000; // well under the 15 s stale limit, and light on mobile da
 const HISTORY_REFRESH_MS = 60000;
 const LANG_KEY = 'fyp-lang';
 
-const state = { data: null, receivedAt: 0, offline: false, view: 'now', lang: readLang(), needLogin: false, serverOffsetMs: null, auth: null, schedule: null };
+const state = { data: null, receivedAt: 0, offline: false, view: 'now', lang: readLang(), needLogin: false, serverOffsetMs: null, auth: null, schedule: null, cameras: null, camerasAt: 0 };
 let timer = null;
 let historyAt = 0;
 
@@ -43,6 +43,8 @@ function context() {
   return {
     t, age, when,
     schedule: state.schedule,
+    cameras: state.cameras,
+    camerasSinceS: (now - state.camerasAt) / 1000,
     setSchedule: (schedule) => { state.schedule = schedule; },
     nowMs: now + (state.serverOffsetMs ?? 0),
     data: state.data,
@@ -74,6 +76,7 @@ function render() {
   const ctx = context();
   renderBanners(ctx);
   renderNow(ctx);
+  renderCameras(ctx);
   renderBays(ctx);
   if (showControl) control.render();
   settings.render();
@@ -128,6 +131,8 @@ async function refresh() {
     state.offline = false;
     if (state.serverOffsetMs === null) state.serverOffsetMs = (await api.fetchServerTime()) - Date.now();
     state.schedule = await api.fetchSchedule();
+    state.cameras = await api.fetchCameras();
+    state.camerasAt = Date.now();
   } catch (error) {
     state.offline = true; // any failed poll means the numbers on screen are no longer current
     // While reading (not changing), the local server answers 429 after many wrong codes.

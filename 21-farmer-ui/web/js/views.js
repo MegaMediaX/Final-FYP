@@ -119,6 +119,24 @@ function bayCard({ t, when, schedule, nowMs, offline }, bay) {
   return h('article', { class: offline ? 'bay card old' : 'bay card' }, ...parts);
 }
 
+const CAMERAS = Object.freeze(['CAM1', 'CAM2']);
+
+// Green or red only while the laptop check is running and we can hear the server. Otherwise grey.
+export function renderCameras({ t, when, cameras, camerasSinceS, offline }) {
+  patch($('#mold-cams'), CAMERAS.map((name, i) => {
+    const entry = cameras?.cameras.find((c) => c.camera === name);
+    const fresh = !offline && entry?.age_s !== null && entry?.age_s !== undefined
+      && entry.age_s + camerasSinceS <= cameras.fresh_s;
+    const state = fresh && entry.verdict === 'NORMAL' ? 'good' : fresh && entry.verdict === 'SUSPECT' ? 'bad' : 'unknown';
+    const word = { good: 'moldNormal', bad: 'moldDifferent', unknown: 'moldIdle' }[state];
+    const at = Date.parse(entry?.checked_at);
+    return h('li', { class: `mold-cam mold-${state}` },
+      h('h3', {}, t('moldCamera', { n: i + 1 })),
+      h('p', {}, `${SYMBOL[state]} ${t(word)}`),
+      h('small', {}, Number.isFinite(at) ? `${t('lastCheck')}: ${when(at)}` : `${t('lastCheck')}: ${t('neverChecked')}`));
+  }));
+}
+
 export function renderBays(ctx) {
   const { t, schedule, offline } = ctx;
   const state = $('#timer-state');
@@ -127,6 +145,7 @@ export function renderBays(ctx) {
     patch($('#bays'), [h('p', {}, offline ? t('overall_unknown') : t('loading'))]);
     return;
   }
-  state.textContent = offline ? t('timerUnknown') : schedule.enabled ? t('timerOn', { n: schedule.interval_hours }) : t('timerOff');
-  patch($('#bays'), schedule.bays.map((bay) => bayCard(ctx, bay)));
+  state.textContent = offline ? t('timerUnknown') : schedule.enabled ? t('timerOn', { n: schedule.interval_hours }) : '';
+  // A bay with no result and no timer has nothing to say next to the camera cards above.
+  patch($('#bays'), schedule.bays.filter((bay) => schedule.enabled || bay.last_result).map((bay) => bayCard(ctx, bay)));
 }

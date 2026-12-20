@@ -186,6 +186,13 @@ ul { list-style: none; margin: 0; padding: 0; }
 .camera-state { border-radius: var(--radius-sm); padding: 0.8rem; font-size: 1.3rem; font-weight: 700; text-align: center; margin-block-end: 0.6rem; }
 .card img { display: block; inline-size: 100%; block-size: auto; border-radius: var(--radius-sm); margin-block: 0.6rem; }
 .explain { font-size: 0.9rem; color: var(--muted); border-inline-start: 3px solid var(--accent); padding-inline-start: 0.8rem; }
+.mold-cams { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 0.8rem; }
+.mold-cam { border-radius: var(--radius-sm); padding: 0.8rem; text-align: center; }
+.mold-cam h3 { margin: 0; font-size: 1rem; }
+.mold-cam p { margin-block: 0.4rem; font-size: 1.25rem; font-weight: 700; }
+.mold-good { background: var(--good-bg); color: var(--good-ink); }
+.mold-bad { background: var(--bad-bg); color: var(--bad-ink); }
+.mold-unknown { background: var(--unknown-bg); }
 #bays { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
 .bay h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
 .bay .camera-state { font-size: 1.05rem; line-height: 1.4; }
