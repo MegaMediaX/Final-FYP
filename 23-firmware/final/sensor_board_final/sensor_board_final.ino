@@ -649,7 +649,7 @@ void ctrlSerialCommands() {
     if (len == 0) continue;
     buf[len] = 0; len = 0;
     uint32_t now = millis();
-    if      (!strcmp(buf, "A"))  { manualMode = false; coolDirect = false; Serial.println("MODE,AUTO"); continue; }
+    if      (!strcmp(buf, "A"))  { manualMode = false; if (coolDirect) coolSeqStart = millis(); coolDirect = false; Serial.println("MODE,AUTO"); continue; }
     if (!strcmp(buf, "C1") && heatOn)  { Serial.println("CMD,refused: heating is ON, send HT0 first"); continue; }
     if (!strcmp(buf, "HT1") && coolOn) { Serial.println("CMD,refused: cooling is ON, send C0 first"); continue; }
     manualMode = true;

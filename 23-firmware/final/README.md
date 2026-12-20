@@ -14,7 +14,7 @@ The hardware team's `heat_cool_control_code` with one addition: it sends the rea
 - Runs all control: humidifier (CH1), pump (CH2), chamber fans (CH3), cooler hot-side fans (CH4), heating (CH6), cooling (CH7).
 - Manual mode and the USB commands (F1/F0, H1/H0, C, HT, CF1/CF0, CA, CB, P, P<n>, P0, A; the full list is at the top of the sketch) are the same as in `heat_cool_control_code`. The control code was copied without changes.
 - Every 5 s it sends one `$FYP` line on GPIO4. This is transmit only. The board has no Wi-Fi and no receive pin on the link, so nothing from the internet can switch a relay.
-- The water level is monitored and shown; it does not stop the pump or humidifier.
+- The water level is read by the board and reported on the serial monitor; it is not shown on the LCD and does not stop the pump or humidifier.
 
 Differences from `heat_cool_control_code`: the header text, the boot banner, the reset reason added to the link line, an uptime that does not wrap after 49 days, the water bit, and a larger transmit buffer for the link.
 

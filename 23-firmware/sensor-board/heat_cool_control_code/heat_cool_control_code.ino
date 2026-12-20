@@ -644,7 +644,7 @@ void ctrlSerialCommands() {
     if (len == 0) continue;
     buf[len] = 0; len = 0;
     uint32_t now = millis();
-    if      (!strcmp(buf, "A"))  { manualMode = false; coolDirect = false; Serial.println("MODE,AUTO"); continue; }
+    if      (!strcmp(buf, "A"))  { manualMode = false; if (coolDirect) coolSeqStart = millis(); coolDirect = false; Serial.println("MODE,AUTO"); continue; }
     if (!strcmp(buf, "C1") && heatOn)  { Serial.println("CMD,refused: heating is ON, send HT0 first"); continue; }
     if (!strcmp(buf, "HT1") && coolOn) { Serial.println("CMD,refused: cooling is ON, send C0 first"); continue; }
     manualMode = true;
@@ -771,7 +771,7 @@ static void linkSend() {
   if (soilSensorOk) snprintf(f[7], 10, "%d", soilMoisturePercent);
   if (co2SensorOk) snprintf(f[8], 10, "%d", co2Ppm);
   unsigned flags = (manualMode ? 1 : 0) | (fanOn ? 2 : 0) | (humOn ? 4 : 0) | (coolOn ? 8 : 0) |
-                   (heatOn ? 16 : 0) | (pumpOn ? 32 : 0) | (pumpBlocked ? 64 : 0) | (waterOk ? 128 : 0);
+                   (heatOn ? 16 : 0) | (pumpOn ? 32 : 0) | (pumpBlocked ? 64 : 0) | ((waterOk || !FLOAT_INTERLOCK) ? 128 : 0);
   char line[160];
   snprintf(line, sizeof(line), "$FYP,%u,%u,%s,%s,%s,%s,%s,%s,%s,%s,%s,%d,%u,%s",
            (unsigned)++seq, (unsigned)(millis() / 1000), f[0], f[1], f[2], f[3], f[4], f[5], f[6], f[7], f[8],

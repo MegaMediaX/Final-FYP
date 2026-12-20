@@ -181,7 +181,7 @@ bool co2Update() {
 // ========================== FAN CONTROL MODULE ==============================
 // ---- relay pins and polarity ----
 const uint8_t RELAY_FANS_PIN     = 23;                       // CH3
-const uint8_t RELAY_OTHER_PINS[] = {18, 23, 25, 13, 14};     // CH1, CH3-CH6, held OFF here
+const uint8_t RELAY_OTHER_PINS[] = {18, 19, 25, 13, 14};     // CH1, CH2, CH4, CH7, CH6, held OFF here
 const bool    RELAY_ACTIVE_LOW   = false;  // jumpers on HIGH: relay ON when the input is HIGH
 
 // ---- CONTROL SETTINGS (change the targets here) ----
