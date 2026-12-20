@@ -419,7 +419,7 @@ const uint32_t CO2_FAIL_RUN_MS      = 30000;
 const uint8_t  PUMP_MAX_PER_DAY     = 12;      // automatic pulses per 24 h
 const uint8_t  PUMP_MAX_NO_RISE     = 3;       // pulses without the soil getting wetter, then stop
 const int      SOIL_RISE_PCT        = 3;
-const bool     FLOAT_INTERLOCK      = false;  // water level is shown and warned about; it does not stop the pump or humidifier
+const bool     FLOAT_INTERLOCK      = false;  // water level is not shown on the screen; it does not stop the pump or humidifier
 const uint8_t  FLOAT_PIN            = 36;      // 3V3 -> float -> GPIO36 -> 560 Ohm -> GND
 const int      FLOAT_THRESHOLD_RAW  = 2000;    // above = switch closed
 const bool     FLOAT_CLOSED_MEANS_OK = true;   // float mounted normally open: broken wire reads LOW
@@ -734,7 +734,7 @@ void lcdUpdate(uint32_t now) {
       num(x, sizeof x, co2SensorOk && !co2WarmingUp, co2Ppm, 0);
       snprintf(a, sizeof a, "CO2 %s ppm", co2WarmingUp ? "warming" : x);
       num(x, sizeof x, soilSensorOk, soilMoisturePercent, 0);
-      snprintf(b, sizeof b, "Soil %s%% W:%s", x, waterOk ? "OK" : "LOW");
+      snprintf(b, sizeof b, "Soil %s%%", x);
       break;
     case 2:
       snprintf(a, sizeof a, "%s Fan:%d Hum:%d", manualMode ? "MAN" : "AUT", fanOn, humOn);
@@ -742,8 +742,7 @@ void lcdUpdate(uint32_t now) {
       break;
     default: {
       const char *w = "No alerts";
-      if (!waterOk) w = "Water low";
-      else if (!dhtSensorOk) w = "Air sensor fault";
+      if (!dhtSensorOk) w = "Air sensor fault";
       else if (!dsSensorOk) w = "Probe fault";
       else if (dsMismatch) w = "Probes disagree";
       else if (!soilSensorOk) w = "Soil fault";
