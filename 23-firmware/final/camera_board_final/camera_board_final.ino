@@ -15,7 +15,7 @@
 //   "PING\n" -> "PONG <CAM_ID>\n" is used only for the link check.
 //
 // Wiring (unchanged from the 4 Dec record and the 7 Dec board test):
-//   Camera 1: U0T -> GPIO16 (RX), U0R <- GPIO17 (TX)   (Serial2)
+//   Camera 1: U0T -> GPIO18 (RX), U0R <- GPIO19 (TX)   (Serial2)
 //   Camera 2: U0T -> GPIO25 (RX), U0R <- GPIO26 (TX)   (Serial1)
 //   DS3231  : SDA GPIO21, SCL GPIO22, VCC 3.3 V
 //   Imaging light: GPIO27 -> relay board IN5 (CH5, active HIGH), see LIGHT_ENABLED / LIGHT_ACTIVE_LOW
@@ -50,7 +50,7 @@
 #include <Preferences.h>
 #include <esp_task_wdt.h>
 
-const int CAM1_RX = 16, CAM1_TX = 17;
+const int CAM1_RX = 18, CAM1_TX = 19;   // moved from 16/17 on 20 Dec (no signal there)
 const int CAM2_RX = 25, CAM2_TX = 26;
 HardwareSerial& CAM1 = Serial2;
 HardwareSerial& CAM2 = Serial1;
@@ -166,6 +166,7 @@ bool pingCam(HardwareSerial& cam, const char* name) {
     String l = readCamLine(cam, 2000 - (millis() - t0));
     if (l.length() == 0) break;
     if (l.startsWith("PONG")) { Serial.printf("%s link OK: %s\n", name, l.c_str()); return true; }
+    Serial.printf("%s says: %s\n", name, l.c_str());   // e.g. CAMERA_FAIL: wired, but the camera did not start
   }
   Serial.printf("ERROR %s no PONG\n", name);
   return false;
@@ -246,6 +247,7 @@ void useCam2() {
   CAM2.end();
   CAM2.setRxBufferSize(4096);
   CAM2.begin(115200, SERIAL_8N1, CAM2_RX, CAM2_TX);
+  CAM2.setRxFIFOFull(32);
   delay(20);
 }
 
@@ -335,6 +337,7 @@ void setup() {
   Serial.begin(115200);
   CAM1.setRxBufferSize(4096);
   CAM1.begin(115200, SERIAL_8N1, CAM1_RX, CAM1_TX);
+  CAM1.setRxFIFOFull(32);                // read the hardware FIFO early (tried for short photos on 20 Dec: no effect)
   useLink();
 
   Wire.begin(21, 22);

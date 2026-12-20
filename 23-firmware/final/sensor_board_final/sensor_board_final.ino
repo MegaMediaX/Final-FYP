@@ -26,7 +26,7 @@
     DS18B20 x2  : DATA GPIO33 (4.7 kOhm pull-up to 3V3), VCC 3V3
     DHT22       : DATA GPIO27, VCC 3V3
     Soil probe 1: AO GPIO34   | Soil probe 2: AO GPIO35   | both module VCC from GPIO26 (switched)
-    MH-Z14A CO2 : TXD (green) -> GPIO16, RXD (blue) -> GPIO17, Vin 5V, GND
+    MH-Z14A CO2 : TXD (green) -> GPIO2, RXD (blue) -> GPIO0 (was 16/17 until 20 Dec), Vin 5V, GND
     Relay board: 8-channel 5 V opto board (SRD-05VDC-SL-C), High/Low level trigger, channels 1-4, 6 and 7 used (CH5 = camera LED, camera board),
     trigger jumpers of CH1-CH4 on HIGH. DC+ = 5 V, DC- = GND.
     Relay IN1 humidifier GPIO18 | IN2 pump GPIO19 | IN3 fans (intake + exhaust) GPIO23 | IN4 cooler hot-side fans GPIO25 | IN7 TEC half 1 GPIO13 | IN6 TEC half 2 GPIO14
@@ -290,8 +290,8 @@ bool soilUpdate() {
 
 // ======================== MH-Z14A CO2 MODULE ================================
 // ---- configuration ----
-const int      CO2_RX_PIN          = 16;      // ESP32 RX2  <- sensor TXD (green)
-const int      CO2_TX_PIN          = 17;      // ESP32 TX2  -> sensor RXD (blue)
+const int      CO2_RX_PIN          = 2;       // ESP32 RX2  <- sensor TXD (green) (moved from 16 on 20 Dec)
+const int      CO2_TX_PIN          = 0;       // ESP32 TX2  -> sensor RXD (blue) (moved from 17 on 20 Dec)
 const uint32_t CO2_BAUD            = 9600;
 const uint32_t CO2_READ_INTERVAL_MS = 5000;   // one reading every 5 s
 const uint32_t CO2_REPLY_TIMEOUT_MS = 200;    // reply arrives in about 10 ms
