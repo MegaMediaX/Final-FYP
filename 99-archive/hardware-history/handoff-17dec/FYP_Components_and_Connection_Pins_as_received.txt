@@ -1,0 +1,229 @@
+FYP - COMPONENTS AND CONNECTION PINS
+Project record: 4 December 2026
+
+This file records the component connections discussed for the FYP project.
+It distinguishes reported connections from proposed or unverified wiring.
+It is based on the saved FYP handover and the component list in this chat.
+
+BOARD NAMES
+
+SENSOR ESP32: The NodeMCU-32S used for the sensors.
+CAMERA ESP32: The separate NodeMCU-32S used for both cameras and the DS3231.
+CAMERA 1 and CAMERA 2: The two AI-Thinker ESP32-CAM boards.
+
+P27 means GPIO27, and similarly for other P-number labels. These are GPIO
+labels, not the physical position of a pin on the header.
+Camera communication is wired UART. Wi-Fi is not used in this plan.
+
+1. SENSOR ESP32 CONNECTIONS
+
+1.1 DHT11 temperature/humidity sensor 1
+    VCC / +       : Sensor ESP32 3V3
+    DATA / S      : Sensor ESP32 P27 / GPIO27
+    GND / -       : Sensor ESP32 GND
+    Status        : You reported connecting it. Readings not yet confirmed.
+
+1.2 DHT11 temperature/humidity sensor 2
+    VCC / +       : Sensor ESP32 3V3
+    DATA / S      : Sensor ESP32 P32 / GPIO32
+    GND / -       : Sensor ESP32 GND
+    Status        : You reported connecting it. Readings not yet confirmed.
+    Correction    : P32 is the selected pin; it replaces the earlier P14 idea.
+
+    Follow each DHT11 module's printed VCC/DATA/GND labels. The breakout
+    boards can have different pin orders. The recorded power arrangement
+    is 3.3 V; exact module compatibility has not been independently verified.
+
+1.3 Waterproof temperature sensor 1, believed to be DS18B20
+    VCC           : Sensor ESP32 3V3
+    DATA          : Sensor ESP32 P33 / GPIO33
+    GND           : Sensor ESP32 GND
+    Status        : Shared-bus wiring discussed. Cable functions and readings
+                    remain unverified.
+
+1.4 Waterproof temperature sensor 2, believed to be DS18B20
+    VCC           : Sensor ESP32 3V3
+    DATA          : Sensor ESP32 P33 / GPIO33, shared with sensor 1
+    GND           : Sensor ESP32 GND
+    Status        : Same shared bus as sensor 1; readings unverified.
+
+    Both probes use the same DATA pin. The plan is to identify each probe
+    by its unique address, read the two locations separately, and then
+    calculate their average. No probe-address map has been recorded yet.
+    Cable wire colors have not been conclusively verified.
+
+1.5 One 4.7 kOhm pull-up resistor for both waterproof sensors
+    First leg     : Sensor ESP32 3V3
+    Second leg    : P33 and the shared DATA wires of both DS18B20 probes
+    Arrangement   : Between DATA and 3.3 V, not in series with DATA or to GND
+    Status        : One resistor selected for this bus; its value has not
+                    been confirmed with a meter.
+
+1.6 Soil-moisture probe and interface board
+    VCC           : Sensor ESP32 3V3 - proposed supply
+    AO            : Sensor ESP32 P34 / GPIO34
+    GND           : Sensor ESP32 GND
+    DO            : Unused in this plan
+    Status        : Proposed. Exact module, voltage compatibility, completed
+                    wiring, readings and calibration are not confirmed.
+
+1.7 MH-Z14A CO2 sensor
+    Vin / VCC     : Verified regulated 5 V supply
+    PWM           : Sensor ESP32 P36 / GPIO36, also labeled VP / SVP
+    GND           : Sensor ESP32 GND and the 5 V supply ground
+    TXD / RXD     : Unused in the selected PWM arrangement
+    HD            : Unused; no calibration wiring selected
+    Other outputs : Unused; exact harness functions must be verified
+    Status        : Proposed. Harness, power arrangement and CO2 readings
+                    have not been verified. Do not identify wires by color
+                    alone; unused wires should remain individually insulated.
+
+2. CAMERA ESP32 CONNECTIONS - NORMAL OPERATION
+
+2.1 AI-Thinker ESP32-CAM - Camera 1
+    Camera 5V     : External power supply V+ / regulated 5 V
+    Camera GND    : Power supply V-, with common ground to the camera ESP32
+    Camera U0T    : Camera ESP32 P16 / GPIO16
+    Camera U0R    : Camera ESP32 P17 / GPIO17
+    Camera 3V3    : Unused externally in this 5 V-powered arrangement
+    Camera IO0    : No external jumper to GND during normal operation
+
+    Signal directions:
+    Camera 1 U0T (camera TX / GPIO1) sends to controller P16 (RX).
+    Controller P17 (TX) sends to Camera 1 U0R (camera RX / GPIO3).
+
+    Status: Standalone RAM image capture and reception of camera startup
+    messages were demonstrated. Controller-triggered capture is pending.
+
+2.2 AI-Thinker ESP32-CAM - Camera 2
+    Camera 5V     : External power supply V+ / regulated 5 V
+    Camera GND    : Power supply V-, with common ground to the camera ESP32
+    Camera U0T    : Camera ESP32 P25 / GPIO25
+    Camera U0R    : Camera ESP32 P26 / GPIO26
+    Camera 3V3    : Unused externally in this 5 V-powered arrangement
+    Camera IO0    : No external jumper to GND during normal operation
+
+    Signal directions:
+    Camera 2 U0T (camera TX / GPIO1) sends to controller P25 (RX).
+    Controller P26 (TX) sends to Camera 2 U0R (camera RX / GPIO3).
+
+    Status: Standalone RAM image capture was demonstrated. The later saved
+    handover records successful reception on P25. Controller-triggered
+    capture and the full sequential command test are pending.
+
+    Both cameras and the camera ESP32 share the same ground reference.
+    Use confirmed GND pins. The ambiguous GND/R label remains unused here.
+    No SD cards were available during the recorded tests.
+
+3. DS3231 RTC - CONNECTED TO THE CAMERA ESP32
+
+    RTC VCC       : Camera ESP32 3V3
+    RTC GND       : Camera ESP32 GND
+    RTC SDA       : Camera ESP32 P21 / GPIO21
+    RTC SCL       : Camera ESP32 P22 / GPIO22
+    RTC SQW       : Unused
+    RTC 32K       : Unused
+
+    Status: The saved handover reports a successful advancing-time test.
+    Backup battery type, installation and time retention are unconfirmed.
+    The DS3231 is assigned to the camera controller, not the sensor board.
+
+4. POWER COMPONENTS AND DISTRIBUTION
+
+4.1 Metal 5 V power supply, identified in the record as S-100-5
+    V+            : Camera 1 5V and Camera 2 5V, in parallel
+    V-            : Both camera grounds and camera-controller common GND
+    Status        : Used for the cameras. Long-term power stability has not
+                    been fully established.
+
+4.2 Camera ESP32 USB connector
+    Connection    : USB cable to the laptop
+    Purpose       : Controller power, programming and Serial Monitor
+    Note          : The external supply V+ is not joined to the USB-powered
+                    camera controller's 5 V pin in this arrangement.
+
+4.3 HW-131 breadboard power module
+    Intended 5 V output : MH-Z14A Vin / VCC
+    GND                : MH-Z14A GND and sensor ESP32 GND
+    Input-power wiring : Not finalized or verified
+    Status             : Proposed CO2 power source; not a confirmed powered
+                         arrangement. Do not assume 5 V into its barrel jack
+                         will produce a regulated 5 V output.
+
+4.4 Breadboard, jumper wires and sensor rails
+    3.3 V rail    : Distribution for the recorded 3.3 V sensor connections
+    GND rail      : Common sensor ground
+    DATA wiring   : Goes to the assigned GPIOs listed above
+    Note          : Keep the 3.3 V and 5 V positive rails separate. Do not
+                    connect independent regulator outputs to the same rail.
+
+5. COMPONENTS WITHOUT A FINAL PIN ASSIGNMENT
+
+Rain / water-detection sensor:
+    Skipped at your request. P35 is unused in the current plan.
+
+Two 8-channel relay boards:
+    No final ESP32 GPIO assignment for IN1-IN8 on either board.
+    Logic-input compatibility, power and load wiring are unverified.
+
+Two additional single-channel relay modules visible in the overview:
+    No final GPIO assignments or verified control/power wiring.
+
+Water pump, SHX-150:
+    Power and relay/control connections postponed. No ESP32 pin assigned.
+
+Cooling / Peltier assembly:
+    Power and control wiring postponed. No ESP32 pin assigned.
+
+Humidifier / mist device:
+    Power and control wiring postponed. No ESP32 pin assigned.
+
+Additional green power-conversion board:
+    Exact model and input/output connections not established.
+
+Additional Arduino-format development board:
+    No assigned role or connections; exact model unconfirmed.
+
+Other unidentified small modules visible in the inventory photo:
+    No verified pinouts or project connections.
+
+Separate USB-to-TTL / FTDI adapter:
+    Availability was not confirmed. The demonstrated camera-programming
+    method used the NodeMCU's onboard USB-to-serial interface.
+
+microSD cards:
+    None available during the recorded tests; storage not tested.
+
+Link between the sensor ESP32 and the camera ESP32:
+    No communication pins or protocol have been finalized.
+
+6. QUICK GPIO REFERENCE
+
+SENSOR ESP32
+    P27 / GPIO27  : DHT11 sensor 1 DATA
+    P32 / GPIO32  : DHT11 sensor 2 DATA
+    P33 / GPIO33  : Both DS18B20 DATA wires, with one pull-up to 3V3
+    P34 / GPIO34  : Soil-moisture AO - proposed
+    P36 / VP      : MH-Z14A PWM - proposed
+    P35 / GPIO35  : Unassigned; rain sensor skipped
+
+CAMERA ESP32
+    P16 / GPIO16  : Receives Camera 1 U0T
+    P17 / GPIO17  : Sends to Camera 1 U0R
+    P25 / GPIO25  : Receives Camera 2 U0T
+    P26 / GPIO26  : Sends to Camera 2 U0R
+    P21 / GPIO21  : DS3231 SDA
+    P22 / GPIO22  : DS3231 SCL
+    3V3           : DS3231 VCC
+    GND           : DS3231 and camera/supply common ground
+    USB           : Laptop connection
+
+7. PROGRAMMING JUMPERS ARE TEMPORARY
+
+This file primarily lists normal operating connections.
+The NodeMCU EN-to-GND and camera IO0-to-GND jumpers used for camera
+programming must be removed for normal operation.
+Temporary camera-programming links through NodeMCU P1/P3 are separate
+from the operating UART links on P16/P17 and P25/P26.
+
+END OF COMPONENT AND CONNECTION RECORD

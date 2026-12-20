@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>FYP live camera view</title>
+<style>
+  body { background: #111; color: #ddd; font-family: sans-serif; margin: 16px; }
+  h1 { font-size: 18px; margin: 0 0 12px; }
+  .row { display: flex; gap: 16px; flex-wrap: wrap; }
+  figure { margin: 0; }
+  img { width: 640px; max-width: 100%; background: #222; border: 1px solid #333; }
+  figcaption { margin-top: 4px; font-size: 14px; color: #aaa; }
+</style>
+</head>
+<body>
+<h1>FYP live camera view (updates every second; run live_view.py to feed it)</h1>
+<div class="row">
+  <figure><img id="cam1" alt="Camera 1"><figcaption>Camera 1 <span id="t1"></span></figcaption></figure>
+  <figure><img id="cam2" alt="Camera 2"><figcaption>Camera 2 <span id="t2"></span></figcaption></figure>
+</div>
+<script>
+  // Reload each image from the photos folder with a cache-busting query.
+  function refresh(id, file, label) {
+    const next = new Image();
+    next.onload = () => {
+      document.getElementById(id).src = next.src;
+      document.getElementById(label).textContent = "- " + new Date().toLocaleTimeString();
+    };
+    next.src = "photos/" + file + "?t=" + Date.now();
+  }
+  setInterval(() => {
+    refresh("cam1", "latest_CAM1.jpg", "t1");
+    refresh("cam2", "latest_CAM2.jpg", "t2");
+  }, 1000);
+</script>
+</body>
+</html>

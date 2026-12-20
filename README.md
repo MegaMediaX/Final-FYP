@@ -1,5 +1,8 @@
 # Final year project: mushroom chamber
 
+> **Current state (20 Dec):** see `03-status-and-progress/status-2026-12-20.md`. Hardware was flashed and tested on 19 Dec. The sensor board now holds the manual channel test, so there is no automatic control. The battery backup passed its power-cut test; no fuse is fitted (a fuse is a must).
+
+
 A small chamber for growing mushrooms: two ESP32 boards control climate (cooler, fans, humidifier, pump) and ESP32-CAMs
 watch the crop. Around the hardware are a laptop mold check, a web app for the farmer and the project documents.
 
@@ -13,6 +16,25 @@ This repository holds the software, studies and documents. **State on 19 Decembe
   the serial line stops all automatic control, manual mode has no fail-safe or time-out, and a pulled soil probe makes
   the pump run again and again. **Do not leave the real boards running unattended.**
 - Nothing was flashed or run on a board by this work. Board behaviour comes from compiling and simulation.
+
+## Hardware state (from Ameer, 19 December 2026)
+
+The real boards and box are Ameer's. Full detail: `03-status-and-progress/status-2026-12-19-hardware.md`, next steps:
+`04-remaining-work/hardware-plan-2026-12-19.md`, handoff: `HANDOFF-HARDWARE.md`.
+
+- **Sensors:** all checked inside the finished box on 19 Dec and pass (DHT22, DS18B20 x2, MH-Z14A, soil x2), except the
+  float switch, whose lift test is still open.
+- **Relay board:** relays looping on 19 Dec were caused by a missing ESP32 GND, now fixed. A 2 s blip at power-up remains.
+- **Actuators:** humidifier, chamber fans, pump, cooler TEC halves and LED light each passed a manual test (15-17 Dec).
+  The pump needs a 12 V re-test; heating (CH6 reversed) is untested.
+- **Not fitted yet:** fuses, capacitors, battery backup, thermostat TS1. **No unattended run until the fuses are in.**
+- **Relay map changed on 19 Dec (evening):** pump CH2, chamber fans CH3, LED strips CH5, heating CH6, cooling CH7;
+  diagram redrawn (Rev D). Table: `01-project-overview/hardware.md`.
+- **Cameras:** camera board tested 19 Dec: both cameras answer, clock OK, photos taken with the light on.
+- **Code:** newest main code is `23-firmware/sensor-board/heat_cool_control_code/` (compiles, never run). It and the
+  Blynk and `20-iot` sketches **still use the old relay map: do not upload them.** Open code problems (manual mode skips
+  the heater cut-offs, no water-low interlock, Blynk sketch switches heat and cool together): `01-project-overview/software.md`.
+  The sensor board now holds an older relay test sketch.
 
 ## Mold detection results
 
@@ -72,5 +94,8 @@ Then open <http://127.0.0.1:8765>. Replay shows stored public photos, not a came
 | `19-ml-video/` | explainer video about the machine learning (`out/ml-explainer.mp4`) |
 | `20-iot/`, `21-farmer-ui/` | server, simulated board, web app |
 | `22-presentation-redesign/` | app redesign and examiner presentation |
+| `23-firmware/` | Ameer's board code: sensor board, camera board, Blynk IoT |
+| `06-deliverables/hardware-reports/` | Ameer's part reports (docx + pdf), wiring diagrams, graphs, datasheets |
+| `99-archive/hardware-history/` | older hardware handoffs and early tests |
 
-For the hardware owner: `HANDOFF-AMEER.md`.
+For the hardware owner: `HANDOFF-AMEER.md`. From the hardware owner: `HANDOFF-HARDWARE.md`.
