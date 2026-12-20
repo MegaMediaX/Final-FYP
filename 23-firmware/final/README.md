@@ -62,7 +62,7 @@ An empty field means no valid reading. `XX` is the XOR of all characters between
 
 The camera board sends `control.heat`, `control.water_ok` and the `WATER_LOW` alert. Only the newer server files accept them. A server that still runs the older code answers 400 and stores nothing.
 
-Deploy the current `20-iot/server` and `21-farmer-ui/web` first (`20-iot/DEPLOY.md`). Those changes are not committed yet on this computer.
+Deploy the current `20-iot/server` and `21-farmer-ui/web` first (`20-iot/DEPLOY.md`). Those changes are in this repository.
 
 ## Upload order
 
