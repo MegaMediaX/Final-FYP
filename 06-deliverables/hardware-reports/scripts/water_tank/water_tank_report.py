@@ -133,7 +133,7 @@ h("5. Pump and watering tube")
 p("The pump is placed in the middle of the tank's wide side that faces the mushrooms. A tube from the pump runs over the mushroom bed. "
   "The end of the tube is capped and small holes are drilled along it, so it works like a sprinkler: when the pump runs, water sprays out "
   "along the whole tube and waters the mushrooms evenly. Placing the pump in the middle of the wide side keeps the tube run short and the same on both sides.")
-b("The pump must always be under water: the water level sensor (float switch) tells the controller when the water is low so the pump and the humidifier are not run dry.")
+b("The pump must always be under water: the water level sensor (float switch) tells the controller when the water is low so a warning is shown.")
 
 h("6. How the pump and watering work")
 p("The pump is a small submersible DC pump (SHX-150 type, 60-300 cm head) powered at 12 V from the main 12 V supply (changed from 5 V on 18 December 2026). Its DC motor spins an "

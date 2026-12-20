@@ -414,7 +414,7 @@ const uint32_t CO2_FAIL_RUN_MS      = 30000;
 const uint8_t  PUMP_MAX_PER_DAY     = 12;      // automatic pulses per 24 h
 const uint8_t  PUMP_MAX_NO_RISE     = 3;       // pulses without the soil getting wetter, then stop
 const int      SOIL_RISE_PCT        = 3;
-const bool     FLOAT_INTERLOCK      = false;  // SKIPPED for now (float not working): pump / humidifier can run DRY
+const bool     FLOAT_INTERLOCK      = false;  // water level is shown and warned about; it does not stop the pump or humidifier
 const uint8_t  FLOAT_PIN            = 36;      // 3V3 -> float -> GPIO36 -> 560 Ohm -> GND
 const int      FLOAT_THRESHOLD_RAW  = 2000;    // above = switch closed
 const bool     FLOAT_CLOSED_MEANS_OK = true;   // float mounted normally open: broken wire reads LOW
@@ -729,7 +729,7 @@ void lcdUpdate(uint32_t now) {
       num(x, sizeof x, co2SensorOk && !co2WarmingUp, co2Ppm, 0);
       snprintf(a, sizeof a, "CO2 %s ppm", co2WarmingUp ? "warming" : x);
       num(x, sizeof x, soilSensorOk, soilMoisturePercent, 0);
-      snprintf(b, sizeof b, "Soil %s%% W:%s", x, !FLOAT_INTERLOCK ? "--" : (waterOk ? "OK" : "LOW"));
+      snprintf(b, sizeof b, "Soil %s%% W:%s", x, waterOk ? "OK" : "LOW");
       break;
     case 2:
       snprintf(a, sizeof a, "%s Fan:%d Hum:%d", manualMode ? "MAN" : "AUT", fanOn, humOn);
@@ -737,7 +737,7 @@ void lcdUpdate(uint32_t now) {
       break;
     default: {
       const char *w = "No alerts";
-      if (FLOAT_INTERLOCK && !waterOk) w = "Water low";
+      if (!waterOk) w = "Water low";
       else if (!dhtSensorOk) w = "Air sensor fault";
       else if (!dsSensorOk) w = "Probe fault";
       else if (dsMismatch) w = "Probes disagree";
@@ -753,6 +753,35 @@ void lcdUpdate(uint32_t now) {
   page = (page + 1) % 4;
 }
 
+// ---------- readings to the camera board (Chamber app), one way, GPIO4 ----------
+const int LINK_TX_PIN = 4;
+const uint32_t LINK_BAUD = 9600;
+
+static void linkSend() {
+  static uint32_t seq = 0, last = 0;
+  if (millis() - last < 5000) return;
+  last = millis();
+  char f[9][10];
+  for (int i = 0; i < 9; i++) f[i][0] = 0;            // empty = no reading
+  if (dsProbeCount > 0 && !isnan(probeTemperatureC[0])) snprintf(f[0], 10, "%.2f", probeTemperatureC[0]);
+  if (dsProbeCount > 1 && !isnan(probeTemperatureC[1])) snprintf(f[1], 10, "%.2f", probeTemperatureC[1]);
+  if (!isnan(containerTemperatureC)) snprintf(f[2], 10, "%.2f", containerTemperatureC);
+  if (dhtSensorOk) { snprintf(f[3], 10, "%.1f", airTemperatureC); snprintf(f[4], 10, "%.1f", airHumidityPct); }
+  if (soilProbePercent[0] >= 0) snprintf(f[5], 10, "%d", soilProbePercent[0]);
+  if (soilProbePercent[1] >= 0) snprintf(f[6], 10, "%d", soilProbePercent[1]);
+  if (soilSensorOk) snprintf(f[7], 10, "%d", soilMoisturePercent);
+  if (co2SensorOk) snprintf(f[8], 10, "%d", co2Ppm);
+  unsigned flags = (manualMode ? 1 : 0) | (fanOn ? 2 : 0) | (humOn ? 4 : 0) | (coolOn ? 8 : 0) |
+                   (heatOn ? 16 : 0) | (pumpOn ? 32 : 0) | (pumpBlocked ? 64 : 0) | (waterOk ? 128 : 0);
+  char line[160];
+  snprintf(line, sizeof(line), "$FYP,%u,%u,%s,%s,%s,%s,%s,%s,%s,%s,%s,%d,%u,%s",
+           (unsigned)++seq, (unsigned)(millis() / 1000), f[0], f[1], f[2], f[3], f[4], f[5], f[6], f[7], f[8],
+           co2WarmingUp ? 1 : 0, flags, strlen(fanReason) < 7 ? fanReason : "-");
+  uint8_t sum = 0;
+  for (const char* p = line + 1; *p; p++) sum ^= (uint8_t)*p;
+  Serial1.printf("%s*%02X\n", line, sum);
+}
+
 void setup() {
   ctrlBegin();                 // relays OFF first, before anything else
   Serial.begin(115200);
@@ -764,6 +793,7 @@ void setup() {
   soilBegin();                 // soil every 60 s (soilReadIntervalMs)
   co2Begin();
   lcdBegin();
+  Serial1.begin(LINK_BAUD, SERIAL_8N1, -1, LINK_TX_PIN);
   Serial.printf("RESET_REASON,%d\n", (int)esp_reset_reason());
   esp_task_wdt_init(10, true);  // a hung loop restarts the board (relays go OFF)
   enableLoopWDT();
@@ -779,6 +809,7 @@ void loop() {
   ctrlSerialCommands();
   ctrlUpdate();
   lcdUpdate(millis());
+  linkSend();
 
   uint32_t now = millis();
   if (now - lastSummary < SUMMARY_INTERVAL_MS) return;

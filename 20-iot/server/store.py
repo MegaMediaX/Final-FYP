@@ -17,6 +17,7 @@ ALARM_TEXT = {
     "MANUAL_MODE": "Manual mode: automatic control is paused.",
     "PUMP_BLOCKED": "Pump stopped: watering did not raise soil moisture. Check the probe.",
     "SENSOR_ERR": "A sensor has no reading.",
+    "WATER_LOW": "The water tank is low. Please fill it.",
     "REBOOTED": "The board restarted recently.",
     "T_HIGH": "Air temperature above 25 C.",
     "T_LOW": "Air temperature below 18 C.",

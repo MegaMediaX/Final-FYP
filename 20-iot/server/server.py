@@ -124,7 +124,10 @@ class App:
 
     def actuator_view(self):
         last = self.view().last
-        return {k: last["status"]["control"][k] for k in ("fan", "hum", "cool", "pump")} if last else None
+        if not last:
+            return None
+        control = last["status"]["control"]
+        return {k: control[k] for k in ("fan", "hum", "cool", "heat", "pump") if k in control}
 
     def setpoint_view(self) -> dict:
         store = self.view()

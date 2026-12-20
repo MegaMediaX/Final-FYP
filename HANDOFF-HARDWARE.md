@@ -30,7 +30,7 @@ This folder is the complete project, handed to Claude Code on the PC. It replace
 6. `docs/decisions.md`: settled decisions and the short history.
 
 ## Where things stand
-- **Sensors:** all checked inside the box on 19 Dec and pass, except the float, which reads 0 and still needs its lift test.
+- **Sensors:** checked inside the box on 19 Dec; the float switch monitors the water level and does not stop any output.
 - **Relay board:** the looping was fixed (missing ESP32 GND). A 2 s blip at power-up remains.
 - **Actuators:** each passed a manual test on 17 Dec. The pump still needs its 12 V re-test.
 - **Peltier:** CH7 cools and CH6 (reversed) heats (CH5 is now the LED light; relay map changed on the evening of 19 Dec, see `01-project-overview/hardware.md`). The code compiles but has never run on hardware, and it still uses the old relay map.

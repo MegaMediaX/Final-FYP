@@ -17,7 +17,7 @@ SENSOR_RANGES = {
     "soil1": (0, 100), "soil2": (0, 100), "soil": (0, 100), "co2": (0, 10000),
 }
 ALERT_CODES = {"STALE", "REBOOTED", "PUMP_BLOCKED", "MANUAL_MODE", "SENSOR_ERR", "CO2_WARMUP", "T_HIGH",
-               "T_LOW", "RH_HIGH", "RH_LOW", "CO2_HIGH"}
+               "T_LOW", "RH_HIGH", "RH_LOW", "CO2_HIGH", "WATER_LOW"}
 LEVELS = {"info", "warn", "alarm"}
 INTERVAL_HOURS = (1, 168)
 MAX_BAYS = 16
@@ -150,7 +150,10 @@ def status(s) -> None:
     require(sensors["co2warm"] is None or isinstance(sensors["co2warm"], bool), "bad co2warm")
     require(isinstance(s["sensor_err"], list) and len(s["sensor_err"]) <= 9
             and all(isinstance(k, str) and k in SENSOR_RANGES for k in s["sensor_err"]), "bad sensor_err")
-    fields(control, {"mode", "fan", "hum", "cool", "pump", "pump_blocked", "fanWhy", "temp_ctrl", "temp_src"})
+    fields(control, {"mode", "fan", "hum", "cool", "pump", "pump_blocked", "fanWhy", "temp_ctrl", "temp_src"},
+           {"heat", "water_ok"})
+    for key in ("heat", "water_ok"):
+        require(isinstance(control.get(key, False), bool), f"bad {key}")
     require(control["mode"] in ("AUTO", "MANUAL"), "bad mode")
     for key in ("fan", "hum", "cool", "pump", "pump_blocked"):
         require(isinstance(control[key], bool), f"bad {key}")

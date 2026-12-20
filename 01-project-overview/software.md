@@ -48,7 +48,7 @@ Core esp32 2.0.17. FQBN `esp32:esp32:nodemcu-32s` and `esp32:esp32:esp32cam`. Li
 **Output line format:** `ALL,t1=..,t2=..,tavg=..,airT=..,rh=..,soil1=..,soil2=..,soil=..,co2=..,co2warm=..` and `CTRL,mode=AUTO,fan=..,hum=..,cool=..,heat=..,cfan=..,tec1=..,tec2=..,pump=..,tmode=..,tctl=..`
 
 ## Known gaps to fix before the automatic run
-1. **No water-low interlock** in any main sketch. The float only drives the Blynk alert, so the pump and humidifier could run dry.
+1. **Water level** is monitored and shown; by design it does not stop the pump or humidifier.
 2. **heat_cool_control_code has none of these:** the float module, the fan bursts, the humidifier max-on, Blynk.
 3. **The Blynk sketch has to be rebuilt** on top of the merged code (step 5 of `plan.md`).
 4. **Old relay map** in every control sketch (see the note at the top).

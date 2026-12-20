@@ -25,7 +25,11 @@
 //   AUTO ON / OFF  enable or pause the schedule (saved in flash)
 //   TIME YYYY-MM-DD HH:MM:SS   set the DS3231 clock
 //   LIGHT ON / OFF manual light test
+//   NET?           sensor-board link and Wi-Fi state
 //   STATUS, HELP
+//
+// Sensor readings arrive from the sensor board on GPIO32 and go to the Chamber app (iot_link.h).
+// Serial1 is shared: it listens to that link, and switches to Camera 2 only while it is needed.
 //
 // Output per photo:  IMG <CAMn> <len> <YYYYMMDD_HHMMSS>\n  + <len> JPEG bytes + DONE <CAMn>\n
 // A set is framed by "CAPTURE START <stamp>" and "CAPTURE END ok1=<0|1> ok2=<0|1>".
@@ -34,6 +38,7 @@
 
 #include <Wire.h>
 #include <RTClib.h>
+#include "iot_link.h"
 #include <Preferences.h>
 #include <esp_task_wdt.h>
 
@@ -219,9 +224,25 @@ void captureSet(bool use1, bool use2) {
   Serial.printf("CAPTURE START %s\n", st.c_str());
   if (LIGHT_ENABLED) { lightSet(true); delay(LIGHT_SETTLE_MS); }
   bool ok1 = use1 ? capturePhoto(CAM1, "CAM1", st) : false;
-  bool ok2 = use2 ? capturePhoto(CAM2, "CAM2", st) : false;
+  bool ok2 = false;
+  if (use2) { useCam2(); ok2 = capturePhoto(CAM2, "CAM2", st); useLink(); }
   lightSet(false);
   Serial.printf("CAPTURE END ok1=%d ok2=%d\n", ok1, ok2);
+}
+
+// ---------- Serial1: Camera 2 or the sensor-board link ----------
+void useCam2() {
+  CAM2.end();
+  CAM2.setRxBufferSize(4096);
+  CAM2.begin(115200, SERIAL_8N1, CAM2_RX, CAM2_TX);
+  delay(20);
+}
+
+void useLink() {
+  CAM2.end();
+  pinMode(CAM2_TX, OUTPUT); digitalWrite(CAM2_TX, HIGH);   // keep Camera 2's input idle
+  CAM2.setRxBufferSize(1024);
+  CAM2.begin(LINK_BAUD, SERIAL_8N1, LINK_RX, -1);
 }
 
 // ---------- commands ----------
@@ -236,7 +257,7 @@ void printStatus() {
 }
 
 void help() {
-  Serial.println("Commands: c | CAP | CAP1 | CAP2 | PING1 | PING2 | LIGHT ON | LIGHT OFF | INT <min> | INT? | AUTO ON | AUTO OFF | TIME YYYY-MM-DD HH:MM:SS | STATUS | HELP");
+  Serial.println("Commands: c | CAP | CAP1 | CAP2 | PING1 | PING2 | LIGHT ON | LIGHT OFF | INT <min> | INT? | AUTO ON | AUTO OFF | TIME YYYY-MM-DD HH:MM:SS | NET? | STATUS | HELP");
 }
 
 void handle(String cmd) {
@@ -248,7 +269,8 @@ void handle(String cmd) {
   else if (up == "CAP1") captureSet(true, false);
   else if (up == "CAP2") captureSet(false, true);
   else if (up == "PING1") pingCam(CAM1, "CAM1");
-  else if (up == "PING2") pingCam(CAM2, "CAM2");
+  else if (up == "PING2") { useCam2(); pingCam(CAM2, "CAM2"); useLink(); }
+  else if (up == "NET?") iotStatus();
   else if (up == "INT?") printStatus();
   else if (up.startsWith("INT ")) {
     long m = up.substring(4).toInt();
@@ -300,9 +322,8 @@ void setup() {
   lightSet(false);                       // relay off from the first moment
   Serial.begin(115200);
   CAM1.setRxBufferSize(4096);
-  CAM2.setRxBufferSize(4096);
   CAM1.begin(115200, SERIAL_8N1, CAM1_RX, CAM1_TX);
-  CAM2.begin(115200, SERIAL_8N1, CAM2_RX, CAM2_TX);
+  useLink();
 
   Wire.begin(21, 22);
   rtcOk = rtc.begin();
@@ -320,12 +341,14 @@ void setup() {
   help();
   esp_task_wdt_init(LOOP_WDT_S, true);       // panic and restart on a hang
   enableLoopWDT();
+  iotBegin();
 }
 
 unsigned long lastCheckMs = 0;
 
 void loop() {
   pollUsb();
+  linkPoll(CAM2);
   if (millis() - lastCheckMs >= 1000) {     // check the schedule once a second
     lastCheckMs = millis();
     if (shotDue()) {

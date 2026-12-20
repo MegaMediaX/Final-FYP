@@ -22,3 +22,6 @@ node_modules/
 
 # private project chat transcripts: local only
 chat_history.md
+
+# Wi-Fi password and device key
+secrets.h

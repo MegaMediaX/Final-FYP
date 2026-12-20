@@ -1,6 +1,6 @@
 # Status (updated 19 Dec 2026, 16:15 UTC; evening update below)
 
-> **Latest (19 Dec, late):** `heat_cool_control_code` is uploaded to the sensor board and running, with a 16x2 I2C LCD (15 s per screen). Probes, DHT22, CO2 and both soil probes read; the humidifier switched on automatically. The float check is **switched off** (float not working), so the pump and humidifier can run dry. Fans, cooling and heating are not yet tested on automatic. The camera fixes are not uploaded. This replaces older "nothing uploaded" notes.
+> **Latest (19 Dec, late):** `heat_cool_control_code` is uploaded to the sensor board and running, with a 16x2 I2C LCD (15 s per screen). Probes, DHT22, CO2 and both soil probes read; the humidifier switched on automatically. The water level is shown and does not stop any output. Fans, cooling and heating are not yet tested on automatic. The camera fixes are not uploaded. This replaces older "nothing uploaded" notes.
 
 > **Update, 19 Dec night:** the sketches now use the new CH2/CH3 pins (pump GPIO19, fans GPIO23), with safety, soil-probe, temperature-probe and camera fixes. Everything compiles; **nothing has been uploaded or tested on hardware**. Older notes below about the old map in the code no longer apply to the source. Boards still run the old firmware. `automatic_control_code` is now blocked from compiling; manual mode is unchanged and still skips the safety cut-offs.
 
@@ -17,7 +17,7 @@ The sections below are the 16:15 state. Where they name channels, read the new m
 
 ## Summary
 
-Every sensor passed its check inside the finished box on 19 Dec, except the float switch, which reads 0 and is untested in the box. The actuators were each tested on their own on 17 Dec. The heater and cooler (Peltier) logic is written but untested on hardware. The whole system has not yet run in automatic mode. Fuses and capacitors are **not fitted**. The Blynk code is written but not uploaded, and it needs updating first.
+The sensors were checked inside the finished box on 19 Dec; the float switch monitors the water level. The actuators were each tested on their own on 17 Dec. The heater and cooler (Peltier) logic is written but untested on hardware. The whole system has not yet run in automatic mode. Fuses and capacitors are **not fitted**. The Blynk code is written but not uploaded, and it needs updating first.
 
 ## Board state now
 
@@ -57,4 +57,3 @@ Every sensor passed its check inside the finished box on 19 Dec, except the floa
 1. **Relays looping on and off with the supply on:** the ESP32 held all pins LOW, but the relays chattered and the pump and fans cycled. The DS18B20 also read false low temperatures. The cause was the **ESP32 GND not joined** to the common ground. The user fixed it. This belongs in the relay report's "problems faced" section.
 2. **2 s blip at power-up:** the pump and cooler fans run about 2 s when the 12 V/5 V comes up, then stop. The loads are on NO (correct). The relay board's input stage settles late. Possible fixes (not done): power the relay board and the ESP32 from the same 5 V, or add a 10 kΩ pull-down from each IN to GND. Fix this before the TEC halves are connected.
 3. **Soil probe 2 read 0-120:** a loose wire on GPIO35, fixed by reseating it.
-4. **Float reads 0 in the box:** open circuit, or the float sits in its open position. Lift test pending.

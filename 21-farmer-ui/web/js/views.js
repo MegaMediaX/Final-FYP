@@ -5,7 +5,7 @@ import { icon, gauge, glideGauges } from './art.js';
 import { classify, sortAlerts, overallState, checkDue, DEFAULT_RANGES } from './rules.js';
 
 const UNITS = Object.freeze({ temp: '°C', rh: '%', co2: 'ppm', soil: '%' });
-const DEVICES = Object.freeze(['fan', 'hum', 'cool', 'pump']);
+const DEVICES = Object.freeze(['fan', 'hum', 'cool', 'heat', 'pump']);
 
 export function renderBanners({ t, age, data, offline, stale, ageS }) {
   const source = $('#source-banner');
@@ -75,7 +75,8 @@ export function renderNow(ctx) {
     (key) => readingCard(t, key, data?.readings[key] ?? null, readings[key], old)));
   glideGauges(grid);
 
-  const rows = DEVICES.map((name) => {
+  // The heater row only appears for a box that reports one.
+  const rows = DEVICES.filter((name) => name !== 'heat' || typeof data?.relays?.heat === 'boolean').map((name) => {
     const on = data?.relays?.[name];
     const known = !old && typeof on === 'boolean';
     return h('li', { class: known && on ? 'is-on' : '' }, icon(name), h('span', {}, t(name)),
