@@ -1,5 +1,6 @@
 // Chapter list. Each chapter: id (URL hash), short (rail label), render(section, nav).
 import { renderCover, renderProblem, renderRequirements } from './present-intro.js';
+import { renderObjectives, renderConclusion } from './present-frame.js';
 import { renderMap, leaveMap } from './present-map.js';
 import { renderRules } from './present-rules.js';
 import { renderBench, renderFirmware, leaveFirmware } from './present-hardware.js';
@@ -13,6 +14,7 @@ import { renderLimits, renderNext } from './present-close.js';
 export const CHAPTERS = [
   { id: 'start', short: 'Title', render: renderCover },
   { id: 'problem', short: 'The problem', render: renderProblem },
+  { id: 'objectives', short: 'Objectives and method', render: renderObjectives },
   { id: 'system', short: 'How it fits together', render: renderMap, leave: leaveMap },
   { id: 'requirements', short: 'Requirements', render: renderRequirements },
   { id: 'control', short: 'Control rules', render: renderRules },
@@ -24,6 +26,7 @@ export const CHAPTERS = [
   { id: 'datasets', short: 'Datasets', render: renderDatasets },
   { id: 'results', short: 'Test results', render: renderResults },
   { id: 'limits', short: 'Limits', render: renderLimits },
+  { id: 'conclusion', short: 'Conclusion', render: renderConclusion },
   { id: 'next', short: 'Next steps', render: renderNext },
 ];
 

@@ -13,7 +13,7 @@ const STEPS = [
   { t: 'Features', text: 'A ResNet50 network, already trained on everyday images and not retrained, turns each patch into a list of numbers.' },
   { t: 'Memory', text: 'The memory holds patch features from healthy photos only; 10 % are kept as the reference. No diseased photo is ever used to set it up.' },
   { t: 'Distance', text: 'Each new patch is matched to its closest healthy patch. The most unusual patch gives the photo its score. The distances can be drawn as a heat map.' },
-  { t: 'The line', text: 'The line is set from other healthy photos, not in the memory, for about 5 % false alarms. The live demo waits for 3 photos in a row before raising the alarm.' },
+  { t: 'The line', text: 'The line is set from other healthy photos, not in the memory, for about 5 % false alarms. The live demo waits for 3 photos in a row before raising the alarm. “Check now” in the app scores a single photo.' },
   { t: 'Second opinion', text: `Only when a photo is flagged: the photo and ${SECOND_OPINION.refs} labelled example photos go to ${SECOND_OPINION.model}, which answers MOLD, NOT MOLD or UNSURE with a short reason. The local flag stands either way. Planned: ${SECOND_OPINION.tag}.` },
 ];
 
@@ -73,7 +73,7 @@ export function renderDetector(sec) {
       <p class="small illus">Illustration: drawn, not a real photo and not a real score.</p>
     </figure>
     <div class="det-so-card card" hidden></div>
-    <p class="dashed-note"><span class="dash-sample" aria-hidden="true"></span> Not connected: the link from the detector to the farmer app’s camera timer is still to be written, and no camera has been connected.</p>`));
+    <p class="dashed-note"><span class="dash-sample" aria-hidden="true"></span> Not run for real: “Check now” in the app is built to reach the detector, but no camera has been connected and the camera timer does not start it.</p>`));
   const fig = sec.querySelector('.det-fig');
   const svg = sec.querySelector('.det');
   const list = sec.querySelector('.det-steps');
@@ -136,7 +136,7 @@ export function renderDetector(sec) {
       <div class="so-verdicts" role="group" aria-label="Possible second-opinion answers"></div>
       <p class="so-reason">Second opinion: <b class="so-word">MOLD</b> · <i>‹a short reason from the model would appear here›</i></p>
     </div>
-    <p class="small">${SECOND_OPINION.note} When it is on, the flagged photo leaves the laptop; the detector itself runs locally. It lives in the laptop demo, not in the web app or the server.</p>`;
+    <p class="small">${SECOND_OPINION.note} When it is on, the flagged photo leaves the laptop; the detector itself runs locally. It is in the laptop demo and in the server behind “Check now”, where it is switched off today.</p>`;
   const word = soCard.querySelector('.so-word');
   soCard.querySelector('.so-verdicts').append(segmented('Possible answers', [['MOLD', 'MOLD'], ['NOT MOLD', 'NOT MOLD'], ['UNSURE', 'UNSURE']], 'MOLD', (v) => { word.textContent = v; }));
   narrow.addEventListener('change', () => go(i));

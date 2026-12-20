@@ -54,3 +54,7 @@ Do not write "validated", "works on beds", "detects mold in the chamber" or quot
 
 ## 6. Source files
 `07-proof-of-concept/locked-run-1/result.json` (run hash list `SHA256SUMS`), `07-proof-of-concept/PROTOCOL.md` sections 0, 6, 8, 9, `03-results/locked-run-1/result.json`, `06-better-approach/RANKING.md`.
+
+## Amendment 2026-12-20 (dated; earlier text kept as written)
+This qualifies "No real chamber" in section 3. On 2026-12-20 the two chamber cameras worked and photos of the real bed now exist. Two of them were scored informally against the public-photo bank: about 19.7 and 17.6, against a threshold of 8.9. This is the expected domain shift (the bank has never seen this camera, light or bed). It is **not** a disease result, a false-alarm rate or a test of the system. All results and the wording in section 5 are unchanged; "no real
+growing chamber or chamber camera was tested" still applies to them.

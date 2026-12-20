@@ -35,8 +35,8 @@ const STEPS = [
     why: 'It was chosen after the network’s test results had been seen, so it is not a blind test. Each site needs its own healthy photos.',
   },
   {
-    t: 'Tuesday demo', k: 'planned', out: ['next', '◌ Planned'],
-    done: `A live page with a heat map. Planned for Tuesday: run it with a live camera on the team’s own bay. A second opinion from ${SECOND_OPINION.model} is built into the demo code (${SECOND_OPINION.tag}).`,
+    t: 'Live demo', k: 'planned', out: ['next', '◌ Planned'],
+    done: `A live page with a heat map. Planned: run it with a live camera on the team’s own bay. A second opinion from ${SECOND_OPINION.model} is built into the demo code (${SECOND_OPINION.tag}).`,
     got: 'So far the demo has never been run with a real camera. It can show how the method works; it cannot measure accuracy.',
     why: 'A planned blind check was not run. The second opinion has made no real call yet.',
   },

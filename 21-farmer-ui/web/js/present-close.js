@@ -54,8 +54,9 @@ export function renderNext(sec, nav) {
       <ol class="next-list">${NEXT.map(([a, b]) => `<li><b>${a}</b> ${b}</li>`).join('')}</ol>
       <div class="col">
         <div class="card demo-card">
-          <div class="play-head"><h2>Tuesday: the live demo</h2>${badge('planned')}</div>
+          <div class="play-head"><h2>The live demo</h2>${badge('planned')}</div>
           <p>Planned: run the detector page with a live camera on the team’s own bay and show the heat map as it updates. It has never been run with a real camera so far.</p>
+          <p>The app’s “Check now” button is built for the same path (camera laptop, server, app). It too has not been run with a real camera; the second opinion and the e-mail are switched off on the public site.</p>
           <p>The second opinion from ${SECOND_OPINION.model} is in the demo code (${SECOND_OPINION.tag}).</p>
           <p class="small">The demo shows how the method works. It cannot show accuracy, and it is not a test of the chamber.</p>
         </div>

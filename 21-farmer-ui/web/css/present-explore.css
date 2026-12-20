@@ -170,3 +170,5 @@
   .map-layout { grid-template-columns: minmax(0, 1fr) minmax(16rem, 19rem); }
   .map-panel { padding: 1rem 1.1rem; }
 }
+/* phones: the map is wider than the screen, say so */
+@media (max-width: 700px) { .map-frame::before { content: "Swipe the map sideways, or use the part buttons below."; position: sticky; left: 0; display: block; font-size: .8rem; color: var(--muted); margin-bottom: .3rem; } }

@@ -111,3 +111,7 @@ If a folder's `INDEX.md` gives a different command, follow that one. None of the
 2. `11-wifi-design/spec.md` (Wi-Fi design and open questions).
 3. `07-mold-detection/INDEX.md` (detector, results, limits).
 4. `INDEX.md` (everything else).
+
+## Update 2026-12-20 (mold part)
+On 2026-12-20 the two chamber cameras worked and photos of the real bed now exist. Two of them were scored informally against the public-photo bank: about 19.7 and 17.6, against a threshold of 8.9. This is the expected domain shift (the bank has never seen this camera, light or bed). It is **not** a disease result, a false-alarm rate or a test of the system. Nothing in the mold part needs a test on your box, and no further photos are required from you for it.
+Where this file says no chamber photo will be used, read it as: none is used in any mold result.

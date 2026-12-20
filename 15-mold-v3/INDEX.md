@@ -41,4 +41,11 @@ opinion has never had a real API call. The sections further down are the run log
 ## HANDOVER 2026-12-19 (lead context ~full)
 - 06-better-approach/ done (RANKING.md). 07-proof-of-concept/ : protocol fixed per Opus review, hashes frozen in commit 9d8b0c0, locked scoring done ONCE, committed 3b63212 (locked-run-1, not editable).
 - PoC results (healthy-only PatchCore, each dataset as a 'new site', N healthy photos): D-ZEN PASS (N=20 AUC 0.996, N=all 0.999, FA 0.04-0.06); D-MEND FAIL (AUC 0.65/0.71/0.78 for N=20/50/all, recall only 0.12-0.19); D-HF INCONCLUSIVE; D-M18K not applicable (per-block only, photo FA high); controls: ZEN bank on MEND AUC 0.43.
-- TODO (not started): (1) update 04-reports/FINAL-REPORT.md, the report skeleton's limitations text and HANDOFF-AMEER.md (find them; none under 15-mold-v3) so no step depends on a real box; (2) final Opus audit (Opus 5/5, last one) of 07 locked-run + updated docs; (3) tell Marven. Budget left: Opus 1, Sonnet 13, Haiku 97. Local commits only.
+- TODO (CLOSED 2026-12-20, see end of file): (1) update 04-reports/FINAL-REPORT.md, the report skeleton's limitations text and HANDOFF-AMEER.md (find them; none under 15-mold-v3) so no step depends on a real box; (2) final Opus audit (Opus 5/5, last one) of 07 locked-run + updated docs; (3) tell Marven. Budget left: Opus 1, Sonnet 13, Haiku 97. Local commits only.
+
+## 2026-12-20: TODO list closed
+- (1) docs: done (commits of 2026-12-19; dated 2026-12-20 amendments added for the new chamber photos).
+- (2) final Opus audit: done 2026-12-19 (`05-reviews/opus-poc-final-audit.md`, PASS-WITH-ISSUES); its D1 to D12 fixes
+  are in the reports, skeleton and handoff. 09-demo-tuesday tests: 34 passed. Both locked-run checksums verify (nothing rescored).
+- Open, owner only: rewrite the "no real chamber photo" wording in `../16-thesis/` if it should mention the 2026-12-20
+  photos; demo rehearsal with a bank built from the chosen camera's healthy photos; second-opinion API key and one real call.

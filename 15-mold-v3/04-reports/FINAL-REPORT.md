@@ -48,3 +48,9 @@ and none is validated.
 - **"Check now"** flows (Nitro demo and web app) and a farmer e-mail: built; the e-mail has never been sent.
 - **Limits of the whole mold part:** public data only, never a real chamber; a camera photo from the chamber or the
   laptop has not been evaluated; a "healthy" or green result means "looks like the healthy photos", not "no mold".
+
+## Amendment 2026-12-20 (dated; earlier text kept as written)
+This replaces the statements above that no real chamber photo exists or was used. On 2026-12-20 the two chamber cameras worked and photos of the real bed now exist. Two of them were scored informally against the public-photo bank: about 19.7 and 17.6, against a threshold of 8.9. This is the expected domain shift (the bank has never seen this camera, light or bed). It is **not** a disease result, a false-alarm rate or a test of the system. It is outside every
+pre-registered test: no gate, threshold or number above changes, and no locked run was rescored. The two scored photos
+have been seen, so they cannot count as untouched data in any later test. No step of this project depends on testing
+a real box, and the mold part remains a public-data proof of concept, not validated for any chamber.

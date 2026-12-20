@@ -9,11 +9,15 @@ BACKFILL_STEP_S = 120
 
 
 def reading(t: float) -> dict:
-    """A board status message for time t. Smooth made-up values, not a model of the chamber."""
+    """A board status message for time t. Smooth made-up values, not measurements and not a model of the chamber.
+    Shaped like a box in Souk El Gharb, Lebanon, in December: cool outside, so the box sits low in its range,
+    is a little warmer in the early afternoon and uses its heater at night."""
     def wave(middle, size, period):
         return round(middle + size * math.sin(2 * math.pi * t / period), 1)
-    air, soil = wave(22, 1.2, 5400), wave(66, 4, 14400)
-    humidity, co2 = wave(87.5, 2, 3600), round(wave(820, 90, 2700))
+    hour = (t / 3600 + 2) % 24                                  # Lebanon winter time, UTC+2
+    day = math.cos(2 * math.pi * (hour - 14) / 24)              # 1 at 14:00, -1 at 02:00
+    air, soil = round(20.3 + 1.0 * day + wave(0, 0.2, 5400), 1), wave(66, 3, 57600)
+    humidity, co2 = round(87.4 - 0.9 * day + wave(0, 0.4, 7200), 1), round(wave(820, 70, 28800))
     probes = {"t1": air - 0.2, "t2": air + 0.2, "tavg": air, "airT": air, "soil1": soil, "soil2": soil, "soil": soil}
     return {
         "schema": "fyp-sensor-status/1", "source": "mock-synthetic",
@@ -23,8 +27,8 @@ def reading(t: float) -> dict:
         "sample": {"seq": int(t) % 2**31, "age_s": 0, "stale": False, "time": None},
         "sensors": {**{k: round(v, 1) for k, v in probes.items()}, "rh": humidity, "co2": co2, "co2warm": False},
         "sensor_err": [],
-        "control": {"mode": "AUTO", "fan": False, "hum": humidity < 86, "cool": False, "pump": False,
-                    "pump_blocked": False, "fanWhy": "-", "temp_ctrl": air, "temp_src": "airT"},
+        "control": {"mode": "AUTO", "fan": False, "hum": humidity < 86.8, "cool": False, "heat": air < 19.8,
+                    "pump": False, "pump_blocked": False, "fanWhy": "-", "temp_ctrl": air, "temp_src": "airT"},
         "alerts": [],
     }
 

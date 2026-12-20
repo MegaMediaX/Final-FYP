@@ -23,3 +23,14 @@ Second opinion status on the pages is one constant: `SECOND_OPINION` in `21-farm
 - Off until set up: camera key on the server, `ANTHROPIC_API_KEY` (second opinion), SMTP settings (e-mail).
 - Rollback: in `/opt/fyp-iot/releases/4/20-iot/deploy`: `FYP_TAG=4 docker compose -f compose.yaml -f compose.traefik.yaml up -d`
 - Server code before this change: `design/server-before-checknow/`.
+
+## Release 6 (2026-12-20): review fixes, live
+- All 16 screens fit 1366x768 and 1920x1080 without scrolling (short screens use tighter type; tall chapters shrink, floor 0.8).
+- PageUp/PageDown (clicker) always change chapter; controls let go of focus after a mouse or touch press.
+- New screens: "Objectives and method" (2) and "Conclusion" (14), from thesis 1.3 and 11.1. 15 chapters.
+- "Check now" now in the map, the scenario, app, detector and next-steps text (built, not run with a real camera).
+- Facts: 184 tests; app humidity "good" 85-90 % (was 85-95); new title; no weekday in the demo text.
+- ai.html result cards, phone map hint, smoother demo data, check.html?start=1 starts only when a camera is online.
+- Screenshot: shots/release6-live.png. Before-copy of web files: design/web-before-review-fixes/.
+- Rollback: in /opt/fyp-iot/releases/5/20-iot/deploy: `FYP_TAG=5 docker compose -f compose.yaml -f compose.traefik.yaml up -d`
+- Not done: team names and roles (need from Marven).

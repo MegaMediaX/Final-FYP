@@ -45,3 +45,6 @@ All paths are relative to /home/marven/Documents/Final-FYP/. Results below come 
 
 ## 7. Read next
 15-mold-v3/INDEX.md, 15-mold-v3/04-reports/POC-REPORT.md, 15-mold-v3/04-reports/FINAL-REPORT.md, 15-mold-v3/07-proof-of-concept/PROTOCOL.md, 15-mold-v3/05-reviews/.
+
+## 8. Update 2026-12-20
+On 2026-12-20 the two chamber cameras worked and photos of the real bed now exist. Two of them were scored informally against the public-photo bank: about 19.7 and 17.6, against a threshold of 8.9. This is the expected domain shift (the bank has never seen this camera, light or bed). It is **not** a disease result, a false-alarm rate or a test of the system. These two photos are no longer untouched data. Nothing in sections 3 to 6 changes.

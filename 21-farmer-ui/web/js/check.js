@@ -132,5 +132,6 @@ $('go').addEventListener('click', start);
 $('ex-ok').addEventListener('click', () => play(false));
 $('ex-bad').addEventListener('click', () => play(true));
 draw();
-if (new URLSearchParams(location.search).has('start')) start();
+// From the app's button: start at once, but only when a camera is there to answer.
+if (new URLSearchParams(location.search).has('start')) poll().then(() => { if (view?.camera_online) start(); });
 else poll();

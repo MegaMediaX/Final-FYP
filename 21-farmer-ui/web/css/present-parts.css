@@ -194,3 +194,14 @@ figure.play figcaption { margin-top: .6rem; font-size: .98rem; min-height: 3em; 
 .path-cols h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent); margin-bottom: .3rem; }
 .path-cols p { font-size: .93rem; margin: 0; }
 .path-detail { animation: rise .4s var(--ease) both; }
+
+/* objectives, method, conclusion */
+.obj-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; counter-reset: obj; }
+.obj { counter-increment: obj; display: flex; gap: .8rem; align-items: center; padding: .55rem .9rem; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--line); }
+.obj::before { content: counter(obj); font-family: var(--font-display); font-size: 1.35rem; color: var(--accent-strong); min-width: 1.4rem; }
+.obj > div { flex: 1; }
+.obj p { margin: .1rem 0 0; font-size: .84rem; color: var(--muted); }
+.obj-v { font-size: .8rem; font-weight: 700; white-space: nowrap; color: var(--muted); }
+.obj.v-met .obj-v { color: var(--good-ink); }
+.obj.v-unmet .obj-v { color: var(--warn-ink); }
+.method { margin: 0 0 .8rem; padding-left: 1.2rem; display: grid; gap: .45rem; }

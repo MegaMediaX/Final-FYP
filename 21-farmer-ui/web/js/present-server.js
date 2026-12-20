@@ -39,10 +39,10 @@ export function renderServer(sec) {
         <h2 class="sub-h">How the link design moved</h2>
         <ol class="timeline">${PATH.map((p) => `<li>${badge(p.k)}<h3>${p.t}</h3><p>${p.v}</p></li>`).join('')}</ol>
         <ul class="facts facts-row">
-          <li class="fact"><span class="fact-n">172</span><span class="fact-l">server tests pass on a laptop</span></li>
+          <li class="fact"><span class="fact-n">184</span><span class="fact-l">server tests pass on a laptop</span></li>
           <li class="fact"><span class="fact-n">0</span><span class="fact-l">runs of the new board sketch on an ESP32</span></li>
         </ul>
-        <p class="note">The app is phone first, in English and Arabic, with tabs Now, Settings and Controls. Tested in a desktop browser with demo data, not on real phones; the Arabic was not reviewed by a speaker. The public demo has no sign-in and refuses equipment control.</p>
+        <p class="note">The app is phone first, in English and Arabic, with tabs Now, Settings and Controls, and a “Check now” button for the mold check (never run with a real camera). Tested in a desktop browser with demo data, not on real phones; the Arabic was not reviewed by a speaker. The public demo has no sign-in and refuses equipment control.</p>
         <p><a class="btn btn-primary" href="./">Open the live app (demo data) ↗</a></p>
       </div>
       <div class="card play guard">

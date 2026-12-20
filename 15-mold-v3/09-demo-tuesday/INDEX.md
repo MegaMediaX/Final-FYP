@@ -77,6 +77,8 @@ does not lock exposure or white balance. Not recommended for Tuesday.
 - Not tried: a real webcam, a real phone transfer, any ESP32-CAM. The webcam path was run with GStreamer's synthetic
   test source; the folder path was run end to end with public VAL / TRAIN photos.
 
+- 2026-12-20: On 2026-12-20 the two chamber cameras worked and photos of the real bed now exist. Two of them were scored informally against the public-photo bank: about 19.7 and 17.6, against a threshold of 8.9. This is the expected domain shift (the bank has never seen this camera, light or bed). It is **not** a disease result, a false-alarm rate or a test of the system. So on the real bed use a bank built from healthy photos of that bed (`build_bank.py`), not the public-photo bank.
+
 ## Check now (`http://127.0.0.1:8765/flow`, button on the live page)
 
 Takes the newest photo and shows each step: photo, detector, VPS (planned), Opus, email.
@@ -90,3 +92,4 @@ Takes the newest photo and shows each step: photo, detector, VPS (planned), Opus
 
 Not running: the ESP32-CAM feed, the VPS step, and mail. A second opinion costs money per press (counts toward `--max-checks`).
 Files: `flow.py`, `flow.html`, `tests/test_flow.py`.
+- 2026-12-20 (later): replay (both data sets) and the watched-folder flow rechecked, 34 tests passed. `FYP-ready-tomorrow/demo/demo.sh` now has `chamber-train CAM1|CAM2` and `chamber-run CAM1|CAM2`, banks in `demo/banks/`, pages on 8766/8767 (8765 is taken by another program on the laptop). Only **rehearsal** banks exist (22 and 21 near-identical photos, below the 30 minimum). Script: `FYP-ready-tomorrow/demo/SAY-THIS.md`. No protocol change, nothing rescored.

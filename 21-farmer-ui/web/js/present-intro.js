@@ -40,7 +40,7 @@ export function renderCover(sec, nav) {
   sec.append(frag(`
     <div class="cover-text">
       <p class="kicker">Final year project · interactive walkthrough</p>
-      <h1 id="h-start" tabindex="-1">A small box that keeps its own climate and watches for mold</h1>
+      <h1 id="h-start" tabindex="-1">Design and proof of concept: a small box to grow mushrooms and watch for mold</h1>
       <p class="cover-lead">A mushroom growing chamber: sensors and relays, a control board, a camera, a mold detector, a server and a web app for the farmer. This is how the parts fit together, what was tested, and what was not.</p>
       <div class="cover-actions"></div>
       <p class="cover-credit">The work of the team, with the assistance of outside help.</p>

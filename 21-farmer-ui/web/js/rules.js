@@ -4,7 +4,7 @@
 // 1000 ppm CO2, soil 60 %). The width of the "warning" band is a UI choice.
 export const DEFAULT_RANGES = Object.freeze({
   temp: Object.freeze({ badLow: 16, warnLow: 18, warnHigh: 25, badHigh: 28 }),
-  rh: Object.freeze({ badLow: 75, warnLow: 85, warnHigh: 95, badHigh: 101 }),
+  rh: Object.freeze({ badLow: 75, warnLow: 85, warnHigh: 90, badHigh: 101 }),
   co2: Object.freeze({ badLow: -1, warnLow: -1, warnHigh: 1000, badHigh: 1500 }),
   soil: Object.freeze({ badLow: 40, warnLow: 60, warnHigh: 101, badHigh: 101 }),
 });

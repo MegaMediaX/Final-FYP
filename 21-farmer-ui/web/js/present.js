@@ -38,6 +38,8 @@ function sectionFor(i) {
   const c = CHAPTERS[i];
   const sec = h('section', { class: `chapter ch-${c.id}`, 'aria-labelledby': `h-${c.id}`, hidden: true });
   c.render(sec, { go: goTo, goId });
+  const kicker = i > 0 && sec.querySelector('.ch-head .kicker');
+  if (kicker) kicker.textContent = `Chapter ${i}`; // numbers follow the chapter list
   stage.append(sec);
   sections.set(i, sec);
   return sec;
@@ -62,6 +64,7 @@ function show(i, { focus = true } = {}) {
   stage.scrollTop = 0;
   window.scrollTo(0, 0);
   c.enter?.(sec);
+  fit(sec);
   document.body.classList.toggle('is-cover', i === 0);
   document.title = i === 0 ? 'The mushroom chamber: a guided walkthrough' : `${c.short} · The mushroom chamber`;
   where.textContent = i === 0 ? '' : `${i} · ${c.short}`;
@@ -80,6 +83,21 @@ function show(i, { focus = true } = {}) {
   if (focus) {
     const head = sec.querySelector(`#h-${c.id}`);
     (head || stage).focus({ preventScroll: true });
+  }
+}
+
+// On a projector or laptop screen, shrink a tall chapter a little so it needs no scrolling.
+const MIN_ZOOM = 0.8;
+function fit(sec) {
+  sec.style.zoom = '';
+  if (!window.matchMedia('(min-width: 901px)').matches) return;
+  const style = getComputedStyle(stage);
+  const room = stage.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
+  let zoom = 1;
+  // zooming re-wraps the text, so measure again a few times
+  for (let n = 0; n < 3 && stage.scrollHeight > stage.clientHeight + 1 && zoom > MIN_ZOOM; n += 1) {
+    zoom = Math.max(MIN_ZOOM, zoom * Math.min(0.98, room / (sec.getBoundingClientRect().height || room)));
+    sec.style.zoom = zoom.toFixed(3);
   }
 }
 
@@ -107,7 +125,9 @@ function isTyping(t) {
 function onKey(e) {
   if (e.altKey || e.ctrlKey || e.metaKey) return;
   if (e.key === 'Escape') { setMenu(false); return; }
-  if (isTyping(e.target)) return;
+  // A presentation clicker sends PageUp/PageDown: these always change chapter.
+  const clicker = e.key === 'PageDown' || e.key === 'PageUp';
+  if (isTyping(e.target) && !clicker) return;
   const onControl = e.target.closest('button, a, [role="tab"], [role="radio"]');
   if (e.key === 'ArrowRight' || e.key === 'PageDown') goTo(current + 1);
   else if (e.key === 'ArrowLeft' || e.key === 'PageUp') goTo(current - 1);
@@ -123,5 +143,16 @@ prev.addEventListener('click', () => goTo(current - 1));
 next.addEventListener('click', () => goTo(current + 1));
 menu.addEventListener('click', () => setMenu(!rail.classList.contains('is-open')));
 document.addEventListener('keydown', onKey);
+// After a mouse or touch press, let go of the control so arrows and space move the slides again.
+document.addEventListener('pointerup', () => setTimeout(() => {
+  const a = document.activeElement;
+  if (a && a !== menu && a.matches('button, input, a, [role="button"]')) a.blur();
+}, 0));
+let resizeTimer = null;
+window.addEventListener('resize', () => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => sections.get(current) && fit(sections.get(current)), 150);
+});
+document.fonts?.ready.then(() => sections.get(current) && fit(sections.get(current)));
 window.addEventListener('hashchange', () => show(indexFromHash()));
 show(indexFromHash(), { focus: false });

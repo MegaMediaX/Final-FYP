@@ -10,7 +10,7 @@ export const NODES = {
   camera: { x: 470, y: 175, w: 190, h: 110, title: 'Camera board', sub: 'switched off', status: 'design' },
   photos: { x: 770, y: 52, w: 190, h: 68, title: 'Public photos', sub: '', status: 'public' },
   detector: { x: 770, y: 205, w: 190, h: 110, title: 'Mold detector', sub: 'healthy-only', status: 'public' },
-  opus: { x: 1070, y: 205, w: 190, h: 110, title: 'Second opinion', sub: 'on the demo page', status: so },
+  opus: { x: 1070, y: 205, w: 190, h: 110, title: 'Second opinion', sub: 'flagged photos only', status: so },
   server: { x: 770, y: 405, w: 190, h: 110, title: 'Server', sub: 'signed HTTP', status: 'sim' },
   app: { x: 1070, y: 405, w: 190, h: 110, title: 'Farmer app', sub: 'demo data', status: 'sim' },
 };
@@ -24,7 +24,7 @@ export const LINKS = {
   shot: { d: 'M565 175 C620 175 620 200 675 200', status: 'untested', label: 'no camera\nconnected' },
   train: { d: 'M770 86 L770 150', status: 'public', label: 'scored on' },
   ask: { d: 'M865 205 L975 205', status: so, label: 'needs\ninternet' },
-  flag: { d: 'M770 260 L770 350', status: 'design', label: 'link not\nwritten' },
+  flag: { d: 'M770 260 L770 350', status: 'coded', label: 'built, not run\nwith a camera' },
   up: { d: 'M565 405 L675 405', status: 'design', label: 'never run\non a board' },
   show: { d: 'M865 405 L975 405', status: 'sim', label: 'demo data' },
 };
@@ -59,25 +59,25 @@ export const DETAILS = {
   detector: {
     what: 'Learns only from healthy photos. Each patch of a new photo is compared with a memory of healthy patches; the most unusual patch gives the score.',
     done: ['Locked test on public photos: PASS on one controlled cabin set', 'FAIL on mushroom bags from another source'],
-    not: ['Not tested on the chamber', 'Not connected to a camera or to the app'],
+    not: ['Not tested on the chamber', 'No camera connected; its link to the app is built but not run with one'],
     badges: [['public'], ['untested', 'on the chamber']],
   },
   opus: {
-    what: `Part of the laptop demo, not of the web app or the server. When the demo alarm turns on, the flagged photo and ${SECOND_OPINION.refs} labelled example photos from the public sets go to ${SECOND_OPINION.model}. It answers MOLD, NOT MOLD or UNSURE with a short reason, shown beside the local flag. The local flag stands; this is not a diagnosis.`,
+    what: `Part of the laptop demo and of the server behind “Check now” (switched off there today). When a photo is flagged, it and ${SECOND_OPINION.refs} labelled example photos from the public sets go to ${SECOND_OPINION.model}. It answers MOLD, NOT MOLD or UNSURE with a short reason, shown beside the local flag. The local flag stands; this is not a diagnosis.`,
     done: ['Built into the demo code; without a key the page shows “second opinion off”', 'In the code, each check would send: the flagged photo (EXIF removed, no heat map) and 8 labelled training photos: Zenodo 2 healthy, cobweb, dry bubble, wet bubble, bacterial blotch (labelled not mold); Mendeley 1 healthy bag, 1 green-mold bag (CC BY 4.0)'],
     not: [SECOND_OPINION.note, 'Needs internet. When it is on, the flagged photo leaves the laptop; the detector itself runs locally'],
     badges: [[so, SECOND_OPINION.tag]],
   },
   server: {
     what: 'Receives readings every 2 s over HTTP, signed with HMAC-SHA256. Holds safety limits, the camera timer and the log. Traffic is plain HTTP on the local network, not encrypted.',
-    done: ['172 tests pass on a laptop', 'Public demo with made-up data; equipment control is refused from the web'],
+    done: ['184 tests pass on a laptop', 'Carries the “Check now” request and result between the app and the camera laptop', 'Public demo with made-up data; equipment control is refused from the web'],
     not: ['The real board has never talked to it', 'The board sketch compiles but has never run on an ESP32'],
     badges: [['sim']],
   },
   app: {
     what: 'A phone-first web app for the farmer, in English and Arabic: Now, Settings and Controls. It shows readings, warnings and the camera timer.',
-    done: ['Tested in a desktop browser with demo data', '320 px wide without sideways scroll'],
-    not: ['Not tried on real phones or with the box', 'Arabic not reviewed by a speaker'],
+    done: ['Tested in a desktop browser with demo data', '“Check now” shows each step; tried on a laptop with public photos standing in for a camera', '320 px wide without sideways scroll'],
+    not: ['Not tried on real phones or with the box', '“Check now” never run with a real camera; second opinion and e-mail are switched off', 'Arabic not reviewed by a speaker'],
     badges: [['sim', 'demo data']],
     link: true,
   },
@@ -98,13 +98,14 @@ export const SCENARIOS = [
     ],
   },
   {
-    id: 'camera', title: 'The camera sees a change',
+    id: 'camera', title: 'The farmer presses “Check now”',
     steps: [
-      { nodes: ['camera'], text: 'On the farmer’s timer, the camera photographs the bed. No camera is connected yet; the timer exists in the app.' },
-      { nodes: ['detector'], links: ['shot'], pulse: ['shot'], text: 'The photo goes to the detector. This link has not been written.' },
+      { nodes: ['app', 'server'], links: ['show'], pulse: ['show'], text: 'The farmer presses “Check now” in the app. The server holds the request until the camera laptop picks it up.' },
+      { nodes: ['detector'], links: ['shot'], pulse: ['shot'], text: 'The laptop takes a photo with its webcam and runs the detector. The ESP32-CAM is not used yet: its firmware has no web address. No camera has been connected so far.' },
       { nodes: ['detector'], links: ['train'], text: 'Each patch is compared with the memory of healthy patches. The most unusual patch gives the score; above the line, the photo is flagged.' },
-      { nodes: ['opus'], links: ['ask'], pulse: ['ask'], text: `On the laptop demo, a flagged photo and ${SECOND_OPINION.refs} labelled example photos can go to ${SECOND_OPINION.model} for a second opinion.${soNote}` },
-      { nodes: ['server', 'app'], links: ['flag'], pulse: ['flag'], text: 'In the design, the flag reaches the farmer app as advice. A mold result never switches a relay. This link is not written yet.' },
+      { nodes: ['server'], links: ['flag'], pulse: ['flag'], text: 'The result goes to the server. This path is built and was tried with public photos in place of a camera.' },
+      { nodes: ['opus'], links: ['ask'], pulse: ['ask'], text: `If flagged, the server can ask ${SECOND_OPINION.model} for a second opinion, and e-mails the farmer only if that says mold. Both are switched off today, so the app says a person must look.${soNote}` },
+      { nodes: ['app'], links: ['show'], pulse: ['show'], text: 'The app shows green or red. A mold result never switches a relay.' },
     ],
   },
   {
